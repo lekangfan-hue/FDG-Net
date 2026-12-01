@@ -1,0 +1,14 @@
+data:
+  generator: student_var
+
+generator_params:
+  order: 2
+  autocorr_strength: 0.55
+  coupling_strength: 0.22
+  noise_scale: 0.65
+  corr_rho: 0.40
+  df_choices: [3.0, 5.0, 8.0]
+  fixed_df: null
+  condition_controls_df: true
+  condition_effect: 0.15
+  max_spectral_radius: 0.85

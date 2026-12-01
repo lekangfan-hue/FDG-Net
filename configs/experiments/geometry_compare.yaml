@@ -1,0 +1,31 @@
+experiment:
+  name: geometry_compare
+  generators:
+    - gaussian_var
+    - student_var
+    - mixture_var
+    - var_garch
+    - regime_switching_var
+  methods:
+    - raw_euclidean
+    - mse_encoder
+    - ssl_encoder
+    - fdar_dgce
+  seeds: [42, 102, 202]
+
+anchors:
+  train: 512
+  validation: 128
+  test: 128
+
+oracle:
+  mc_samples: 64
+  descriptor_mc_samples: 64
+  validation_mc_samples: 64
+  test_mc_samples: 64
+
+training:
+  epochs: 80
+  batch_size: 64
+  early_stopping_patience: 16
+  eval_every: 4

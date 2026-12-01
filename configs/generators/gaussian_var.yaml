@@ -1,0 +1,12 @@
+data:
+  generator: gaussian_var
+
+generator_params:
+  order: 2
+  autocorr_strength: 0.65
+  coupling_strength: 0.25
+  noise_scale: 0.55
+  corr_rho: 0.45
+  nonstationary_delta: 0.25
+  condition_effect: 0.35
+  max_spectral_radius: 0.88

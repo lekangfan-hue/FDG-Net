@@ -1,0 +1,16 @@
+# Virtual environments & Python artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# Large binary caches, model checkpoints, and dense numpy arrays
+outputs/cache/
+outputs/checkpoints/
+**/*.pt
+**/*.pth
+**/*.npz
+**/*.npy

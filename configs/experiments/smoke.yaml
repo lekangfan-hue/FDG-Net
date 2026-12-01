@@ -1,0 +1,26 @@
+experiment:
+  name: smoke_test
+  generators:
+    - gaussian_var
+    - student_var
+    - mixture_var
+    - var_garch
+    - regime_switching_var
+  seeds: [42]
+
+anchors:
+  train: 64
+  validation: 24
+  test: 24
+
+oracle:
+  mc_samples: 16
+  descriptor_mc_samples: 16
+  validation_mc_samples: 16
+  test_mc_samples: 16
+
+training:
+  epochs: 8
+  batch_size: 32
+  early_stopping_patience: 5
+  eval_every: 2

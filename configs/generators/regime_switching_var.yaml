@@ -1,0 +1,15 @@
+data:
+  generator: regime_switching_var
+
+generator_params:
+  num_regimes: 2
+  order: 1
+  transition_matrix:
+    - [0.92, 0.08]
+    - [0.12, 0.88]
+  regime_autocorr: [0.72, 0.30]
+  regime_coupling: [0.15, 0.42]
+  regime_noise_scale: [0.35, 1.05]
+  regime_corr_rho: [0.25, 0.70]
+  regime_drift: [0.0, 0.45]
+  max_spectral_radius: 0.88

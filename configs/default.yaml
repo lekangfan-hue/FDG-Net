@@ -1,0 +1,82 @@
+project:
+  name: FDG-Net
+  stage: stage1_dgce_fdar
+  device: cuda
+  cache_dir: outputs/cache
+  output_dir: outputs
+
+data:
+  generator: gaussian_var
+  history_length: 48
+  prediction_length: 24
+  num_variables: 5
+  condition_dim: 4
+  burn_in: 120
+  step_stride: 1
+  dataset_version: "v1.0"
+
+oracle:
+  mc_samples: 64
+  descriptor_mc_samples: 64
+  validation_mc_samples: 64
+  test_mc_samples: 64
+  random_seed: 42
+  w1_method: exact_lsa  # exact_lsa | sinkhorn
+  sinkhorn_reg: 0.05
+  sinkhorn_max_iter: 100
+  path_metric: standardized_l2
+  random_projections: 8
+  histogram_bins: 6
+
+anchors:
+  train: 512
+  validation: 128
+  test: 128
+
+model:
+  type: dgce
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 8
+  patch_stride: 4
+  num_tokens: 4
+  dropout: 0.1
+  active_tokens:
+    - location
+    - temporal
+    - coupling
+    - tail_mode
+
+loss:
+  lambda_token: 1.0
+  lambda_rank: 1.0
+  lambda_dist: 0.2
+  ranking_margin: 0.15
+  ranking_min_gap: 0.10
+  ranking_triplets_per_batch: 256
+  huber_delta: 1.0
+  token_weight:
+    location: 1.0
+    temporal: 1.0
+    coupling: 1.0
+    tail_mode: 1.0
+
+training:
+  seed: 42
+  epochs: 80
+  batch_size: 64
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 15
+  scheduler: cosine
+  min_lr: 1.0e-5
+  eval_every: 2
+  ssl_temperature: 0.2
+
+evaluation:
+  top_k: [5, 10, 20]
+  default_k: 10
+  bootstrap_samples: 1000
+  confidence_level: 0.95

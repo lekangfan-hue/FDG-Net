@@ -1,0 +1,20 @@
+experiment:
+  name: stability
+  seeds: [42, 102, 202]
+  sample_sizes: [128, 256, 512, 1024]
+  sample_size_generator: regime_switching_var
+  mc_samples_list: [32, 64, 128]
+  mc_generator: mixture_var
+  student_dfs: [3.0, 5.0, 8.0]
+  regime_persistence:
+    high_persistence:
+      - [0.96, 0.04]
+      - [0.04, 0.96]
+    medium_persistence:
+      - [0.90, 0.10]
+      - [0.12, 0.88]
+    high_frequency:
+      - [0.75, 0.25]
+      - [0.25, 0.75]
+  prediction_lengths: [12, 24, 48]
+  prediction_length_generator: var_garch

@@ -1,0 +1,29 @@
+experiment:
+  name: ablation
+  generators:
+    - mixture_var
+    - var_garch
+    - regime_switching_var
+  seeds: [42, 102, 202]
+  token_ablations:
+    DGCE-1: [location]
+    DGCE-2: [location, temporal]
+    DGCE-3: [location, temporal, coupling]
+    DGCE-4: [location, temporal, coupling, tail_mode]
+  loss_ablations:
+    FDAR-1:
+      lambda_token: 1.0
+      lambda_rank: 0.0
+      lambda_dist: 0.0
+    FDAR-2:
+      lambda_token: 0.0
+      lambda_rank: 1.0
+      lambda_dist: 0.0
+    FDAR-3:
+      lambda_token: 1.0
+      lambda_rank: 1.0
+      lambda_dist: 0.0
+    FDAR-4:
+      lambda_token: 1.0
+      lambda_rank: 1.0
+      lambda_dist: 0.2
