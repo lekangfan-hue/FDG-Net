@@ -1,0 +1,6 @@
+[2026-12-01 16:15:47][INFO][smoke] Smoke [gaussian_var]: {'raw_spearman': 0.7775, 'mse_spearman': 0.4646, 'ssl_spearman': 0.4817, 'fdar_spearman': 0.7169, 'fdar_local_w1': 1.1369, 'oracle_local_w1': 1.0734}
+[2026-12-01 16:15:50][INFO][smoke] Smoke [student_var]: {'raw_spearman': 0.4731, 'mse_spearman': 0.6338, 'ssl_spearman': 0.4603, 'fdar_spearman': 0.7114, 'fdar_local_w1': 1.089, 'oracle_local_w1': 1.0541}
+[2026-12-01 16:15:52][INFO][smoke] Smoke [mixture_var]: {'raw_spearman': -0.001, 'mse_spearman': 0.2686, 'ssl_spearman': 0.3581, 'fdar_spearman': 0.3174, 'fdar_local_w1': 0.827, 'oracle_local_w1': 0.5522}
+[2026-12-01 16:15:55][INFO][smoke] Smoke [var_garch]: {'raw_spearman': 0.5435, 'mse_spearman': 0.4423, 'ssl_spearman': -0.1447, 'fdar_spearman': 0.027, 'fdar_local_w1': 1.2065, 'oracle_local_w1': 1.1453}
+[2026-12-01 16:15:58][INFO][smoke] Smoke [regime_switching_var]: {'raw_spearman': 0.2433, 'mse_spearman': 0.2992, 'ssl_spearman': -0.0304, 'fdar_spearman': 0.0557, 'fdar_local_w1': 1.2357, 'oracle_local_w1': 1.1858}
+[2026-12-01 16:15:58][INFO][smoke] Smoke test completed cleanly in 14.63s

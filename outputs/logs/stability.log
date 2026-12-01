@@ -1,0 +1,22 @@
+[2026-12-01 17:21:26][INFO][stability] === Stability 1/5: Sample Size N in {128, 256, 512, 1024} ===
+[2026-12-01 17:23:21][INFO][stability] N=128 -> FDAR Spearman=0.5418 (std=0.0527), MSE=0.2044, Raw=0.1089
+[2026-12-01 17:25:47][INFO][stability] N=256 -> FDAR Spearman=0.6551 (std=0.0504), MSE=0.2377, Raw=0.1089
+[2026-12-01 17:28:15][INFO][stability] N=512 -> FDAR Spearman=0.7092 (std=0.0267), MSE=0.2601, Raw=0.1088
+[2026-12-01 17:34:03][INFO][stability] N=1024 -> FDAR Spearman=0.7437 (std=0.0526), MSE=0.3753, Raw=0.1089
+[2026-12-01 17:34:03][INFO][stability] === Stability 2/5: Monte Carlo Samples M in {32, 64, 128} ===
+[2026-12-01 17:35:35][INFO][stability] M=32 -> FDAR Spearman=0.9113 (std=0.0268), LocalW1@10=0.4038
+[2026-12-01 17:37:31][INFO][stability] M=64 -> FDAR Spearman=0.9301 (std=0.0149), LocalW1@10=0.3811
+[2026-12-01 17:44:49][INFO][stability] M=128 -> FDAR Spearman=0.9412 (std=0.0177), LocalW1@10=0.3605
+[2026-12-01 17:44:49][INFO][stability] === Stability 3/5: Heavy-tail degrees of freedom nu in {3, 5, 8} ===
+[2026-12-01 17:47:58][INFO][stability] nu=3 -> FDAR Spearman=0.7833 (std=0.0659), MSE=0.5804, Raw=0.3473
+[2026-12-01 17:50:37][INFO][stability] nu=5 -> FDAR Spearman=0.8802 (std=0.0226), MSE=0.6063, Raw=0.2877
+[2026-12-01 17:53:03][INFO][stability] nu=8 -> FDAR Spearman=0.9046 (std=0.0158), MSE=0.6428, Raw=0.3198
+[2026-12-01 17:53:03][INFO][stability] === Stability 4/5: Regime Switching Frequency ===
+[2026-12-01 17:56:37][INFO][stability] Regime [high_persistence] -> FDAR Spearman=0.7248 (std=0.0173), MSE=0.2582, Raw=0.3021
+[2026-12-01 17:59:46][INFO][stability] Regime [medium_persistence] -> FDAR Spearman=0.6716 (std=0.0655), MSE=0.2412, Raw=0.0889
+[2026-12-01 18:03:29][INFO][stability] Regime [high_frequency] -> FDAR Spearman=0.5463 (std=0.0472), MSE=0.2816, Raw=0.1248
+[2026-12-01 18:03:29][INFO][stability] === Stability 5/5: Prediction Length T in {12, 24, 48} ===
+[2026-12-01 18:07:11][INFO][stability] T=12 -> FDAR Spearman=0.8264 (std=0.0167), MSE=0.2674, Raw=0.4698
+[2026-12-01 18:10:37][INFO][stability] T=24 -> FDAR Spearman=0.7952 (std=0.0451), MSE=0.3707, Raw=0.5473
+[2026-12-01 18:15:15][INFO][stability] T=48 -> FDAR Spearman=0.8341 (std=0.0183), MSE=0.1789, Raw=0.5727
+[2026-12-01 18:15:15][INFO][stability] Stability experiments finished in 3228.87s

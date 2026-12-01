@@ -7,9 +7,11 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 
-# Large binary caches, model checkpoints, and dense numpy arrays
+# Large binary caches, model checkpoints, dense arrays, and per-seed run subdirs
+# (all aggregated summary JSONs, logs, figures, and reports remain tracked)
 outputs/cache/
 outputs/checkpoints/
+outputs/metrics/*/*/
 **/*.pt
 **/*.pth
 **/*.npz
