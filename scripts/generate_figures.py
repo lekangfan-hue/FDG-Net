@@ -193,7 +193,7 @@ def plot_fig03_conditional_diff_diagnostics() -> None:
 
     ax_bot.axhline(0.0, color="#333333", lw=0.8)
     ax_bot.set_xticks(x)
-    ax_bot.set_xticklabels([scenario_titles[s].replace("\n", " ") for s in sc_keys], fontsize=9)
+    ax_bot.set_xticklabels([scenario_titles[s] for s in sc_keys], fontsize=9)
     ax_bot.set_ylabel("Test Spearman Correlation")
     ax_bot.set_title("Geometry Preservation Under Matched-Moment Controlled Distributional Differences (3 Seeds, Mean ± Std)")
     ax_bot.legend(ncol=4, loc="upper right")
@@ -289,10 +289,10 @@ def plot_fig05_spearman_comparison(geo_data: dict) -> None:
             label=METHOD_LABELS[m],
             edgecolor="white",
         )
-        for bar, val in zip(bars, means):
+        for bar, val, sd in zip(bars, means, stds):
             ax.text(
                 bar.get_x() + bar.get_width() / 2.0,
-                max(val, 0.0) + 0.025,
+                max(val, 0.0) + sd + 0.018,
                 f"{val:.2f}",
                 ha="center",
                 va="bottom",

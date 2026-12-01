@@ -1,0 +1,3290 @@
+{
+  "scenarios": [
+    "same_mean_diff_var",
+    "same_mv_diff_temporal",
+    "same_marginal_diff_coupling",
+    "same_mv_diff_tail",
+    "same_mv_diff_multimodal"
+  ],
+  "methods": [
+    "raw_euclidean",
+    "mse_encoder",
+    "ssl_encoder",
+    "fdar_dgce"
+  ],
+  "seeds": [
+    42,
+    102,
+    202
+  ],
+  "elapsed_sec": 669.32,
+  "aggregated": {
+    "same_mean_diff_var": {
+      "raw_euclidean": {
+        "spearman": {
+          "mean": 0.9531140685833948,
+          "std": 0.0029679418220112607,
+          "ci95_low": 0.9497260395526427,
+          "ci95_high": 0.9552548751353268
+        },
+        "precision@10": {
+          "mean": 0.5746527777777778,
+          "std": 0.07165828843145727,
+          "ci95_low": 0.4947916666666667,
+          "ci95_high": 0.6333333333333333
+        },
+        "local_w1@10": {
+          "mean": 0.9044282322527181,
+          "std": 0.022301958437686283,
+          "ci95_low": 0.8883253489596526,
+          "ci95_high": 0.9298837025246501
+        },
+        "oracle_local_w1@10": {
+          "mean": 0.8960582874630368,
+          "std": 0.021552649601070662,
+          "ci95_low": 0.88004321258156,
+          "ci95_high": 0.920562937900662
+        }
+      },
+      "mse_encoder": {
+        "spearman": {
+          "mean": 0.6201659514550605,
+          "std": 0.014915198901804344,
+          "ci95_low": 0.6054176769799005,
+          "ci95_high": 0.6352426504927426
+        },
+        "precision@10": {
+          "mean": 0.2357638888888889,
+          "std": 0.013988359082280336,
+          "ci95_low": 0.2197916666666667,
+          "ci95_high": 0.24583333333333335
+        },
+        "local_w1@10": {
+          "mean": 1.0024543435168614,
+          "std": 0.020207647875040993,
+          "ci95_low": 0.9873456881229071,
+          "ci95_high": 1.0254081982124739
+        },
+        "oracle_local_w1@10": {
+          "mean": 0.8960582874630368,
+          "std": 0.021552649601070662,
+          "ci95_low": 0.88004321258156,
+          "ci95_high": 0.920562937900662
+        }
+      },
+      "ssl_encoder": {
+        "spearman": {
+          "mean": 0.08391450081895009,
+          "std": 0.04869940544673127,
+          "ci95_low": 0.034109536105644586,
+          "ci95_high": 0.131427405734567
+        },
+        "precision@10": {
+          "mean": 0.12187500000000001,
+          "std": 0.015728821740147395,
+          "ci95_low": 0.10520833333333335,
+          "ci95_high": 0.13645833333333335
+        },
+        "local_w1@10": {
+          "mean": 1.1289788625068242,
+          "std": 0.03036830642276092,
+          "ci95_low": 1.1102258513155479,
+          "ci95_high": 1.1640161838227703
+        },
+        "oracle_local_w1@10": {
+          "mean": 0.8960582874630368,
+          "std": 0.021552649601070662,
+          "ci95_low": 0.88004321258156,
+          "ci95_high": 0.920562937900662
+        }
+      },
+      "fdar_dgce": {
+        "spearman": {
+          "mean": 0.9169387915678202,
+          "std": 0.012471610345726317,
+          "ci95_low": 0.9039898629920221,
+          "ci95_high": 0.9288708195218424
+        },
+        "precision@10": {
+          "mean": 0.240625,
+          "std": 0.004166666666666652,
+          "ci95_low": 0.23645833333333335,
+          "ci95_high": 0.24479166666666666
+        },
+        "local_w1@10": {
+          "mean": 0.9863591875870141,
+          "std": 0.024032357354833656,
+          "ci95_low": 0.9695195104132838,
+          "ci95_high": 1.0138806793626438
+        },
+        "oracle_local_w1@10": {
+          "mean": 0.8960582874630368,
+          "std": 0.021552649601070662,
+          "ci95_low": 0.88004321258156,
+          "ci95_high": 0.920562937900662
+        },
+        "desc_location_mae": {
+          "mean": 0.7920184438480599,
+          "std": 0.03665647400459699,
+          "ci95_low": 0.751518612166016,
+          "ci95_high": 0.8229229273360715
+        },
+        "desc_temporal_mae": {
+          "mean": 0.37748718188644964,
+          "std": 0.013444481895031937,
+          "ci95_low": 0.36453240631706657,
+          "ci95_high": 0.3913729727302376
+        },
+        "desc_coupling_mae": {
+          "mean": 0.8378344246753878,
+          "std": 0.008250452561695279,
+          "ci95_low": 0.832343474415818,
+          "ci95_high": 0.8473220853861236
+        },
+        "desc_tail_mode_mae": {
+          "mean": 0.5426087869554395,
+          "std": 0.015533069153325217,
+          "ci95_low": 0.5295748649947983,
+          "ci95_high": 0.559796450633564
+        }
+      }
+    },
+    "same_mv_diff_temporal": {
+      "raw_euclidean": {
+        "spearman": {
+          "mean": 0.035206098540268245,
+          "std": 0.04154824506345525,
+          "ci95_low": 0.009792874054000294,
+          "ci95_high": 0.08315306668059552
+        },
+        "precision@10": {
+          "mean": 0.20555555555555557,
+          "std": 0.035574606983592064,
+          "ci95_low": 0.16666666666666666,
+          "ci95_high": 0.23645833333333333
+        },
+        "local_w1@10": {
+          "mean": 1.1917492935989589,
+          "std": 0.006920784722127302,
+          "ci95_low": 1.184514801378844,
+          "ci95_high": 1.1983065827202415
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1537238536817762,
+          "std": 0.007924076429678645,
+          "ci95_low": 1.1460481058927934,
+          "ci95_high": 1.1618748655491746
+        }
+      },
+      "mse_encoder": {
+        "spearman": {
+          "mean": -0.028944188179449843,
+          "std": 0.0690134473345676,
+          "ci95_low": -0.08675004008659458,
+          "ci95_high": 0.04746366938093651
+        },
+        "precision@10": {
+          "mean": 0.1125,
+          "std": 0.002755990949025624,
+          "ci95_low": 0.11041666666666668,
+          "ci95_high": 0.11562500000000002
+        },
+        "local_w1@10": {
+          "mean": 1.1988873247624074,
+          "std": 0.0032487919184948874,
+          "ci95_low": 1.1956980816897638,
+          "ci95_high": 1.2021925588782965
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1537238536817762,
+          "std": 0.007924076429678645,
+          "ci95_low": 1.1460481058927934,
+          "ci95_high": 1.1618748655491746
+        }
+      },
+      "ssl_encoder": {
+        "spearman": {
+          "mean": 0.0227477006309865,
+          "std": 0.019559875310602527,
+          "ci95_low": 0.005079031268408967,
+          "ci95_high": 0.04376613619757878
+        },
+        "precision@10": {
+          "mean": 0.10520833333333335,
+          "std": 0.004540519732854868,
+          "ci95_low": 0.10208333333333335,
+          "ci95_high": 0.11041666666666668
+        },
+        "local_w1@10": {
+          "mean": 1.196723338616214,
+          "std": 0.0057885748676823915,
+          "ci95_low": 1.1933526787783666,
+          "ci95_high": 1.2034073271744035
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1537238536817762,
+          "std": 0.007924076429678645,
+          "ci95_low": 1.1460481058927934,
+          "ci95_high": 1.1618748655491746
+        }
+      },
+      "fdar_dgce": {
+        "spearman": {
+          "mean": 0.8247559359624672,
+          "std": 0.01451929618038141,
+          "ci95_low": 0.8135073180129159,
+          "ci95_high": 0.8411464609504208
+        },
+        "precision@10": {
+          "mean": 0.23611111111111113,
+          "std": 0.022734439631765035,
+          "ci95_low": 0.2114583333333334,
+          "ci95_high": 0.25625
+        },
+        "local_w1@10": {
+          "mean": 1.1741882881495649,
+          "std": 0.007278324410294325,
+          "ci95_low": 1.1675827729286918,
+          "ci95_high": 1.1819909771729895
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1537238536817762,
+          "std": 0.007924076429678645,
+          "ci95_low": 1.1460481058927934,
+          "ci95_high": 1.1618748655491746
+        },
+        "desc_location_mae": {
+          "mean": 0.8042640527299664,
+          "std": 0.03187935711487688,
+          "ci95_low": 0.7789082980164538,
+          "ci95_high": 0.8400527000271419
+        },
+        "desc_temporal_mae": {
+          "mean": 0.3253503949880598,
+          "std": 0.026920094235107443,
+          "ci95_low": 0.29742791758111103,
+          "ci95_high": 0.35114138073958606
+        },
+        "desc_coupling_mae": {
+          "mean": 0.7995566797375008,
+          "std": 0.009231721305076141,
+          "ci95_low": 0.7891253607296554,
+          "ci95_high": 0.8066737508412674
+        },
+        "desc_tail_mode_mae": {
+          "mean": 0.8082864919140013,
+          "std": 0.01467740215335435,
+          "ci95_low": 0.7921522309705674,
+          "ci95_high": 0.8208469899233429
+        }
+      }
+    },
+    "same_marginal_diff_coupling": {
+      "raw_euclidean": {
+        "spearman": {
+          "mean": 0.017787002043001685,
+          "std": 0.04260241162373843,
+          "ci95_low": -0.031075419382403477,
+          "ci95_high": 0.04714906516609168
+        },
+        "precision@10": {
+          "mean": 0.15694444444444444,
+          "std": 0.02210526950332916,
+          "ci95_low": 0.1416666666666667,
+          "ci95_high": 0.18229166666666666
+        },
+        "local_w1@10": {
+          "mean": 1.217032874270113,
+          "std": 0.0072025606103413645,
+          "ci95_low": 1.2096912973263192,
+          "ci95_high": 1.2240878635825936
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1793134764410125,
+          "std": 0.009036617010453657,
+          "ci95_low": 1.1726544821420066,
+          "ci95_high": 1.1896002570537627
+        }
+      },
+      "mse_encoder": {
+        "spearman": {
+          "mean": 0.09459036820942258,
+          "std": 0.00981613414242248,
+          "ci95_low": 0.08732586241253633,
+          "ci95_high": 0.1057576530352889
+        },
+        "precision@10": {
+          "mean": 0.15520833333333336,
+          "std": 0.01401419171570179,
+          "ci95_low": 0.14375000000000002,
+          "ci95_high": 0.17083333333333336
+        },
+        "local_w1@10": {
+          "mean": 1.2153274212490262,
+          "std": 0.0060845738682411684,
+          "ci95_low": 1.210046630325406,
+          "ci95_high": 1.221981166256271
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1793134764410125,
+          "std": 0.009036617010453657,
+          "ci95_low": 1.1726544821420066,
+          "ci95_high": 1.1896002570537627
+        }
+      },
+      "ssl_encoder": {
+        "spearman": {
+          "mean": 0.39187589735758444,
+          "std": 0.06172428509708471,
+          "ci95_low": 0.3559965371573935,
+          "ci95_high": 0.4631484097888519
+        },
+        "precision@10": {
+          "mean": 0.21527777777777782,
+          "std": 0.017315913388599568,
+          "ci95_low": 0.19687500000000002,
+          "ci95_high": 0.23125000000000004
+        },
+        "local_w1@10": {
+          "mean": 1.204190458774608,
+          "std": 0.00839506647311095,
+          "ci95_low": 1.1989902828305743,
+          "ci95_high": 1.213875443972504
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1793134764410125,
+          "std": 0.009036617010453657,
+          "ci95_low": 1.1726544821420066,
+          "ci95_high": 1.1896002570537627
+        }
+      },
+      "fdar_dgce": {
+        "spearman": {
+          "mean": 0.8796966293077406,
+          "std": 0.019238352639028223,
+          "ci95_low": 0.8624017605852755,
+          "ci95_high": 0.9004179962995674
+        },
+        "precision@10": {
+          "mean": 0.32256944444444446,
+          "std": 0.02740857065536927,
+          "ci95_low": 0.29791666666666666,
+          "ci95_high": 0.3520833333333333
+        },
+        "local_w1@10": {
+          "mean": 1.191275987517593,
+          "std": 0.008784763595082571,
+          "ci95_low": 1.1840856446831178,
+          "ci95_high": 1.2010676336474007
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1793134764410125,
+          "std": 0.009036617010453657,
+          "ci95_low": 1.1726544821420066,
+          "ci95_high": 1.1896002570537627
+        },
+        "desc_location_mae": {
+          "mean": 0.8204085999440726,
+          "std": 0.03084144623369439,
+          "ci95_low": 0.7861666043175536,
+          "ci95_high": 0.846003623212861
+        },
+        "desc_temporal_mae": {
+          "mean": 0.8011374439859776,
+          "std": 0.02515454777184425,
+          "ci95_low": 0.779235138299661,
+          "ci95_high": 0.8286103409205857
+        },
+        "desc_coupling_mae": {
+          "mean": 0.27085785449198135,
+          "std": 0.03370682248513075,
+          "ci95_low": 0.23379961395256033,
+          "ci95_high": 0.2996906143194368
+        },
+        "desc_tail_mode_mae": {
+          "mean": 0.7994263108067776,
+          "std": 0.012151061747769793,
+          "ci95_low": 0.7865626361674091,
+          "ci95_high": 0.8107102309449497
+        }
+      }
+    },
+    "same_mv_diff_tail": {
+      "raw_euclidean": {
+        "spearman": {
+          "mean": 0.39567164559836754,
+          "std": 0.12324262790422928,
+          "ci95_low": 0.2534487039244431,
+          "ci95_high": 0.4710517788665746
+        },
+        "precision@10": {
+          "mean": 0.22881944444444446,
+          "std": 0.08675484629968219,
+          "ci95_low": 0.12916666666666668,
+          "ci95_high": 0.28750000000000003
+        },
+        "local_w1@10": {
+          "mean": 1.1891063972264944,
+          "std": 0.04822581249469099,
+          "ci95_low": 1.1399717891418144,
+          "ci95_high": 1.23636889254467
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1341687973562495,
+          "std": 0.031100432772594905,
+          "ci95_low": 1.1023160130206195,
+          "ci95_high": 1.1644578848210336
+        }
+      },
+      "mse_encoder": {
+        "spearman": {
+          "mean": 0.1414891212900062,
+          "std": 0.08726282659269134,
+          "ci95_low": 0.049309590816097926,
+          "ci95_high": 0.2228209285528345
+        },
+        "precision@10": {
+          "mean": 0.14270833333333335,
+          "std": 0.005799754544614615,
+          "ci95_low": 0.1375,
+          "ci95_high": 0.14895833333333336
+        },
+        "local_w1@10": {
+          "mean": 1.2105559899504696,
+          "std": 0.03995511038976744,
+          "ci95_low": 1.1691279427408736,
+          "ci95_high": 1.2488540553135812
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1341687973562495,
+          "std": 0.031100432772594905,
+          "ci95_low": 1.1023160130206195,
+          "ci95_high": 1.1644578848210336
+        }
+      },
+      "ssl_encoder": {
+        "spearman": {
+          "mean": -0.025512981510079677,
+          "std": 0.0482760615045057,
+          "ci95_low": -0.05999322349404632,
+          "ci95_high": 0.029660143567160926
+        },
+        "precision@10": {
+          "mean": 0.11493055555555555,
+          "std": 0.008419691425682042,
+          "ci95_low": 0.10729166666666667,
+          "ci95_high": 0.12395833333333334
+        },
+        "local_w1@10": {
+          "mean": 1.221031060087238,
+          "std": 0.036519270625613665,
+          "ci95_low": 1.1816971498052709,
+          "ci95_high": 1.253861971832314
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1341687973562495,
+          "std": 0.031100432772594905,
+          "ci95_low": 1.1023160130206195,
+          "ci95_high": 1.1644578848210336
+        }
+      },
+      "fdar_dgce": {
+        "spearman": {
+          "mean": 0.39533144376802803,
+          "std": 0.06397450948255014,
+          "ci95_low": 0.33400200731332924,
+          "ci95_high": 0.4616579487095158
+        },
+        "precision@10": {
+          "mean": 0.1454861111111111,
+          "std": 0.035437085617147424,
+          "ci95_low": 0.109375,
+          "ci95_high": 0.18020833333333333
+        },
+        "local_w1@10": {
+          "mean": 1.2094324104937764,
+          "std": 0.034472923435060907,
+          "ci95_low": 1.1761658320893948,
+          "ci95_high": 1.2449967197717164
+        },
+        "oracle_local_w1@10": {
+          "mean": 1.1341687973562495,
+          "std": 0.031100432772594905,
+          "ci95_low": 1.1023160130206195,
+          "ci95_high": 1.1644578848210336
+        },
+        "desc_location_mae": {
+          "mean": 0.7888506340779234,
+          "std": 0.002378283882169736,
+          "ci95_low": 0.7863881957824214,
+          "ci95_high": 0.7911347219044859
+        },
+        "desc_temporal_mae": {
+          "mean": 0.4968707871584503,
+          "std": 0.13898995163167674,
+          "ci95_low": 0.39244812095477327,
+          "ci95_high": 0.6546289664555325
+        },
+        "desc_coupling_mae": {
+          "mean": 0.767322039254878,
+          "std": 0.02241255408568408,
+          "ci95_low": 0.7495444459318726,
+          "ci95_high": 0.7924985755500772
+        },
+        "desc_tail_mode_mae": {
+          "mean": 0.7437978684470753,
+          "std": 0.06075685801892371,
+          "ci95_low": 0.6737173293099169,
+          "ci95_high": 0.7816549308755513
+        }
+      }
+    },
+    "same_mv_diff_multimodal": {
+      "raw_euclidean": {
+        "spearman": {
+          "mean": -0.02909662189024925,
+          "std": 0.023372516265075683,
+          "ci95_low": -0.05598038166228661,
+          "ci95_high": -0.01359996416933783
+        },
+        "precision@10": {
+          "mean": 0.09722222222222222,
+          "std": 0.005923167399038889,
+          "ci95_low": 0.090625,
+          "ci95_high": 0.10208333333333335
+        },
+        "local_w1@10": {
+          "mean": 1.1124210742479708,
+          "std": 0.007866121264621473,
+          "ci95_low": 1.103374254977773,
+          "ci95_high": 1.117646024736487
+        },
+        "oracle_local_w1@10": {
+          "mean": 0.9756597741295945,
+          "std": 0.012897127014178373,
+          "ci95_low": 0.9639446282002989,
+          "ci95_high": 0.9894799096284602
+        }
+      },
+      "mse_encoder": {
+        "spearman": {
+          "mean": 0.1447955739781165,
+          "std": 0.11860063822942497,
+          "ci95_low": 0.03360091197432562,
+          "ci95_high": 0.2696238355300484
+        },
+        "precision@10": {
+          "mean": 0.14652777777777778,
+          "std": 0.008419691425682042,
+          "ci95_low": 0.1375,
+          "ci95_high": 0.15416666666666667
+        },
+        "local_w1@10": {
+          "mean": 1.0694220185749328,
+          "std": 0.010735740939206012,
+          "ci95_low": 1.0575736296603713,
+          "ci95_high": 1.078503410145274
+        },
+        "oracle_local_w1@10": {
+          "mean": 0.9756597741295945,
+          "std": 0.012897127014178373,
+          "ci95_low": 0.9639446282002989,
+          "ci95_high": 0.9894799096284602
+        }
+      },
+      "ssl_encoder": {
+        "spearman": {
+          "mean": 0.21429478559235204,
+          "std": 0.011214051616141835,
+          "ci95_low": 0.2035594966287638,
+          "ci95_high": 0.22593300674624647
+        },
+        "precision@10": {
+          "mean": 0.14305555555555557,
+          "std": 0.013753682166901631,
+          "ci95_low": 0.12812500000000002,
+          "ci95_high": 0.15520833333333334
+        },
+        "local_w1@10": {
+          "mean": 1.0584304628134467,
+          "std": 0.012054096030332036,
+          "ci95_low": 1.050997073797698,
+          "ci95_high": 1.0723383190271265
+        },
+        "oracle_local_w1@10": {
+          "mean": 0.9756597741295945,
+          "std": 0.012897127014178373,
+          "ci95_low": 0.9639446282002989,
+          "ci95_high": 0.9894799096284602
+        }
+      },
+      "fdar_dgce": {
+        "spearman": {
+          "mean": 0.9064966031322023,
+          "std": 0.006038391781677019,
+          "ci95_low": 0.900125100691756,
+          "ci95_high": 0.9121349331580024
+        },
+        "precision@10": {
+          "mean": 0.16631944444444444,
+          "std": 0.01184633479807778,
+          "ci95_low": 0.15312499999999998,
+          "ci95_high": 0.17604166666666668
+        },
+        "local_w1@10": {
+          "mean": 1.0208099156891615,
+          "std": 0.011310051256311739,
+          "ci95_low": 1.0119220874748251,
+          "ci95_high": 1.0335406954067239
+        },
+        "oracle_local_w1@10": {
+          "mean": 0.9756597741295945,
+          "std": 0.012897127014178373,
+          "ci95_low": 0.9639446282002989,
+          "ci95_high": 0.9894799096284602
+        },
+        "desc_location_mae": {
+          "mean": 0.7343105445327264,
+          "std": 0.038725230528115016,
+          "ci95_low": 0.6982343727693747,
+          "ci95_high": 0.7752293177430537
+        },
+        "desc_temporal_mae": {
+          "mean": 0.3206143826559002,
+          "std": 0.0021745786854681136,
+          "ci95_low": 0.3181882173549108,
+          "ci95_high": 0.32238789720100713
+        },
+        "desc_coupling_mae": {
+          "mean": 0.16564829257782346,
+          "std": 0.020259024751226526,
+          "ci95_low": 0.14466986260910442,
+          "ci95_high": 0.18510172481225406
+        },
+        "desc_tail_mode_mae": {
+          "mean": 0.6331760479743703,
+          "std": 0.0049049295027635805,
+          "ci95_low": 0.630342206160687,
+          "ci95_high": 0.6388397722506117
+        }
+      }
+    }
+  },
+  "runs": {
+    "same_mean_diff_var": {
+      "raw_euclidean": [
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 42,
+          "cache_key": "diag_same_mean_diff_var_42",
+          "validation": {
+            "spearman": 0.9493811415028232,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.9390224022489736,
+            "anchor_spearman_std": 0.02193332943699204,
+            "precision@5": 0.3770833333333334,
+            "precision@10": 0.540625,
+            "precision@20": 0.7744791666666666,
+            "precision@10_ci_low": 0.5177083333333333,
+            "precision@10_ci_high": 0.5624999999999999
+          },
+          "test": {
+            "spearman": 0.9543612910622147,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.947715263474139,
+            "anchor_spearman_std": 0.017820052365928152,
+            "precision@5": 0.26875,
+            "precision@10": 0.4947916666666667,
+            "precision@20": 0.7859375000000001,
+            "precision@10_ci_low": 0.4676822916666666,
+            "precision@10_ci_high": 0.5229166666666667,
+            "local_w1@10": 0.8950756452738512,
+            "local_w1@10_std": 0.37892342732542716,
+            "oracle_local_w1@10": 0.8875687119068886,
+            "local_w1@10_gap": 0.00750693336696262,
+            "local_w1@10_ci_low": 0.8150690917437103,
+            "local_w1@10_ci_high": 0.9697757079909762
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 102,
+          "cache_key": "diag_same_mean_diff_var_102",
+          "validation": {
+            "spearman": 0.9454275255238982,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.9403282766424038,
+            "anchor_spearman_std": 0.0175767969969133,
+            "precision@5": 0.44375000000000003,
+            "precision@10": 0.6927083333333334,
+            "precision@20": 0.8421875,
+            "precision@10_ci_low": 0.6687239583333332,
+            "precision@10_ci_high": 0.7197916666666666
+          },
+          "test": {
+            "spearman": 0.9552548751353268,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.9491446785181038,
+            "anchor_spearman_std": 0.017347964082980817,
+            "precision@5": 0.47500000000000003,
+            "precision@10": 0.5958333333333333,
+            "precision@20": 0.7942708333333334,
+            "precision@10_ci_low": 0.5697656249999999,
+            "precision@10_ci_high": 0.6198177083333333,
+            "local_w1@10": 0.9298837025246501,
+            "local_w1@10_std": 0.35538769903484635,
+            "oracle_local_w1@10": 0.920562937900662,
+            "local_w1@10_gap": 0.00932076462398812,
+            "local_w1@10_ci_low": 0.8565033392950109,
+            "local_w1@10_ci_high": 1.0026120753966163
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 202,
+          "cache_key": "diag_same_mean_diff_var_202",
+          "validation": {
+            "spearman": 0.9564531684965967,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.9490144701847706,
+            "anchor_spearman_std": 0.01722002626233271,
+            "precision@5": 0.4750000000000001,
+            "precision@10": 0.6177083333333333,
+            "precision@20": 0.7796875,
+            "precision@10_ci_low": 0.59375,
+            "precision@10_ci_high": 0.6427083333333333
+          },
+          "test": {
+            "spearman": 0.9497260395526428,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.9465437196715193,
+            "anchor_spearman_std": 0.018092583092493956,
+            "precision@5": 0.3875,
+            "precision@10": 0.6333333333333333,
+            "precision@20": 0.8067708333333333,
+            "precision@10_ci_low": 0.6010416666666667,
+            "precision@10_ci_high": 0.6635677083333333,
+            "local_w1@10": 0.8883253489596526,
+            "local_w1@10_std": 0.36120081160777034,
+            "oracle_local_w1@10": 0.88004321258156,
+            "local_w1@10_gap": 0.008282136378092608,
+            "local_w1@10_ci_low": 0.8165181209782921,
+            "local_w1@10_ci_high": 0.9620660563468822
+          }
+        }
+      ],
+      "mse_encoder": [
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 42,
+          "best_epoch": 2,
+          "best_val_mse": 0.9371191263198853,
+          "cache_key": "diag_same_mean_diff_var_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_42/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.6628811832740755,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.49643859065882795,
+            "anchor_spearman_std": 0.25371200481789147,
+            "precision@5": 0.11041666666666668,
+            "precision@10": 0.2104166666666667,
+            "precision@20": 0.3515625,
+            "precision@10_ci_low": 0.18125,
+            "precision@10_ci_high": 0.24169270833333334
+          },
+          "test": {
+            "spearman": 0.6198375268925382,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.4945338741366547,
+            "anchor_spearman_std": 0.26501149170579014,
+            "precision@5": 0.125,
+            "precision@10": 0.2416666666666667,
+            "precision@20": 0.4005208333333334,
+            "precision@10_ci_low": 0.20000000000000004,
+            "precision@10_ci_high": 0.2844010416666667,
+            "local_w1@10": 0.9873456881229071,
+            "local_w1@10_std": 0.41748235363279385,
+            "oracle_local_w1@10": 0.8875687119068886,
+            "local_w1@10_gap": 0.09977697621601855,
+            "local_w1@10_ci_low": 0.8992808984352116,
+            "local_w1@10_ci_high": 1.0698575418157388
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 102,
+          "best_epoch": 2,
+          "best_val_mse": 1.0509322881698608,
+          "cache_key": "diag_same_mean_diff_var_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_102/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.6322148465215633,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.5223927713232549,
+            "anchor_spearman_std": 0.18896550194492204,
+            "precision@5": 0.11458333333333333,
+            "precision@10": 0.25104166666666666,
+            "precision@20": 0.41770833333333335,
+            "precision@10_ci_low": 0.21666666666666667,
+            "precision@10_ci_high": 0.2895833333333333
+          },
+          "test": {
+            "spearman": 0.6352426504927426,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.5233191022769691,
+            "anchor_spearman_std": 0.22728638132161882,
+            "precision@5": 0.12916666666666668,
+            "precision@10": 0.24583333333333335,
+            "precision@20": 0.4156250000000001,
+            "precision@10_ci_low": 0.2114583333333334,
+            "precision@10_ci_high": 0.280234375,
+            "local_w1@10": 1.0254081982124739,
+            "local_w1@10_std": 0.37421553301488475,
+            "oracle_local_w1@10": 0.920562937900662,
+            "local_w1@10_gap": 0.10484526031181185,
+            "local_w1@10_ci_low": 0.9483433796645102,
+            "local_w1@10_ci_high": 1.1020702789313932
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 202,
+          "best_epoch": 2,
+          "best_val_mse": 0.9396581053733826,
+          "cache_key": "diag_same_mean_diff_var_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_202/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.6702216677565502,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.5018595149776036,
+            "anchor_spearman_std": 0.23517509193064148,
+            "precision@5": 0.11666666666666668,
+            "precision@10": 0.21875,
+            "precision@20": 0.3661458333333334,
+            "precision@10_ci_low": 0.18958333333333335,
+            "precision@10_ci_high": 0.24583333333333332
+          },
+          "test": {
+            "spearman": 0.6054176769799005,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.4562007162187383,
+            "anchor_spearman_std": 0.2628744303065137,
+            "precision@5": 0.10625,
+            "precision@10": 0.2197916666666667,
+            "precision@20": 0.3541666666666667,
+            "precision@10_ci_low": 0.18125000000000002,
+            "precision@10_ci_high": 0.25729166666666664,
+            "local_w1@10": 0.9946091442152029,
+            "local_w1@10_std": 0.3762705538064165,
+            "oracle_local_w1@10": 0.88004321258156,
+            "local_w1@10_gap": 0.11456593163364281,
+            "local_w1@10_ci_low": 0.9198779173098846,
+            "local_w1@10_ci_high": 1.070714514164425
+          }
+        }
+      ],
+      "ssl_encoder": [
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 42,
+          "best_epoch": 54,
+          "best_val_ssl_loss": 0.7110820412635803,
+          "cache_key": "diag_same_mean_diff_var_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_42/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.14720556634770676,
+            "spearman_pvalue": 1.648521700480381e-23,
+            "anchor_spearman_mean": 0.05520600037327361,
+            "anchor_spearman_std": 0.41543900968196795,
+            "precision@5": 0.04791666666666666,
+            "precision@10": 0.11354166666666667,
+            "precision@20": 0.2265625,
+            "precision@10_ci_low": 0.08541666666666665,
+            "precision@10_ci_high": 0.14479166666666668
+          },
+          "test": {
+            "spearman": 0.131427405734567,
+            "spearman_pvalue": 5.046290150872415e-19,
+            "anchor_spearman_mean": 0.03643483022654417,
+            "anchor_spearman_std": 0.5200501348382819,
+            "precision@5": 0.08750000000000001,
+            "precision@10": 0.13645833333333335,
+            "precision@20": 0.23958333333333334,
+            "precision@10_ci_low": 0.10000000000000002,
+            "precision@10_ci_high": 0.17919270833333334,
+            "local_w1@10": 1.1126945523821545,
+            "local_w1@10_std": 0.45166485556007335,
+            "oracle_local_w1@10": 0.8875687119068886,
+            "local_w1@10_gap": 0.22512584047526596,
+            "local_w1@10_ci_low": 1.0166515021745708,
+            "local_w1@10_ci_high": 1.1993866401939342
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 102,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.68183234333992,
+          "cache_key": "diag_same_mean_diff_var_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_102/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": -0.03707589760641306,
+            "spearman_pvalue": 0.012285802769635095,
+            "anchor_spearman_mean": -0.06375090402202314,
+            "anchor_spearman_std": 0.4182737732563895,
+            "precision@5": 0.06874999999999999,
+            "precision@10": 0.0979166666666667,
+            "precision@20": 0.1963541666666667,
+            "precision@10_ci_low": 0.06979166666666667,
+            "precision@10_ci_high": 0.13124999999999998
+          },
+          "test": {
+            "spearman": 0.034109536105644586,
+            "spearman_pvalue": 0.021257488108550857,
+            "anchor_spearman_mean": -0.02972876423105637,
+            "anchor_spearman_std": 0.424149632073859,
+            "precision@5": 0.05000000000000001,
+            "precision@10": 0.10520833333333335,
+            "precision@20": 0.1890625,
+            "precision@10_ci_low": 0.07812500000000001,
+            "precision@10_ci_high": 0.13645833333333335,
+            "local_w1@10": 1.1640161838227703,
+            "local_w1@10_std": 0.3996633355589889,
+            "oracle_local_w1@10": 0.920562937900662,
+            "local_w1@10_gap": 0.24345324592210826,
+            "local_w1@10_ci_low": 1.0835901944110315,
+            "local_w1@10_ci_high": 1.2446160414619645
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 202,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.7100410163402557,
+          "cache_key": "diag_same_mean_diff_var_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_202/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.157604898158095,
+            "spearman_pvalue": 9.460881619581068e-27,
+            "anchor_spearman_mean": 0.06147116461366181,
+            "anchor_spearman_std": 0.41217696235722734,
+            "precision@5": 0.05000000000000001,
+            "precision@10": 0.10416666666666667,
+            "precision@20": 0.21614583333333334,
+            "precision@10_ci_low": 0.07705729166666668,
+            "precision@10_ci_high": 0.13229166666666667
+          },
+          "test": {
+            "spearman": 0.08620656061663876,
+            "spearman_pvalue": 5.5229286572123876e-09,
+            "anchor_spearman_mean": 0.008901992347891007,
+            "anchor_spearman_std": 0.44947713829030156,
+            "precision@5": 0.05416666666666667,
+            "precision@10": 0.12395833333333334,
+            "precision@20": 0.21822916666666667,
+            "precision@10_ci_low": 0.0926822916666667,
+            "precision@10_ci_high": 0.15625000000000003,
+            "local_w1@10": 1.1102258513155479,
+            "local_w1@10_std": 0.4065681501884013,
+            "oracle_local_w1@10": 0.88004321258156,
+            "local_w1@10_gap": 0.2301826387339878,
+            "local_w1@10_ci_low": 1.0294137596411579,
+            "local_w1@10_ci_high": 1.1918880547390274
+          }
+        }
+      ],
+      "fdar_dgce": [
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 42,
+          "best_epoch": 46,
+          "best_val_score": 0.8942076755809483,
+          "cache_key": "diag_same_mean_diff_var_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_42/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.9117414860176739,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7782289625326615,
+            "anchor_spearman_std": 0.1967745040451336,
+            "precision@5": 0.08958333333333335,
+            "precision@10": 0.23645833333333335,
+            "precision@20": 0.4708333333333334,
+            "precision@10_ci_low": 0.18645833333333336,
+            "precision@10_ci_high": 0.28541666666666665,
+            "desc_location_mae": 0.7935863265429264,
+            "desc_location_rmse": 1.0966892275577362,
+            "desc_location_r2": -0.21690933389145117,
+            "desc_temporal_mae": 0.3886312372595967,
+            "desc_temporal_rmse": 0.6280579110878349,
+            "desc_temporal_r2": 0.6205721304246257,
+            "desc_coupling_mae": 0.8285768438931094,
+            "desc_coupling_rmse": 1.0346258818733354,
+            "desc_coupling_r2": -0.08437198540778956,
+            "desc_tail_mode_mae": 0.5375818002071518,
+            "desc_tail_mode_rmse": 0.7701962525909546,
+            "desc_tail_mode_r2": 0.41514827192235837,
+            "desc_overall_mae": 0.6370940519756961
+          },
+          "test": {
+            "spearman": 0.9039898629920221,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7749761857244012,
+            "anchor_spearman_std": 0.23038103737242693,
+            "precision@5": 0.11666666666666668,
+            "precision@10": 0.240625,
+            "precision@20": 0.5057291666666667,
+            "precision@10_ci_low": 0.19270833333333334,
+            "precision@10_ci_high": 0.29481770833333326,
+            "local_w1@10": 0.9756773729851149,
+            "local_w1@10_std": 0.4515925360570799,
+            "oracle_local_w1@10": 0.8875687119068886,
+            "local_w1@10_gap": 0.08810866107822635,
+            "local_w1@10_ci_low": 0.8805907914791271,
+            "local_w1@10_ci_high": 1.0665401707289954,
+            "desc_location_mae": 0.8229229273360715,
+            "desc_location_rmse": 1.1377517910285566,
+            "desc_location_r2": -0.1850340514806046,
+            "desc_temporal_mae": 0.3913729727302376,
+            "desc_temporal_rmse": 0.6256040780778889,
+            "desc_temporal_r2": 0.6479410380947117,
+            "desc_coupling_mae": 0.8473220853861236,
+            "desc_coupling_rmse": 1.0584477817557632,
+            "desc_coupling_r2": -0.0874917366866439,
+            "desc_tail_mode_mae": 0.559796450633564,
+            "desc_tail_mode_rmse": 0.7999524974826444,
+            "desc_tail_mode_r2": 0.40714607899892763,
+            "desc_overall_mae": 0.6553536090214991
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 102,
+          "best_epoch": 42,
+          "best_val_score": 0.8941976840445335,
+          "cache_key": "diag_same_mean_diff_var_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_102/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.9119087974378403,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7386607934397164,
+            "anchor_spearman_std": 0.31399904346844487,
+            "precision@5": 0.125,
+            "precision@10": 0.23750000000000002,
+            "precision@20": 0.4828124999999999,
+            "precision@10_ci_low": 0.18958333333333333,
+            "precision@10_ci_high": 0.292734375,
+            "desc_location_mae": 0.7958494848222981,
+            "desc_location_rmse": 1.0867881613903037,
+            "desc_location_r2": -0.09460276600610995,
+            "desc_temporal_mae": 0.3626457101714474,
+            "desc_temporal_rmse": 0.6058497458077248,
+            "desc_temporal_r2": 0.6093217957165571,
+            "desc_coupling_mae": 0.855835518395858,
+            "desc_coupling_rmse": 1.0746815863325514,
+            "desc_coupling_r2": -0.07398906628493496,
+            "desc_tail_mode_mae": 0.532831968717654,
+            "desc_tail_mode_rmse": 0.7600927968179811,
+            "desc_tail_mode_r2": 0.39805876282473807,
+            "desc_overall_mae": 0.6367906705268144
+          },
+          "test": {
+            "spearman": 0.9288708195218424,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.750799767870474,
+            "anchor_spearman_std": 0.29266427081261914,
+            "precision@5": 0.12291666666666667,
+            "precision@10": 0.23645833333333335,
+            "precision@20": 0.48072916666666665,
+            "precision@10_ci_low": 0.18643229166666667,
+            "precision@10_ci_high": 0.28854166666666664,
+            "local_w1@10": 1.0138806793626438,
+            "local_w1@10_std": 0.43297628433007307,
+            "oracle_local_w1@10": 0.920562937900662,
+            "local_w1@10_gap": 0.0933177414619818,
+            "local_w1@10_ci_low": 0.9282125864206506,
+            "local_w1@10_ci_high": 1.1043185218098344,
+            "desc_location_mae": 0.751518612166016,
+            "desc_location_rmse": 1.0318616277618342,
+            "desc_location_r2": -0.09666328457203521,
+            "desc_temporal_mae": 0.3645324063170666,
+            "desc_temporal_rmse": 0.6138132248072816,
+            "desc_temporal_r2": 0.63536663909097,
+            "desc_coupling_mae": 0.832343474415818,
+            "desc_coupling_rmse": 1.0490159711572034,
+            "desc_coupling_r2": -0.06358832924471947,
+            "desc_tail_mode_mae": 0.5295748649947983,
+            "desc_tail_mode_rmse": 0.7624808470805634,
+            "desc_tail_mode_r2": 0.42601823076970413,
+            "desc_overall_mae": 0.6194923394734247
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mean_diff_var",
+          "seed": 202,
+          "best_epoch": 50,
+          "best_val_score": 0.9137102031722811,
+          "cache_key": "diag_same_mean_diff_var_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mean_diff_var/seed_202/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.9307353371396807,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7861327395949981,
+            "anchor_spearman_std": 0.19946501555702278,
+            "precision@5": 0.125,
+            "precision@10": 0.23749999999999996,
+            "precision@20": 0.47291666666666665,
+            "precision@10_ci_low": 0.19372395833333333,
+            "precision@10_ci_high": 0.28541666666666665,
+            "desc_location_mae": 0.7675804138864589,
+            "desc_location_rmse": 1.0443422314371138,
+            "desc_location_r2": -0.164911528419333,
+            "desc_temporal_mae": 0.35235961347476,
+            "desc_temporal_rmse": 0.5955644078704371,
+            "desc_temporal_r2": 0.6270034186770383,
+            "desc_coupling_mae": 0.832736926110997,
+            "desc_coupling_rmse": 1.0436266968140673,
+            "desc_coupling_r2": -0.09044944235828978,
+            "desc_tail_mode_mae": 0.5280225083323874,
+            "desc_tail_mode_rmse": 0.7584490815608034,
+            "desc_tail_mode_r2": 0.39988709366787956,
+            "desc_overall_mae": 0.6201748654511509
+          },
+          "test": {
+            "spearman": 0.9179556921895964,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7698854224990668,
+            "anchor_spearman_std": 0.22765343073455788,
+            "precision@5": 0.15000000000000002,
+            "precision@10": 0.24479166666666666,
+            "precision@20": 0.4677083333333334,
+            "precision@10_ci_low": 0.1926822916666667,
+            "precision@10_ci_high": 0.2979427083333333,
+            "local_w1@10": 0.9695195104132838,
+            "local_w1@10_std": 0.4200220017947992,
+            "oracle_local_w1@10": 0.88004321258156,
+            "local_w1@10_gap": 0.08947629783172373,
+            "local_w1@10_ci_low": 0.8875491348719952,
+            "local_w1@10_ci_high": 1.054228247448191,
+            "desc_location_mae": 0.8016137920420923,
+            "desc_location_rmse": 1.1016093469501018,
+            "desc_location_r2": -0.2454819850730836,
+            "desc_temporal_mae": 0.3765561666120448,
+            "desc_temporal_rmse": 0.6255326474738638,
+            "desc_temporal_r2": 0.6300151433592638,
+            "desc_coupling_mae": 0.8338377142242219,
+            "desc_coupling_rmse": 1.0451822402243693,
+            "desc_coupling_r2": -0.08069286887950478,
+            "desc_tail_mode_mae": 0.538455045237956,
+            "desc_tail_mode_rmse": 0.7745564587955189,
+            "desc_tail_mode_r2": 0.4151460730828477,
+            "desc_overall_mae": 0.6376156795290787
+          }
+        }
+      ]
+    },
+    "same_mv_diff_temporal": {
+      "raw_euclidean": [
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 42,
+          "cache_key": "diag_same_mv_diff_temporal_42",
+          "validation": {
+            "spearman": -0.03473252882245126,
+            "spearman_pvalue": 0.01900285777024416,
+            "anchor_spearman_mean": -0.024883789427025012,
+            "anchor_spearman_std": 0.08208389829883701,
+            "precision@5": 0.052083333333333336,
+            "precision@10": 0.1166666666666667,
+            "precision@20": 0.23854166666666665,
+            "precision@10_ci_low": 0.09895833333333333,
+            "precision@10_ci_high": 0.134375
+          },
+          "test": {
+            "spearman": 0.009792874054000294,
+            "spearman_pvalue": 0.508531820148438,
+            "anchor_spearman_mean": 0.01949800531914894,
+            "anchor_spearman_std": 0.09744186057029051,
+            "precision@5": 0.1625,
+            "precision@10": 0.21354166666666666,
+            "precision@20": 0.29062499999999997,
+            "precision@10_ci_low": 0.19375,
+            "precision@10_ci_high": 0.2333333333333333,
+            "local_w1@10": 1.1924264966977909,
+            "local_w1@10_std": 0.04343933438862076,
+            "oracle_local_w1@10": 1.1532485896033602,
+            "local_w1@10_gap": 0.0391779070944307,
+            "local_w1@10_ci_low": 1.1834006646621413,
+            "local_w1@10_ci_high": 1.201448124294642
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 102,
+          "cache_key": "diag_same_mv_diff_temporal_102",
+          "validation": {
+            "spearman": 0.005816871377134085,
+            "spearman_pvalue": 0.6945440273760712,
+            "anchor_spearman_mean": 0.01842601017170586,
+            "anchor_spearman_std": 0.09527167758845631,
+            "precision@5": 0.12083333333333333,
+            "precision@10": 0.1864583333333333,
+            "precision@20": 0.2953125,
+            "precision@10_ci_low": 0.16041666666666668,
+            "precision@10_ci_high": 0.21250000000000002
+          },
+          "test": {
+            "spearman": 0.08315306668059552,
+            "spearman_pvalue": 1.8729773541626897e-08,
+            "anchor_spearman_mean": 0.05843044279581933,
+            "anchor_spearman_std": 0.09183952180297246,
+            "precision@5": 0.09791666666666667,
+            "precision@10": 0.16666666666666666,
+            "precision@20": 0.2786458333333333,
+            "precision@10_ci_low": 0.14479166666666668,
+            "precision@10_ci_high": 0.1885416666666667,
+            "local_w1@10": 1.1983065827202415,
+            "local_w1@10_std": 0.04034892670143017,
+            "oracle_local_w1@10": 1.1618748655491746,
+            "local_w1@10_gap": 0.03643171717106686,
+            "local_w1@10_ci_low": 1.1901246316998333,
+            "local_w1@10_ci_high": 1.206490709847902
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 202,
+          "cache_key": "diag_same_mv_diff_temporal_202",
+          "validation": {
+            "spearman": 0.10282546911981962,
+            "spearman_pvalue": 3.3996831648391736e-12,
+            "anchor_spearman_mean": 0.0906562801969684,
+            "anchor_spearman_std": 0.07972179393626133,
+            "precision@5": 0.1791666666666666,
+            "precision@10": 0.21354166666666666,
+            "precision@20": 0.3072916666666667,
+            "precision@10_ci_low": 0.1926822916666667,
+            "precision@10_ci_high": 0.23544270833333333
+          },
+          "test": {
+            "spearman": 0.012672354886208905,
+            "spearman_pvalue": 0.39225468515684736,
+            "anchor_spearman_mean": 0.01592507698768197,
+            "anchor_spearman_std": 0.10194906078943344,
+            "precision@5": 0.15624999999999997,
+            "precision@10": 0.23645833333333333,
+            "precision@20": 0.3083333333333333,
+            "precision@10_ci_low": 0.21458333333333335,
+            "precision@10_ci_high": 0.25833333333333336,
+            "local_w1@10": 1.184514801378844,
+            "local_w1@10_std": 0.05073358384844437,
+            "oracle_local_w1@10": 1.1460481058927934,
+            "local_w1@10_gap": 0.03846669548605064,
+            "local_w1@10_ci_low": 1.174122084257941,
+            "local_w1@10_ci_high": 1.1943911881033276
+          }
+        }
+      ],
+      "mse_encoder": [
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 42,
+          "best_epoch": 2,
+          "best_val_mse": 0.9890109896659851,
+          "cache_key": "diag_same_mv_diff_temporal_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_42/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": -0.042491331185681096,
+            "spearman_pvalue": 0.0041066088404184175,
+            "anchor_spearman_mean": -0.03835838349197462,
+            "anchor_spearman_std": 0.16243844819999947,
+            "precision@5": 0.05000000000000001,
+            "precision@10": 0.10208333333333335,
+            "precision@20": 0.2098958333333333,
+            "precision@10_ci_low": 0.08330729166666669,
+            "precision@10_ci_high": 0.12291666666666667
+          },
+          "test": {
+            "spearman": -0.08675004008659458,
+            "spearman_pvalue": 4.424296803807566e-09,
+            "anchor_spearman_mean": -0.06988921355916387,
+            "anchor_spearman_std": 0.2210824644685889,
+            "precision@5": 0.06875000000000002,
+            "precision@10": 0.11145833333333333,
+            "precision@20": 0.19374999999999998,
+            "precision@10_ci_low": 0.08958333333333333,
+            "precision@10_ci_high": 0.13749999999999998,
+            "local_w1@10": 1.1987713337191623,
+            "local_w1@10_std": 0.05133165070593177,
+            "oracle_local_w1@10": 1.1532485896033602,
+            "local_w1@10_gap": 0.04552274411580215,
+            "local_w1@10_ci_low": 1.1882369957559296,
+            "local_w1@10_ci_high": 1.2094546132538735
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 102,
+          "best_epoch": 2,
+          "best_val_mse": 1.0007752180099487,
+          "cache_key": "diag_same_mv_diff_temporal_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_102/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": -0.043673292980652,
+            "spearman_pvalue": 0.0031802188341326296,
+            "anchor_spearman_mean": -0.044784813596491224,
+            "anchor_spearman_std": 0.2317474184245841,
+            "precision@5": 0.07916666666666668,
+            "precision@10": 0.12916666666666668,
+            "precision@20": 0.21614583333333334,
+            "precision@10_ci_low": 0.10729166666666667,
+            "precision@10_ci_high": 0.15
+          },
+          "test": {
+            "spearman": 0.047463669380936505,
+            "spearman_pvalue": 0.0013457340646190856,
+            "anchor_spearman_mean": 0.029794232922732377,
+            "anchor_spearman_std": 0.2550209167504695,
+            "precision@5": 0.052083333333333336,
+            "precision@10": 0.11041666666666668,
+            "precision@20": 0.2125,
+            "precision@10_ci_low": 0.08645833333333335,
+            "precision@10_ci_high": 0.134375,
+            "local_w1@10": 1.2021925588782965,
+            "local_w1@10_std": 0.0442815739480217,
+            "oracle_local_w1@10": 1.1618748655491746,
+            "local_w1@10_gap": 0.04031769332912183,
+            "local_w1@10_ci_low": 1.1931785562130681,
+            "local_w1@10_ci_high": 1.2109912435625876
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 202,
+          "best_epoch": 2,
+          "best_val_mse": 0.9674901366233826,
+          "cache_key": "diag_same_mv_diff_temporal_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_202/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": -0.08032895524862785,
+            "spearman_pvalue": 5.5811159856517245e-08,
+            "anchor_spearman_mean": -0.057508790293092804,
+            "anchor_spearman_std": 0.20837736573069676,
+            "precision@5": 0.052083333333333336,
+            "precision@10": 0.11041666666666668,
+            "precision@20": 0.2171875,
+            "precision@10_ci_low": 0.08645833333333335,
+            "precision@10_ci_high": 0.136484375
+          },
+          "test": {
+            "spearman": -0.047546193832691465,
+            "spearman_pvalue": 0.0013198671204193405,
+            "anchor_spearman_mean": -0.037895582540126906,
+            "anchor_spearman_std": 0.21149417851854746,
+            "precision@5": 0.052083333333333336,
+            "precision@10": 0.11562500000000002,
+            "precision@20": 0.20572916666666666,
+            "precision@10_ci_low": 0.09270833333333335,
+            "precision@10_ci_high": 0.13854166666666667,
+            "local_w1@10": 1.1956980816897638,
+            "local_w1@10_std": 0.05170526246202673,
+            "oracle_local_w1@10": 1.1460481058927934,
+            "local_w1@10_gap": 0.04964997579697039,
+            "local_w1@10_ci_low": 1.185574881409121,
+            "local_w1@10_ci_high": 1.2056145573118764
+          }
+        }
+      ],
+      "ssl_encoder": [
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 42,
+          "best_epoch": 54,
+          "best_val_ssl_loss": 0.7355381548404694,
+          "cache_key": "diag_same_mv_diff_temporal_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_42/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": -0.055120687768709126,
+            "spearman_pvalue": 0.00019610026730570816,
+            "anchor_spearman_mean": -0.03502472937663307,
+            "anchor_spearman_std": 0.3593565155934283,
+            "precision@5": 0.041666666666666664,
+            "precision@10": 0.090625,
+            "precision@20": 0.20781249999999996,
+            "precision@10_ci_low": 0.0645572916666667,
+            "precision@10_ci_high": 0.11669270833333333
+          },
+          "test": {
+            "spearman": 0.01939793442697176,
+            "spearman_pvalue": 0.1903097331010417,
+            "anchor_spearman_mean": 0.030860833100037326,
+            "anchor_spearman_std": 0.4127906163876302,
+            "precision@5": 0.05625,
+            "precision@10": 0.11041666666666668,
+            "precision@20": 0.21302083333333333,
+            "precision@10_ci_low": 0.08125,
+            "precision@10_ci_high": 0.1416666666666667,
+            "local_w1@10": 1.193410009895872,
+            "local_w1@10_std": 0.058566512309808694,
+            "oracle_local_w1@10": 1.1532485896033602,
+            "local_w1@10_gap": 0.040161420292511796,
+            "local_w1@10_ci_low": 1.1815003310540673,
+            "local_w1@10_ci_high": 1.206053170915736
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 102,
+          "best_epoch": 51,
+          "best_val_ssl_loss": 0.6919997930526733,
+          "cache_key": "diag_same_mv_diff_temporal_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_102/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.0367073084855571,
+            "spearman_pvalue": 0.013178138667170672,
+            "anchor_spearman_mean": 0.030294798665546855,
+            "anchor_spearman_std": 0.34696100597633656,
+            "precision@5": 0.043750000000000004,
+            "precision@10": 0.09270833333333334,
+            "precision@20": 0.2109375,
+            "precision@10_ci_low": 0.06979166666666668,
+            "precision@10_ci_high": 0.11562500000000002
+          },
+          "test": {
+            "spearman": 0.005079031268408967,
+            "spearman_pvalue": 0.731685843525815,
+            "anchor_spearman_mean": 0.009649851857036209,
+            "anchor_spearman_std": 0.35857377296999976,
+            "precision@5": 0.049999999999999996,
+            "precision@10": 0.10312500000000001,
+            "precision@20": 0.20677083333333335,
+            "precision@10_ci_low": 0.07708333333333334,
+            "precision@10_ci_high": 0.12916666666666668,
+            "local_w1@10": 1.2034073271744035,
+            "local_w1@10_std": 0.04808559989928731,
+            "oracle_local_w1@10": 1.1618748655491746,
+            "local_w1@10_gap": 0.041532461625228834,
+            "local_w1@10_ci_low": 1.1933838180161447,
+            "local_w1@10_ci_high": 1.2130326056030922
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 202,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.7413655519485474,
+          "cache_key": "diag_same_mv_diff_temporal_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_202/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": -0.03713567999705444,
+            "spearman_pvalue": 0.01214622995393481,
+            "anchor_spearman_mean": -0.012694305318847706,
+            "anchor_spearman_std": 0.3061246858707267,
+            "precision@5": 0.03333333333333333,
+            "precision@10": 0.08958333333333333,
+            "precision@20": 0.20885416666666667,
+            "precision@10_ci_low": 0.06664062500000002,
+            "precision@10_ci_high": 0.11458333333333333
+          },
+          "test": {
+            "spearman": 0.04376613619757878,
+            "spearman_pvalue": 0.003116209314269759,
+            "anchor_spearman_mean": 0.04407705183837254,
+            "anchor_spearman_std": 0.33554437729777636,
+            "precision@5": 0.05625,
+            "precision@10": 0.10208333333333335,
+            "precision@20": 0.22291666666666668,
+            "precision@10_ci_low": 0.07916666666666668,
+            "precision@10_ci_high": 0.1260416666666667,
+            "local_w1@10": 1.1933526787783666,
+            "local_w1@10_std": 0.05586127500579815,
+            "oracle_local_w1@10": 1.1460481058927934,
+            "local_w1@10_gap": 0.047304572885573215,
+            "local_w1@10_ci_low": 1.1821364701038255,
+            "local_w1@10_ci_high": 1.204139410155107
+          }
+        }
+      ],
+      "fdar_dgce": [
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 42,
+          "best_epoch": 60,
+          "best_val_score": 0.7897783540404307,
+          "cache_key": "diag_same_mv_diff_temporal_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_42/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.809518612197684,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.622910980076521,
+            "anchor_spearman_std": 0.3550619425383446,
+            "precision@5": 0.09375,
+            "precision@10": 0.23645833333333335,
+            "precision@20": 0.4848958333333333,
+            "precision@10_ci_low": 0.19062500000000002,
+            "precision@10_ci_high": 0.28125,
+            "desc_location_mae": 0.789475797749085,
+            "desc_location_rmse": 1.0177441010010748,
+            "desc_location_r2": -0.045438377421333165,
+            "desc_temporal_mae": 0.33855797488716033,
+            "desc_temporal_rmse": 0.5113321668922527,
+            "desc_temporal_r2": 0.7427466621869514,
+            "desc_coupling_mae": 0.7669911861827495,
+            "desc_coupling_rmse": 1.002814083991861,
+            "desc_coupling_r2": -0.013788466359525575,
+            "desc_tail_mode_mae": 0.8132124023279109,
+            "desc_tail_mode_rmse": 1.0173560175785559,
+            "desc_tail_mode_r2": -0.02817238990645854,
+            "desc_overall_mae": 0.6770593402867265
+          },
+          "test": {
+            "spearman": 0.8135073180129159,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.6018073149962673,
+            "anchor_spearman_std": 0.4097524290573385,
+            "precision@5": 0.10625,
+            "precision@10": 0.240625,
+            "precision@20": 0.46458333333333335,
+            "precision@10_ci_low": 0.19270833333333334,
+            "precision@10_ci_high": 0.29062499999999997,
+            "local_w1@10": 1.1729911143470133,
+            "local_w1@10_std": 0.07031708819725721,
+            "oracle_local_w1@10": 1.1532485896033602,
+            "local_w1@10_gap": 0.019742524743653123,
+            "local_w1@10_ci_low": 1.159057845683184,
+            "local_w1@10_ci_high": 1.187490121637085,
+            "desc_location_mae": 0.8400527000271419,
+            "desc_location_rmse": 1.093573923613202,
+            "desc_location_r2": -0.04279333573489308,
+            "desc_temporal_mae": 0.32748188664348216,
+            "desc_temporal_rmse": 0.5102787151897031,
+            "desc_temporal_r2": 0.7727562604223012,
+            "desc_coupling_mae": 0.7891253607296554,
+            "desc_coupling_rmse": 1.0277926760052065,
+            "desc_coupling_r2": -0.037566693999092626,
+            "desc_tail_mode_mae": 0.8208469899233429,
+            "desc_tail_mode_rmse": 1.0307792944833745,
+            "desc_tail_mode_r2": -0.03516979164580003,
+            "desc_overall_mae": 0.6943767343309056
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 102,
+          "best_epoch": 32,
+          "best_val_score": 0.8471441119646459,
+          "cache_key": "diag_same_mv_diff_temporal_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_102/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.8667367443179517,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.6749300111982084,
+            "anchor_spearman_std": 0.3044858870379194,
+            "precision@5": 0.10625,
+            "precision@10": 0.2197916666666667,
+            "precision@20": 0.4380208333333333,
+            "precision@10_ci_low": 0.16875000000000004,
+            "precision@10_ci_high": 0.2729166666666667,
+            "desc_location_mae": 0.8011428225426374,
+            "desc_location_rmse": 1.0317722163289522,
+            "desc_location_r2": -0.02594692473984761,
+            "desc_temporal_mae": 0.33711868746223356,
+            "desc_temporal_rmse": 0.5003848237565014,
+            "desc_temporal_r2": 0.7321716826447544,
+            "desc_coupling_mae": 0.8294819410062285,
+            "desc_coupling_rmse": 1.0739811916364919,
+            "desc_coupling_r2": -0.024476961783862716,
+            "desc_tail_mode_mae": 0.7959398762614806,
+            "desc_tail_mode_rmse": 1.0000107259542288,
+            "desc_tail_mode_r2": -0.026835574003380103,
+            "desc_overall_mae": 0.690920831818145
+          },
+          "test": {
+            "spearman": 0.8196140289240647,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.6590743397723031,
+            "anchor_spearman_std": 0.3143699096439361,
+            "precision@5": 0.10208333333333335,
+            "precision@10": 0.2114583333333334,
+            "precision@20": 0.453125,
+            "precision@10_ci_low": 0.15729166666666666,
+            "precision@10_ci_high": 0.26458333333333334,
+            "local_w1@10": 1.1819909771729895,
+            "local_w1@10_std": 0.06442464939469426,
+            "oracle_local_w1@10": 1.1618748655491746,
+            "local_w1@10_gap": 0.02011611162381488,
+            "local_w1@10_ci_low": 1.1686702334775714,
+            "local_w1@10_ci_high": 1.1951559377680612,
+            "desc_location_mae": 0.7789082980164538,
+            "desc_location_rmse": 1.0072215576724641,
+            "desc_location_r2": -0.040478702260215105,
+            "desc_temporal_mae": 0.35114138073958606,
+            "desc_temporal_rmse": 0.5190488910849442,
+            "desc_temporal_r2": 0.7431473481454419,
+            "desc_coupling_mae": 0.8028709276415793,
+            "desc_coupling_rmse": 1.0376159792816242,
+            "desc_coupling_r2": -0.02834944352331159,
+            "desc_tail_mode_mae": 0.7921522309705674,
+            "desc_tail_mode_rmse": 0.9952956402343988,
+            "desc_tail_mode_r2": -0.02344262899039551,
+            "desc_overall_mae": 0.6812682093420467
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_temporal",
+          "seed": 202,
+          "best_epoch": 50,
+          "best_val_score": 0.8279347225446257,
+          "cache_key": "diag_same_mv_diff_temporal_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_temporal/seed_202/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.8468030422348533,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7042770835684369,
+            "anchor_spearman_std": 0.27084396986111897,
+            "precision@5": 0.13125,
+            "precision@10": 0.2552083333333333,
+            "precision@20": 0.5234375,
+            "precision@10_ci_low": 0.21039062500000003,
+            "precision@10_ci_high": 0.30624999999999997,
+            "desc_location_mae": 0.7913506894853115,
+            "desc_location_rmse": 1.0202310928584424,
+            "desc_location_r2": -0.09185649741442492,
+            "desc_temporal_mae": 0.29694689924766254,
+            "desc_temporal_rmse": 0.476841436564835,
+            "desc_temporal_r2": 0.7603263754308367,
+            "desc_coupling_mae": 0.7783072539205811,
+            "desc_coupling_rmse": 1.0089724535050468,
+            "desc_coupling_r2": -0.06256199987696487,
+            "desc_tail_mode_mae": 0.8000827371608705,
+            "desc_tail_mode_rmse": 1.0066906255847272,
+            "desc_tail_mode_r2": -0.043430060912469814,
+            "desc_overall_mae": 0.6666718949536063
+          },
+          "test": {
+            "spearman": 0.8411464609504209,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.688940311216872,
+            "anchor_spearman_std": 0.3116926746662586,
+            "precision@5": 0.09791666666666667,
+            "precision@10": 0.25625,
+            "precision@20": 0.5119791666666668,
+            "precision@10_ci_low": 0.21145833333333333,
+            "precision@10_ci_high": 0.3031510416666667,
+            "local_w1@10": 1.1675827729286918,
+            "local_w1@10_std": 0.07173858052477679,
+            "oracle_local_w1@10": 1.1460481058927934,
+            "local_w1@10_gap": 0.021534667035898458,
+            "local_w1@10_ci_low": 1.153392843032377,
+            "local_w1@10_ci_high": 1.1813020918225916,
+            "desc_location_mae": 0.7938311601463032,
+            "desc_location_rmse": 1.0165567538046616,
+            "desc_location_r2": -0.07479834698907095,
+            "desc_temporal_mae": 0.29742791758111103,
+            "desc_temporal_rmse": 0.4943933821237246,
+            "desc_temporal_r2": 0.7745701624733425,
+            "desc_coupling_mae": 0.8066737508412674,
+            "desc_coupling_rmse": 1.0466008274809386,
+            "desc_coupling_r2": -0.052707987383135535,
+            "desc_tail_mode_mae": 0.8118602548480934,
+            "desc_tail_mode_rmse": 1.023253833561633,
+            "desc_tail_mode_r2": -0.0426384278323233,
+            "desc_overall_mae": 0.6774482708541938
+          }
+        }
+      ]
+    },
+    "same_marginal_diff_coupling": {
+      "raw_euclidean": [
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 42,
+          "cache_key": "diag_same_marginal_diff_coupling_42",
+          "validation": {
+            "spearman": -0.005816196511049385,
+            "spearman_pvalue": 0.6945776823766311,
+            "anchor_spearman_mean": -0.006863423653149093,
+            "anchor_spearman_std": 0.0902592004909601,
+            "precision@5": 0.0625,
+            "precision@10": 0.12916666666666668,
+            "precision@20": 0.23697916666666666,
+            "precision@10_ci_low": 0.10830729166666668,
+            "precision@10_ci_high": 0.14895833333333333
+          },
+          "test": {
+            "spearman": -0.031075419382403477,
+            "spearman_pvalue": 0.0358711249581891,
+            "anchor_spearman_mean": -0.02442113428518104,
+            "anchor_spearman_std": 0.16299195130645158,
+            "precision@5": 0.06666666666666667,
+            "precision@10": 0.1416666666666667,
+            "precision@20": 0.22968750000000002,
+            "precision@10_ci_low": 0.11979166666666667,
+            "precision@10_ci_high": 0.16770833333333335,
+            "local_w1@10": 1.2173194619014265,
+            "local_w1@10_std": 0.01402442066934089,
+            "oracle_local_w1@10": 1.1756856901272676,
+            "local_w1@10_gap": 0.041633771774158834,
+            "local_w1@10_ci_low": 1.214333008261398,
+            "local_w1@10_ci_high": 1.2200797053926655
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 102,
+          "cache_key": "diag_same_marginal_diff_coupling_102",
+          "validation": {
+            "spearman": -0.012111569202689756,
+            "spearman_pvalue": 0.41354390416006404,
+            "anchor_spearman_mean": -0.016334221997149397,
+            "anchor_spearman_std": 0.08145024961655555,
+            "precision@5": 0.06874999999999999,
+            "precision@10": 0.12187500000000001,
+            "precision@20": 0.22343749999999998,
+            "precision@10_ci_low": 0.10208333333333335,
+            "precision@10_ci_high": 0.140625
+          },
+          "test": {
+            "spearman": 0.03728736034531685,
+            "spearman_pvalue": 0.01179838885518259,
+            "anchor_spearman_mean": 0.033833898343930385,
+            "anchor_spearman_std": 0.09423432637976312,
+            "precision@5": 0.10625,
+            "precision@10": 0.146875,
+            "precision@20": 0.2328125,
+            "precision@10_ci_low": 0.12500000000000003,
+            "precision@10_ci_high": 0.16979166666666665,
+            "local_w1@10": 1.2240878635825936,
+            "local_w1@10_std": 0.01920644169619261,
+            "oracle_local_w1@10": 1.1896002570537627,
+            "local_w1@10_gap": 0.03448760652883087,
+            "local_w1@10_ci_low": 1.2202002954241848,
+            "local_w1@10_ci_high": 1.2280305824772586
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 202,
+          "cache_key": "diag_same_marginal_diff_coupling_202",
+          "validation": {
+            "spearman": 0.06958286561029556,
+            "spearman_pvalue": 2.5612937540664306e-06,
+            "anchor_spearman_mean": 0.049436892332476744,
+            "anchor_spearman_std": 0.13234924164860115,
+            "precision@5": 0.10833333333333334,
+            "precision@10": 0.1791666666666667,
+            "precision@20": 0.2578125,
+            "precision@10_ci_low": 0.15309895833333337,
+            "precision@10_ci_high": 0.20625000000000002
+          },
+          "test": {
+            "spearman": 0.04714906516609168,
+            "spearman_pvalue": 0.001448693040983403,
+            "anchor_spearman_mean": 0.05520622169951456,
+            "anchor_spearman_std": 0.08547849635433315,
+            "precision@5": 0.13333333333333333,
+            "precision@10": 0.18229166666666666,
+            "precision@20": 0.2890625,
+            "precision@10_ci_low": 0.15830729166666668,
+            "precision@10_ci_high": 0.20833333333333334,
+            "local_w1@10": 1.2096912973263192,
+            "local_w1@10_std": 0.022638637273502422,
+            "oracle_local_w1@10": 1.1726544821420066,
+            "local_w1@10_gap": 0.037036815184312566,
+            "local_w1@10_ci_low": 1.2052092055542176,
+            "local_w1@10_ci_high": 1.2142468705914247
+          }
+        }
+      ],
+      "mse_encoder": [
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 42,
+          "best_epoch": 3,
+          "best_val_mse": 0.9753216505050659,
+          "cache_key": "diag_same_marginal_diff_coupling_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_42/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.10534237393786547,
+            "spearman_pvalue": 9.932801766414608e-13,
+            "anchor_spearman_mean": 0.14370809532169912,
+            "anchor_spearman_std": 0.4040240773277736,
+            "precision@5": 0.08124999999999999,
+            "precision@10": 0.15,
+            "precision@20": 0.2635416666666667,
+            "precision@10_ci_low": 0.12291666666666667,
+            "precision@10_ci_high": 0.178125
+          },
+          "test": {
+            "spearman": 0.09068758918044253,
+            "spearman_pvalue": 8.521478005239145e-10,
+            "anchor_spearman_mean": 0.12255637014744308,
+            "anchor_spearman_std": 0.416599169654989,
+            "precision@5": 0.07083333333333333,
+            "precision@10": 0.15104166666666669,
+            "precision@20": 0.2697916666666667,
+            "precision@10_ci_low": 0.12289062500000003,
+            "precision@10_ci_high": 0.18231770833333336,
+            "local_w1@10": 1.213954467165401,
+            "local_w1@10_std": 0.017112997661953285,
+            "oracle_local_w1@10": 1.1756856901272676,
+            "local_w1@10_gap": 0.03826877703813336,
+            "local_w1@10_ci_low": 1.210296726343082,
+            "local_w1@10_ci_high": 1.2174966452686387
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 102,
+          "best_epoch": 1,
+          "best_val_mse": 1.0220162868499756,
+          "cache_key": "diag_same_marginal_diff_coupling_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_102/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.07809376897464364,
+            "spearman_pvalue": 1.291011697385365e-07,
+            "anchor_spearman_mean": 0.12500163133783457,
+            "anchor_spearman_std": 0.3210646632442048,
+            "precision@5": 0.10833333333333334,
+            "precision@10": 0.14479166666666668,
+            "precision@20": 0.25885416666666666,
+            "precision@10_ci_low": 0.11872395833333337,
+            "precision@10_ci_high": 0.17395833333333335
+          },
+          "test": {
+            "spearman": 0.08732586241253633,
+            "spearman_pvalue": 3.4926103809601855e-09,
+            "anchor_spearman_mean": 0.12254797867581184,
+            "anchor_spearman_std": 0.32124688468123,
+            "precision@5": 0.08541666666666665,
+            "precision@10": 0.14375000000000002,
+            "precision@20": 0.275,
+            "precision@10_ci_low": 0.11875000000000001,
+            "precision@10_ci_high": 0.16877604166666668,
+            "local_w1@10": 1.221981166256271,
+            "local_w1@10_std": 0.015819903455284404,
+            "oracle_local_w1@10": 1.1896002570537627,
+            "local_w1@10_gap": 0.032380909202508246,
+            "local_w1@10_ci_low": 1.2186626698258343,
+            "local_w1@10_ci_high": 1.2252453559905943
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 202,
+          "best_epoch": 3,
+          "best_val_mse": 0.9882174134254456,
+          "cache_key": "diag_same_marginal_diff_coupling_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_202/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.04325741468433556,
+            "spearman_pvalue": 0.003481898088250827,
+            "anchor_spearman_mean": 0.07759378653981341,
+            "anchor_spearman_std": 0.3713087882771145,
+            "precision@5": 0.04583333333333334,
+            "precision@10": 0.09895833333333333,
+            "precision@20": 0.21822916666666667,
+            "precision@10_ci_low": 0.078125,
+            "precision@10_ci_high": 0.11979166666666667
+          },
+          "test": {
+            "spearman": 0.1057576530352889,
+            "spearman_pvalue": 8.084991212449728e-13,
+            "anchor_spearman_mean": 0.13853256395550426,
+            "anchor_spearman_std": 0.39262941228899595,
+            "precision@5": 0.09999999999999999,
+            "precision@10": 0.17083333333333336,
+            "precision@20": 0.2604166666666667,
+            "precision@10_ci_low": 0.13854166666666667,
+            "precision@10_ci_high": 0.20104166666666667,
+            "local_w1@10": 1.210046630325406,
+            "local_w1@10_std": 0.01823264197485555,
+            "oracle_local_w1@10": 1.1726544821420066,
+            "local_w1@10_gap": 0.03739214818339942,
+            "local_w1@10_ci_low": 1.2063401330868233,
+            "local_w1@10_ci_high": 1.2133964400050379
+          }
+        }
+      ],
+      "ssl_encoder": [
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 42,
+          "best_epoch": 54,
+          "best_val_ssl_loss": 0.7076738774776459,
+          "cache_key": "diag_same_marginal_diff_coupling_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_42/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.33491993444962503,
+            "spearman_pvalue": 6.151328672264319e-120,
+            "anchor_spearman_mean": 0.3201640719219647,
+            "anchor_spearman_std": 0.23970617874262667,
+            "precision@5": 0.07708333333333334,
+            "precision@10": 0.19270833333333337,
+            "precision@20": 0.3489583333333333,
+            "precision@10_ci_low": 0.16354166666666667,
+            "precision@10_ci_high": 0.22187499999999996
+          },
+          "test": {
+            "spearman": 0.46314840978885197,
+            "spearman_pvalue": 2.7321203042809316e-241,
+            "anchor_spearman_mean": 0.4212452465938783,
+            "anchor_spearman_std": 0.293344091275942,
+            "precision@5": 0.12083333333333333,
+            "precision@10": 0.23125000000000004,
+            "precision@20": 0.4052083333333334,
+            "precision@10_ci_low": 0.19687500000000002,
+            "precision@10_ci_high": 0.265625,
+            "local_w1@10": 1.1997056495207452,
+            "local_w1@10_std": 0.024887714355124043,
+            "oracle_local_w1@10": 1.1756856901272676,
+            "local_w1@10_gap": 0.024019959393477563,
+            "local_w1@10_ci_low": 1.1942858390943127,
+            "local_w1@10_ci_high": 1.2044030566440953
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 102,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.6798605173826218,
+          "cache_key": "diag_same_marginal_diff_coupling_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_102/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.3510882773589473,
+            "spearman_pvalue": 2.116784830530275e-132,
+            "anchor_spearman_mean": 0.32711768969080096,
+            "anchor_spearman_std": 0.22919189585749017,
+            "precision@5": 0.11666666666666665,
+            "precision@10": 0.1885416666666667,
+            "precision@20": 0.3333333333333333,
+            "precision@10_ci_low": 0.16145833333333334,
+            "precision@10_ci_high": 0.21565104166666668
+          },
+          "test": {
+            "spearman": 0.3559965371573935,
+            "spearman_pvalue": 2.477125967053629e-136,
+            "anchor_spearman_mean": 0.32956086772718757,
+            "anchor_spearman_std": 0.25200673040472815,
+            "precision@5": 0.09583333333333334,
+            "precision@10": 0.19687500000000002,
+            "precision@20": 0.3333333333333333,
+            "precision@10_ci_low": 0.16770833333333335,
+            "precision@10_ci_high": 0.225,
+            "local_w1@10": 1.213875443972504,
+            "local_w1@10_std": 0.021330743045605553,
+            "oracle_local_w1@10": 1.1896002570537627,
+            "local_w1@10_gap": 0.0242751869187412,
+            "local_w1@10_ci_low": 1.2096668769138899,
+            "local_w1@10_ci_high": 1.2181195430150764
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 202,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.6891389191150665,
+          "cache_key": "diag_same_marginal_diff_coupling_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_202/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.30286050502253026,
+            "spearman_pvalue": 2.3349291488991897e-97,
+            "anchor_spearman_mean": 0.30018299736241894,
+            "anchor_spearman_std": 0.23922841182420612,
+            "precision@5": 0.09583333333333333,
+            "precision@10": 0.18437499999999998,
+            "precision@20": 0.33749999999999997,
+            "precision@10_ci_low": 0.15934895833333337,
+            "precision@10_ci_high": 0.2104166666666667
+          },
+          "test": {
+            "spearman": 0.3564827451265079,
+            "spearman_pvalue": 1.0015118729559975e-136,
+            "anchor_spearman_mean": 0.3308200043829807,
+            "anchor_spearman_std": 0.2564062168688605,
+            "precision@5": 0.12916666666666668,
+            "precision@10": 0.21770833333333336,
+            "precision@20": 0.35052083333333334,
+            "precision@10_ci_low": 0.18645833333333336,
+            "precision@10_ci_high": 0.2489583333333333,
+            "local_w1@10": 1.1989902828305743,
+            "local_w1@10_std": 0.027710336583556806,
+            "oracle_local_w1@10": 1.1726544821420066,
+            "local_w1@10_gap": 0.026335800688567668,
+            "local_w1@10_ci_low": 1.1934178549672598,
+            "local_w1@10_ci_high": 1.204001381267601
+          }
+        }
+      ],
+      "fdar_dgce": [
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 42,
+          "best_epoch": 16,
+          "best_val_score": 0.875831869742377,
+          "cache_key": "diag_same_marginal_diff_coupling_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_42/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.8949880441040828,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.8251244723311398,
+            "anchor_spearman_std": 0.19584196284085448,
+            "precision@5": 0.15208333333333332,
+            "precision@10": 0.3229166666666667,
+            "precision@20": 0.5604166666666667,
+            "precision@10_ci_low": 0.2760416666666667,
+            "precision@10_ci_high": 0.3697916666666667,
+            "desc_location_mae": 0.8238923752536894,
+            "desc_location_rmse": 1.0339437117896682,
+            "desc_location_r2": -0.014183911385957426,
+            "desc_temporal_mae": 0.8244017366872185,
+            "desc_temporal_rmse": 1.036549264971244,
+            "desc_temporal_r2": -0.02098891426688332,
+            "desc_coupling_mae": 0.3310996301042572,
+            "desc_coupling_rmse": 0.44306562234227076,
+            "desc_coupling_r2": 0.8073076001295297,
+            "desc_tail_mode_mae": 0.7989124268866077,
+            "desc_tail_mode_rmse": 1.0000092636689992,
+            "desc_tail_mode_r2": 0.006098567408166389,
+            "desc_overall_mae": 0.6945765422329433
+          },
+          "test": {
+            "spearman": 0.9004179962995674,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.801675940182904,
+            "anchor_spearman_std": 0.24393867320381987,
+            "precision@5": 0.15208333333333335,
+            "precision@10": 0.31770833333333337,
+            "precision@20": 0.5635416666666667,
+            "precision@10_ci_low": 0.2666145833333334,
+            "precision@10_ci_high": 0.3677083333333333,
+            "local_w1@10": 1.18867468422226,
+            "local_w1@10_std": 0.030230069802889517,
+            "oracle_local_w1@10": 1.1756856901272676,
+            "local_w1@10_gap": 0.012988994094992323,
+            "local_w1@10_ci_low": 1.182175921077262,
+            "local_w1@10_ci_high": 1.1948229915630646,
+            "desc_location_mae": 0.846003623212861,
+            "desc_location_rmse": 1.0629466450093659,
+            "desc_location_r2": -0.02372491729013748,
+            "desc_temporal_mae": 0.8286103409205856,
+            "desc_temporal_rmse": 1.0367885786612419,
+            "desc_temporal_r2": -0.012470032770072859,
+            "desc_coupling_mae": 0.2996906143194368,
+            "desc_coupling_rmse": 0.39974874060708565,
+            "desc_coupling_r2": 0.8639192137762876,
+            "desc_tail_mode_mae": 0.8107102309449497,
+            "desc_tail_mode_rmse": 1.0189310525595026,
+            "desc_tail_mode_r2": 0.0009346271650202409,
+            "desc_overall_mae": 0.6962537023494583
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 102,
+          "best_epoch": 14,
+          "best_val_score": 0.871299815450883,
+          "cache_key": "diag_same_marginal_diff_coupling_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_102/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.8896466898667574,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.8113015138883969,
+            "anchor_spearman_std": 0.19254846601741923,
+            "precision@5": 0.1875,
+            "precision@10": 0.3218750000000001,
+            "precision@20": 0.5395833333333333,
+            "precision@10_ci_low": 0.27187500000000003,
+            "precision@10_ci_high": 0.377109375,
+            "desc_location_mae": 0.8052340960066192,
+            "desc_location_rmse": 1.008538963284694,
+            "desc_location_r2": -0.022835660131858893,
+            "desc_temporal_mae": 0.8004400717204763,
+            "desc_temporal_rmse": 1.0043107588435713,
+            "desc_temporal_r2": -0.0202244811443395,
+            "desc_coupling_mae": 0.2934553732807784,
+            "desc_coupling_rmse": 0.4064122559705249,
+            "desc_coupling_r2": 0.8214061523229315,
+            "desc_tail_mode_mae": 0.7882151354474316,
+            "desc_tail_mode_rmse": 0.992417904250781,
+            "desc_tail_mode_r2": -0.008003038624611047,
+            "desc_overall_mae": 0.6718361691138264
+          },
+          "test": {
+            "spearman": 0.8762701310383791,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7749069082259226,
+            "anchor_spearman_std": 0.28443286362272097,
+            "precision@5": 0.15833333333333335,
+            "precision@10": 0.29791666666666666,
+            "precision@20": 0.5562499999999999,
+            "precision@10_ci_low": 0.251015625,
+            "precision@10_ci_high": 0.342734375,
+            "local_w1@10": 1.2010676336474007,
+            "local_w1@10_std": 0.02921683710810173,
+            "oracle_local_w1@10": 1.1896002570537627,
+            "local_w1@10_gap": 0.011467376593637946,
+            "local_w1@10_ci_low": 1.1952046658537308,
+            "local_w1@10_ci_high": 1.2070921651441489,
+            "desc_location_mae": 0.7861666043175536,
+            "desc_location_rmse": 0.9887811798688778,
+            "desc_location_r2": -0.010895717697030127,
+            "desc_temporal_mae": 0.7955668527376866,
+            "desc_temporal_rmse": 0.9995206482153269,
+            "desc_temporal_r2": -0.018706719900814628,
+            "desc_coupling_mae": 0.27908333520394685,
+            "desc_coupling_rmse": 0.3790536671586853,
+            "desc_coupling_r2": 0.8620303429214564,
+            "desc_tail_mode_mae": 0.7865626361674091,
+            "desc_tail_mode_rmse": 0.9902458800126263,
+            "desc_tail_mode_r2": 0.0008900453352631565,
+            "desc_overall_mae": 0.661844857106649
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_marginal_diff_coupling",
+          "seed": 202,
+          "best_epoch": 20,
+          "best_val_score": 0.8557466285288615,
+          "cache_key": "diag_same_marginal_diff_coupling_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_marginal_diff_coupling/seed_202/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.8744803102672382,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7591501353661513,
+            "anchor_spearman_std": 0.30127182916740575,
+            "precision@5": 0.20000000000000004,
+            "precision@10": 0.3458333333333334,
+            "precision@20": 0.6046874999999999,
+            "precision@10_ci_low": 0.2989583333333334,
+            "precision@10_ci_high": 0.3979166666666667,
+            "desc_location_mae": 0.8041857989483105,
+            "desc_location_rmse": 1.0179911602282568,
+            "desc_location_r2": -0.031410329246884805,
+            "desc_temporal_mae": 0.7942882837525607,
+            "desc_temporal_rmse": 0.9962816360838052,
+            "desc_temporal_r2": -0.028440092768444725,
+            "desc_coupling_mae": 0.23990896570855816,
+            "desc_coupling_rmse": 0.31888865167151054,
+            "desc_coupling_r2": 0.8934197520577191,
+            "desc_tail_mode_mae": 0.7860659873055065,
+            "desc_tail_mode_rmse": 0.9891717901156194,
+            "desc_tail_mode_r2": -0.002361146048600382,
+            "desc_overall_mae": 0.656112258928734
+          },
+          "test": {
+            "spearman": 0.8624017605852755,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7564649266983334,
+            "anchor_spearman_std": 0.31338303562218284,
+            "precision@5": 0.18541666666666667,
+            "precision@10": 0.3520833333333333,
+            "precision@20": 0.5807291666666666,
+            "precision@10_ci_low": 0.30208333333333337,
+            "precision@10_ci_high": 0.4041666666666666,
+            "local_w1@10": 1.1840856446831178,
+            "local_w1@10_std": 0.03612872410016799,
+            "oracle_local_w1@10": 1.1726544821420066,
+            "local_w1@10_gap": 0.011431162541111206,
+            "local_w1@10_ci_low": 1.1769177480862985,
+            "local_w1@10_ci_high": 1.1910423678395825,
+            "desc_location_mae": 0.829055572301803,
+            "desc_location_rmse": 1.034377933672089,
+            "desc_location_r2": -0.031555149772280355,
+            "desc_temporal_mae": 0.779235138299661,
+            "desc_temporal_rmse": 0.9825339351629255,
+            "desc_temporal_r2": -0.034870962452212106,
+            "desc_coupling_mae": 0.23379961395256033,
+            "desc_coupling_rmse": 0.31208144342406025,
+            "desc_coupling_r2": 0.9124446621633134,
+            "desc_tail_mode_mae": 0.8010060653079741,
+            "desc_tail_mode_rmse": 1.0093455292544902,
+            "desc_tail_mode_r2": 0.0004449149574240474,
+            "desc_overall_mae": 0.6607740974654996
+          }
+        }
+      ]
+    },
+    "same_mv_diff_tail": {
+      "raw_euclidean": [
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 42,
+          "cache_key": "diag_same_mv_diff_tail_42",
+          "validation": {
+            "spearman": 0.4284949101430801,
+            "spearman_pvalue": 4.5449165863655577e-203,
+            "anchor_spearman_mean": 0.3719398854516611,
+            "anchor_spearman_std": 0.04622156669349413,
+            "precision@5": 0.08958333333333335,
+            "precision@10": 0.21354166666666666,
+            "precision@20": 0.5713541666666666,
+            "precision@10_ci_low": 0.19583333333333333,
+            "precision@10_ci_high": 0.23124999999999998
+          },
+          "test": {
+            "spearman": 0.47105177886657457,
+            "spearman_pvalue": 1.2073706094218032e-250,
+            "anchor_spearman_mean": 0.4315611585479657,
+            "anchor_spearman_std": 0.06239416072329823,
+            "precision@5": 0.11458333333333333,
+            "precision@10": 0.28750000000000003,
+            "precision@20": 0.5354166666666668,
+            "precision@10_ci_low": 0.26666666666666666,
+            "precision@10_ci_high": 0.3083333333333333,
+            "local_w1@10": 1.1399717891418144,
+            "local_w1@10_std": 0.05581115219793688,
+            "oracle_local_w1@10": 1.1023160130206195,
+            "local_w1@10_gap": 0.03765577612119486,
+            "local_w1@10_ci_low": 1.128705291185897,
+            "local_w1@10_ci_high": 1.1504574647467516
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 102,
+          "cache_key": "diag_same_mv_diff_tail_102",
+          "validation": {
+            "spearman": 0.32631749681244077,
+            "spearman_pvalue": 1.322205716418189e-113,
+            "anchor_spearman_mean": 0.33567970791340057,
+            "anchor_spearman_std": 0.06312257657245529,
+            "precision@5": 0.10833333333333332,
+            "precision@10": 0.24375000000000002,
+            "precision@20": 0.465625,
+            "precision@10_ci_low": 0.22916666666666666,
+            "precision@10_ci_high": 0.25729166666666664
+          },
+          "test": {
+            "spearman": 0.2534487039244431,
+            "spearman_pvalue": 9.017299027362323e-68,
+            "anchor_spearman_mean": 0.29903489465325706,
+            "anchor_spearman_std": 0.0567321385355636,
+            "precision@5": 0.1625,
+            "precision@10": 0.26979166666666665,
+            "precision@20": 0.43697916666666675,
+            "precision@10_ci_low": 0.25,
+            "precision@10_ci_high": 0.28854166666666664,
+            "local_w1@10": 1.23636889254467,
+            "local_w1@10_std": 0.060368200094724586,
+            "oracle_local_w1@10": 1.1644578848210336,
+            "local_w1@10_gap": 0.07191100772363646,
+            "local_w1@10_ci_low": 1.2238481646686583,
+            "local_w1@10_ci_high": 1.2478033033839597
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 202,
+          "cache_key": "diag_same_mv_diff_tail_202",
+          "validation": {
+            "spearman": 0.2936796672650559,
+            "spearman_pvalue": 2.1464172367783598e-91,
+            "anchor_spearman_mean": 0.3269057367487868,
+            "anchor_spearman_std": 0.05189974788843682,
+            "precision@5": 0.16041666666666665,
+            "precision@10": 0.3364583333333333,
+            "precision@20": 0.4416666666666667,
+            "precision@10_ci_low": 0.32187499999999997,
+            "precision@10_ci_high": 0.35104166666666664
+          },
+          "test": {
+            "spearman": 0.46251445400408503,
+            "spearman_pvalue": 1.500543846082441e-240,
+            "anchor_spearman_mean": 0.47722681037700637,
+            "anchor_spearman_std": 0.049216296222481144,
+            "precision@5": 0.02916666666666667,
+            "precision@10": 0.12916666666666668,
+            "precision@20": 0.44583333333333336,
+            "precision@10_ci_low": 0.11354166666666667,
+            "precision@10_ci_high": 0.14583333333333334,
+            "local_w1@10": 1.1909785099929986,
+            "local_w1@10_std": 0.06156933482462956,
+            "oracle_local_w1@10": 1.1357324942270959,
+            "local_w1@10_gap": 0.05524601576590271,
+            "local_w1@10_ci_low": 1.1796953810201838,
+            "local_w1@10_ci_high": 1.2032000969877943
+          }
+        }
+      ],
+      "mse_encoder": [
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 42,
+          "best_epoch": 3,
+          "best_val_mse": 0.9473931193351746,
+          "cache_key": "diag_same_mv_diff_tail_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_42/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.1534645145028954,
+            "spearman_pvalue": 1.9663230571775614e-25,
+            "anchor_spearman_mean": 0.15525338862448676,
+            "anchor_spearman_std": 0.1500824967295483,
+            "precision@5": 0.07916666666666666,
+            "precision@10": 0.1416666666666667,
+            "precision@20": 0.284375,
+            "precision@10_ci_low": 0.11979166666666667,
+            "precision@10_ci_high": 0.16562500000000002
+          },
+          "test": {
+            "spearman": 0.2228209285528345,
+            "spearman_pvalue": 2.0908065391974242e-52,
+            "anchor_spearman_mean": 0.19024501913027247,
+            "anchor_spearman_std": 0.22721747454080124,
+            "precision@5": 0.08124999999999999,
+            "precision@10": 0.14895833333333336,
+            "precision@20": 0.32395833333333335,
+            "precision@10_ci_low": 0.1260416666666667,
+            "precision@10_ci_high": 0.17083333333333336,
+            "local_w1@10": 1.1691279427408736,
+            "local_w1@10_std": 0.0686622901258248,
+            "oracle_local_w1@10": 1.1023160130206195,
+            "local_w1@10_gap": 0.06681192972025407,
+            "local_w1@10_ci_low": 1.1552965531598909,
+            "local_w1@10_ci_high": 1.1825599175053227
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 102,
+          "best_epoch": 2,
+          "best_val_mse": 1.0444306135177612,
+          "cache_key": "diag_same_mv_diff_tail_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_102/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.09297410318004065,
+            "spearman_pvalue": 3.169735340943228e-10,
+            "anchor_spearman_mean": 0.06759328924038821,
+            "anchor_spearman_std": 0.2109694712138829,
+            "precision@5": 0.05000000000000001,
+            "precision@10": 0.10833333333333332,
+            "precision@20": 0.2489583333333333,
+            "precision@10_ci_low": 0.08958333333333333,
+            "precision@10_ci_high": 0.12916666666666665
+          },
+          "test": {
+            "spearman": 0.049309590816097926,
+            "spearman_pvalue": 0.0008657187954057976,
+            "anchor_spearman_mean": 0.0627846242969969,
+            "anchor_spearman_std": 0.18275556424290493,
+            "precision@5": 0.05625,
+            "precision@10": 0.1375,
+            "precision@20": 0.24010416666666665,
+            "precision@10_ci_low": 0.11458333333333333,
+            "precision@10_ci_high": 0.16145833333333334,
+            "local_w1@10": 1.2488540553135812,
+            "local_w1@10_std": 0.06768639728908674,
+            "oracle_local_w1@10": 1.1644578848210336,
+            "local_w1@10_gap": 0.08439617049254755,
+            "local_w1@10_ci_low": 1.2345118396605155,
+            "local_w1@10_ci_high": 1.2613213504705139
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 202,
+          "best_epoch": 4,
+          "best_val_mse": 0.9496775269508362,
+          "cache_key": "diag_same_mv_diff_tail_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_202/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.08406296941202539,
+            "spearman_pvalue": 1.3074128729313026e-08,
+            "anchor_spearman_mean": 0.08354184163867116,
+            "anchor_spearman_std": 0.17165122142650113,
+            "precision@5": 0.08750000000000001,
+            "precision@10": 0.1791666666666667,
+            "precision@20": 0.2635416666666666,
+            "precision@10_ci_low": 0.15625000000000003,
+            "precision@10_ci_high": 0.20208333333333336
+          },
+          "test": {
+            "spearman": 0.15233684450108623,
+            "spearman_pvalue": 4.428755596871282e-25,
+            "anchor_spearman_mean": 0.16392500116648004,
+            "anchor_spearman_std": 0.15364876647384343,
+            "precision@5": 0.05625,
+            "precision@10": 0.14166666666666666,
+            "precision@20": 0.31302083333333336,
+            "precision@10_ci_low": 0.12083333333333335,
+            "precision@10_ci_high": 0.1625,
+            "local_w1@10": 1.2136859717969544,
+            "local_w1@10_std": 0.06777055290057753,
+            "oracle_local_w1@10": 1.1357324942270959,
+            "local_w1@10_gap": 0.07795347756985849,
+            "local_w1@10_ci_low": 1.2013344615354271,
+            "local_w1@10_ci_high": 1.2265586281513428
+          }
+        }
+      ],
+      "ssl_encoder": [
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 42,
+          "best_epoch": 54,
+          "best_val_ssl_loss": 0.7136425077915192,
+          "cache_key": "diag_same_mv_diff_tail_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_42/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.028329741171188933,
+            "spearman_pvalue": 0.055760376966342486,
+            "anchor_spearman_mean": 0.05162826031168347,
+            "anchor_spearman_std": 0.29615242014740767,
+            "precision@5": 0.04791666666666666,
+            "precision@10": 0.10312500000000001,
+            "precision@20": 0.23385416666666667,
+            "precision@10_ci_low": 0.08229166666666667,
+            "precision@10_ci_high": 0.12500000000000003
+          },
+          "test": {
+            "spearman": 0.029660143567160926,
+            "spearman_pvalue": 0.04520145488724779,
+            "anchor_spearman_mean": 0.05370342828480776,
+            "anchor_spearman_std": 0.3826746132809956,
+            "precision@5": 0.07083333333333333,
+            "precision@10": 0.12395833333333334,
+            "precision@20": 0.23385416666666667,
+            "precision@10_ci_low": 0.09999999999999999,
+            "precision@10_ci_high": 0.15002604166666667,
+            "local_w1@10": 1.1816971498052709,
+            "local_w1@10_std": 0.07335924015937594,
+            "oracle_local_w1@10": 1.1023160130206195,
+            "local_w1@10_gap": 0.07938113678465131,
+            "local_w1@10_ci_low": 1.1663577042193158,
+            "local_w1@10_ci_high": 1.1962735578338373
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 102,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.66731096804142,
+          "cache_key": "diag_same_mv_diff_tail_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_102/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": -0.06775825315730406,
+            "spearman_pvalue": 4.6592612007397065e-06,
+            "anchor_spearman_mean": -0.015953947368421057,
+            "anchor_spearman_std": 0.2863321552758254,
+            "precision@5": 0.04791666666666667,
+            "precision@10": 0.08958333333333333,
+            "precision@20": 0.2010416666666667,
+            "precision@10_ci_low": 0.06664062500000002,
+            "precision@10_ci_high": 0.11562499999999999
+          },
+          "test": {
+            "spearman": -0.05999322349404632,
+            "spearman_pvalue": 5.0403187092272744e-05,
+            "anchor_spearman_mean": -0.003540124423824747,
+            "anchor_spearman_std": 0.2750408616873494,
+            "precision@5": 0.05833333333333334,
+            "precision@10": 0.11354166666666667,
+            "precision@20": 0.20104166666666667,
+            "precision@10_ci_low": 0.08958333333333335,
+            "precision@10_ci_high": 0.13958333333333334,
+            "local_w1@10": 1.253861971832314,
+            "local_w1@10_std": 0.06995202870557006,
+            "oracle_local_w1@10": 1.1644578848210336,
+            "local_w1@10_gap": 0.08940408701128044,
+            "local_w1@10_ci_low": 1.2388912817655766,
+            "local_w1@10_ci_high": 1.2659733546331684
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 202,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.7180784940719604,
+          "cache_key": "diag_same_mv_diff_tail_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_202/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.0007215169540323006,
+            "spearman_pvalue": 0.9611511387666495,
+            "anchor_spearman_mean": 0.034134850923852184,
+            "anchor_spearman_std": 0.2928117998885679,
+            "precision@5": 0.060416666666666674,
+            "precision@10": 0.10729166666666667,
+            "precision@20": 0.2182291666666667,
+            "precision@10_ci_low": 0.08539062500000001,
+            "precision@10_ci_high": 0.13229166666666667
+          },
+          "test": {
+            "spearman": -0.04620586460335364,
+            "spearman_pvalue": 0.001802438142132216,
+            "anchor_spearman_mean": 0.010098363428518093,
+            "anchor_spearman_std": 0.29288172855144656,
+            "precision@5": 0.06666666666666667,
+            "precision@10": 0.10729166666666667,
+            "precision@20": 0.2119791666666667,
+            "precision@10_ci_low": 0.08541666666666665,
+            "precision@10_ci_high": 0.12812500000000002,
+            "local_w1@10": 1.2275340586241288,
+            "local_w1@10_std": 0.06938176413094223,
+            "oracle_local_w1@10": 1.1357324942270959,
+            "local_w1@10_gap": 0.09180156439703291,
+            "local_w1@10_ci_low": 1.214546866441565,
+            "local_w1@10_ci_high": 1.240598424812261
+          }
+        }
+      ],
+      "fdar_dgce": [
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 42,
+          "best_epoch": 10,
+          "best_val_score": 0.36326993643601013,
+          "cache_key": "diag_same_mv_diff_tail_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_42/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.3868125834997423,
+            "spearman_pvalue": 1.1694324155317564e-162,
+            "anchor_spearman_mean": 0.2992913633818589,
+            "anchor_spearman_std": 0.34089059072052397,
+            "precision@5": 0.05625,
+            "precision@10": 0.1125,
+            "precision@20": 0.28697916666666673,
+            "precision@10_ci_low": 0.08750000000000001,
+            "precision@10_ci_high": 0.14065104166666664,
+            "desc_location_mae": 0.7776405310831944,
+            "desc_location_rmse": 0.9974175979505349,
+            "desc_location_r2": -0.013227328009172146,
+            "desc_temporal_mae": 0.43302550150239655,
+            "desc_temporal_rmse": 0.8477294684714364,
+            "desc_temporal_r2": -0.006470627935309281,
+            "desc_coupling_mae": 0.7413634370383336,
+            "desc_coupling_rmse": 0.9847807846326613,
+            "desc_coupling_r2": -0.015543004252589032,
+            "desc_tail_mode_mae": 0.772485265950343,
+            "desc_tail_mode_rmse": 1.020078975517596,
+            "desc_tail_mode_r2": 0.039388020192725914,
+            "desc_overall_mae": 0.6811286838935668
+          },
+          "test": {
+            "spearman": 0.3903343752812391,
+            "spearman_pvalue": 7.470723525351812e-166,
+            "anchor_spearman_mean": 0.2927934863755132,
+            "anchor_spearman_std": 0.41379827099820465,
+            "precision@5": 0.05000000000000001,
+            "precision@10": 0.109375,
+            "precision@20": 0.23802083333333332,
+            "precision@10_ci_low": 0.08541666666666665,
+            "precision@10_ci_high": 0.13645833333333332,
+            "local_w1@10": 1.1761658320893948,
+            "local_w1@10_std": 0.07821591133329261,
+            "oracle_local_w1@10": 1.1023160130206195,
+            "local_w1@10_gap": 0.0738498190687753,
+            "local_w1@10_ci_low": 1.160147946130562,
+            "local_w1@10_ci_high": 1.1915999013589855,
+            "desc_location_mae": 0.7911347219044859,
+            "desc_location_rmse": 1.006567367639325,
+            "desc_location_r2": -0.0021557328086034833,
+            "desc_temporal_mae": 0.39244812095477327,
+            "desc_temporal_rmse": 0.6619261783400413,
+            "desc_temporal_r2": 0.007382507663896698,
+            "desc_coupling_mae": 0.7599230962826838,
+            "desc_coupling_rmse": 0.9991319252921885,
+            "desc_coupling_r2": -0.013683823604898837,
+            "desc_tail_mode_mae": 0.7760213451557576,
+            "desc_tail_mode_rmse": 1.0116923573830972,
+            "desc_tail_mode_r2": 0.0432843072855329,
+            "desc_overall_mae": 0.6798818210744251
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 102,
+          "best_epoch": 8,
+          "best_val_score": 0.2751580881104863,
+          "cache_key": "diag_same_mv_diff_tail_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_102/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.3023920821175969,
+            "spearman_pvalue": 4.762586085271509e-97,
+            "anchor_spearman_mean": 0.22801097657708103,
+            "anchor_spearman_std": 0.38890490186411564,
+            "precision@5": 0.06041666666666667,
+            "precision@10": 0.13020833333333334,
+            "precision@20": 0.2916666666666667,
+            "precision@10_ci_low": 0.10208333333333335,
+            "precision@10_ci_high": 0.16044270833333332,
+            "desc_location_mae": 0.8177526598793043,
+            "desc_location_rmse": 1.0432037405996148,
+            "desc_location_r2": -0.016383912304015258,
+            "desc_temporal_mae": 0.6381450738475059,
+            "desc_temporal_rmse": 1.026167529281827,
+            "desc_temporal_r2": -0.010081407185072777,
+            "desc_coupling_mae": 0.7950754340272488,
+            "desc_coupling_rmse": 1.0651585512385917,
+            "desc_coupling_r2": -0.01861614435597092,
+            "desc_tail_mode_mae": 0.7842396388177943,
+            "desc_tail_mode_rmse": 1.0035617523445868,
+            "desc_tail_mode_r2": -0.01459133828341641,
+            "desc_overall_mae": 0.7588032016429633
+          },
+          "test": {
+            "spearman": 0.3340020073133293,
+            "spearman_pvalue": 2.9815005194759556e-119,
+            "anchor_spearman_mean": 0.28492195349697447,
+            "anchor_spearman_std": 0.374259784267805,
+            "precision@5": 0.09791666666666667,
+            "precision@10": 0.146875,
+            "precision@20": 0.3078125,
+            "precision@10_ci_low": 0.11351562500000001,
+            "precision@10_ci_high": 0.18437500000000004,
+            "local_w1@10": 1.2449967197717164,
+            "local_w1@10_std": 0.08048637097660101,
+            "oracle_local_w1@10": 1.1644578848210336,
+            "local_w1@10_gap": 0.08053883495068281,
+            "local_w1@10_ci_low": 1.2283212317318575,
+            "local_w1@10_ci_high": 1.2599213135634009,
+            "desc_location_mae": 0.7890289845468628,
+            "desc_location_rmse": 0.9980330221045751,
+            "desc_location_r2": -0.013289257823222211,
+            "desc_temporal_mae": 0.6546289664555325,
+            "desc_temporal_rmse": 0.9470053418872714,
+            "desc_temporal_r2": -0.009867920037970102,
+            "desc_coupling_mae": 0.7924985755500772,
+            "desc_coupling_rmse": 1.0543556908005962,
+            "desc_coupling_r2": -0.018711337743051892,
+            "desc_tail_mode_mae": 0.7816549308755513,
+            "desc_tail_mode_rmse": 1.008646642712131,
+            "desc_tail_mode_r2": -0.0037823955173088564,
+            "desc_overall_mae": 0.754452864357006
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_tail",
+          "seed": 202,
+          "best_epoch": 20,
+          "best_val_score": 0.42141737036488885,
+          "cache_key": "diag_same_mv_diff_tail_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_tail/seed_202/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.4430820255734765,
+            "spearman_pvalue": 1.2826517351421283e-218,
+            "anchor_spearman_mean": 0.39772915500186645,
+            "anchor_spearman_std": 0.20686833298106866,
+            "precision@5": 0.11041666666666668,
+            "precision@10": 0.19999999999999998,
+            "precision@20": 0.38125000000000003,
+            "precision@10_ci_low": 0.1708333333333333,
+            "precision@10_ci_high": 0.22916666666666666,
+            "desc_location_mae": 0.7653855938204288,
+            "desc_location_rmse": 0.9756495750241011,
+            "desc_location_r2": -0.03600563767603404,
+            "desc_temporal_mae": 0.4469653378546881,
+            "desc_temporal_rmse": 0.7365590192347627,
+            "desc_temporal_r2": 0.1313290911149686,
+            "desc_coupling_mae": 0.7909663475282546,
+            "desc_coupling_rmse": 1.0277776620237282,
+            "desc_coupling_r2": -0.020105724150325077,
+            "desc_tail_mode_mae": 0.6569985498333479,
+            "desc_tail_mode_rmse": 0.864668293058586,
+            "desc_tail_mode_r2": 0.17994600844608155,
+            "desc_overall_mae": 0.6650789572591799
+          },
+          "test": {
+            "spearman": 0.4616579487095158,
+            "spearman_pvalue": 1.4900652633327423e-239,
+            "anchor_spearman_mean": 0.44291567515864133,
+            "anchor_spearman_std": 0.2143032489447326,
+            "precision@5": 0.09999999999999999,
+            "precision@10": 0.18020833333333333,
+            "precision@20": 0.4005208333333334,
+            "precision@10_ci_low": 0.15520833333333336,
+            "precision@10_ci_high": 0.205234375,
+            "local_w1@10": 1.2071346796202176,
+            "local_w1@10_std": 0.07535477798822571,
+            "oracle_local_w1@10": 1.1357324942270959,
+            "local_w1@10_gap": 0.07140218539312171,
+            "local_w1@10_ci_low": 1.193003873670629,
+            "local_w1@10_ci_high": 1.2222664062456572,
+            "desc_location_mae": 0.7863881957824214,
+            "desc_location_rmse": 0.9975572829306236,
+            "desc_location_r2": -0.021729507605547038,
+            "desc_temporal_mae": 0.44353527406504506,
+            "desc_temporal_rmse": 0.707257542198389,
+            "desc_temporal_r2": 0.12502514856448954,
+            "desc_coupling_mae": 0.7495444459318726,
+            "desc_coupling_rmse": 0.9702293458389402,
+            "desc_coupling_r2": -0.022402146028758008,
+            "desc_tail_mode_mae": 0.6737173293099169,
+            "desc_tail_mode_rmse": 0.8995856788470266,
+            "desc_tail_mode_r2": 0.1558809387330059,
+            "desc_overall_mae": 0.663296311272314
+          }
+        }
+      ]
+    },
+    "same_mv_diff_multimodal": {
+      "raw_euclidean": [
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 42,
+          "cache_key": "diag_same_mv_diff_multimodal_42",
+          "validation": {
+            "spearman": 0.11124024768731403,
+            "spearman_pvalue": 4.953586749894489e-14,
+            "anchor_spearman_mean": 0.07365373623553564,
+            "anchor_spearman_std": 0.09553539591530792,
+            "precision@5": 0.07083333333333335,
+            "precision@10": 0.13125,
+            "precision@20": 0.24010416666666665,
+            "precision@10_ci_low": 0.1135416666666667,
+            "precision@10_ci_high": 0.15000000000000002
+          },
+          "test": {
+            "spearman": -0.05598038166228661,
+            "spearman_pvalue": 0.00015547338550205003,
+            "anchor_spearman_mean": -0.04192963830847967,
+            "anchor_spearman_std": 0.07971902797795626,
+            "precision@5": 0.04791666666666667,
+            "precision@10": 0.09895833333333333,
+            "precision@20": 0.21145833333333333,
+            "precision@10_ci_low": 0.08229166666666667,
+            "precision@10_ci_high": 0.11458333333333333,
+            "local_w1@10": 1.117646024736487,
+            "local_w1@10_std": 0.09602683699780944,
+            "oracle_local_w1@10": 0.9735547845600242,
+            "local_w1@10_gap": 0.1440912401764628,
+            "local_w1@10_ci_low": 1.0993710691733345,
+            "local_w1@10_ci_high": 1.1380747247448533
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 102,
+          "cache_key": "diag_same_mv_diff_multimodal_102",
+          "validation": {
+            "spearman": -0.04806689069024259,
+            "spearman_pvalue": 0.001166952602819795,
+            "anchor_spearman_mean": -0.04500644788360128,
+            "anchor_spearman_std": 0.07233595970651487,
+            "precision@5": 0.03125,
+            "precision@10": 0.08645833333333335,
+            "precision@20": 0.17656250000000004,
+            "precision@10_ci_low": 0.06874999999999999,
+            "precision@10_ci_high": 0.10520833333333335
+          },
+          "test": {
+            "spearman": -0.01359996416933783,
+            "spearman_pvalue": 0.3585319867858592,
+            "anchor_spearman_mean": -0.014228869214259055,
+            "anchor_spearman_std": 0.07586148876207817,
+            "precision@5": 0.05416666666666666,
+            "precision@10": 0.090625,
+            "precision@20": 0.1963541666666667,
+            "precision@10_ci_low": 0.07083333333333333,
+            "precision@10_ci_high": 0.10833333333333334,
+            "local_w1@10": 1.1162429430296523,
+            "local_w1@10_std": 0.10647650099608508,
+            "oracle_local_w1@10": 0.9894799096284602,
+            "local_w1@10_gap": 0.1267630334011921,
+            "local_w1@10_ci_low": 1.0935559394509413,
+            "local_w1@10_ci_high": 1.138212558392558
+          }
+        },
+        {
+          "method": "raw_euclidean",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 202,
+          "cache_key": "diag_same_mv_diff_multimodal_202",
+          "validation": {
+            "spearman": 0.12465733049287635,
+            "spearman_pvalue": 2.9507975899973214e-17,
+            "anchor_spearman_mean": 0.0800456093691676,
+            "anchor_spearman_std": 0.09373078975270258,
+            "precision@5": 0.052083333333333336,
+            "precision@10": 0.12812500000000002,
+            "precision@20": 0.23177083333333334,
+            "precision@10_ci_low": 0.10833333333333334,
+            "precision@10_ci_high": 0.15
+          },
+          "test": {
+            "spearman": -0.017709519839123302,
+            "spearman_pvalue": 0.23183304750912587,
+            "anchor_spearman_mean": -0.026344661986783327,
+            "anchor_spearman_std": 0.08564668364390222,
+            "precision@5": 0.075,
+            "precision@10": 0.10208333333333335,
+            "precision@20": 0.21458333333333335,
+            "precision@10_ci_low": 0.08330729166666669,
+            "precision@10_ci_high": 0.12083333333333335,
+            "local_w1@10": 1.103374254977773,
+            "local_w1@10_std": 0.1049125362882252,
+            "oracle_local_w1@10": 0.9639446282002989,
+            "local_w1@10_gap": 0.13942962677747406,
+            "local_w1@10_ci_low": 1.0819965111308956,
+            "local_w1@10_ci_high": 1.1241070905337602
+          }
+        }
+      ],
+      "mse_encoder": [
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 42,
+          "best_epoch": 2,
+          "best_val_mse": 0.990088164806366,
+          "cache_key": "diag_same_mv_diff_multimodal_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_42/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.08529655298045083,
+            "spearman_pvalue": 7.982738229609531e-09,
+            "anchor_spearman_mean": 0.09837042739828294,
+            "anchor_spearman_std": 0.1648192487924105,
+            "precision@5": 0.08541666666666665,
+            "precision@10": 0.14895833333333333,
+            "precision@20": 0.25729166666666664,
+            "precision@10_ci_low": 0.12395833333333335,
+            "precision@10_ci_high": 0.17395833333333333
+          },
+          "test": {
+            "spearman": 0.03360091197432562,
+            "spearman_pvalue": 0.023267515434693516,
+            "anchor_spearman_mean": 0.08441314094598716,
+            "anchor_spearman_std": 0.19571430222442204,
+            "precision@5": 0.07083333333333335,
+            "precision@10": 0.15416666666666667,
+            "precision@20": 0.2625,
+            "precision@10_ci_low": 0.13229166666666667,
+            "precision@10_ci_high": 0.17815104166666665,
+            "local_w1@10": 1.078503410145274,
+            "local_w1@10_std": 0.15163905688723808,
+            "oracle_local_w1@10": 0.9735547845600242,
+            "local_w1@10_gap": 0.10494862558524976,
+            "local_w1@10_ci_low": 1.0467149678826115,
+            "local_w1@10_ci_high": 1.1109232872036159
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 102,
+          "best_epoch": 2,
+          "best_val_mse": 1.0079679489135742,
+          "cache_key": "diag_same_mv_diff_multimodal_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_102/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.10008865002285874,
+            "spearman_pvalue": 1.2533416072279018e-11,
+            "anchor_spearman_mean": 0.10553007188833137,
+            "anchor_spearman_std": 0.2225672826767185,
+            "precision@5": 0.07083333333333333,
+            "precision@10": 0.13645833333333335,
+            "precision@20": 0.2354166666666667,
+            "precision@10_ci_low": 0.11562500000000002,
+            "precision@10_ci_high": 0.15937500000000002
+          },
+          "test": {
+            "spearman": 0.1311619744299755,
+            "spearman_pvalue": 5.943259883589317e-19,
+            "anchor_spearman_mean": 0.13614003009518474,
+            "anchor_spearman_std": 0.2393135446663745,
+            "precision@5": 0.07708333333333332,
+            "precision@10": 0.1375,
+            "precision@20": 0.26614583333333336,
+            "precision@10_ci_low": 0.1125,
+            "precision@10_ci_high": 0.16252604166666665,
+            "local_w1@10": 1.0721890159191527,
+            "local_w1@10_std": 0.15875422019251903,
+            "oracle_local_w1@10": 0.9894799096284602,
+            "local_w1@10_gap": 0.0827091062906925,
+            "local_w1@10_ci_low": 1.0402450840911721,
+            "local_w1@10_ci_high": 1.1033038963833606
+          }
+        },
+        {
+          "method": "mse_encoder",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 202,
+          "best_epoch": 1,
+          "best_val_mse": 1.008538007736206,
+          "cache_key": "diag_same_mv_diff_multimodal_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_202/mse_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.18794930945979949,
+            "spearman_pvalue": 1.5861232191312424e-37,
+            "anchor_spearman_mean": 0.1365815427864875,
+            "anchor_spearman_std": 0.19199775007804776,
+            "precision@5": 0.043750000000000004,
+            "precision@10": 0.12812500000000002,
+            "precision@20": 0.240625,
+            "precision@10_ci_low": 0.10934895833333336,
+            "precision@10_ci_high": 0.14690104166666665
+          },
+          "test": {
+            "spearman": 0.2696238355300484,
+            "spearman_pvalue": 8.684101292400689e-77,
+            "anchor_spearman_mean": 0.21905372347922825,
+            "anchor_spearman_std": 0.1904503062257073,
+            "precision@5": 0.08750000000000001,
+            "precision@10": 0.1479166666666667,
+            "precision@20": 0.2838541666666667,
+            "precision@10_ci_low": 0.12395833333333334,
+            "precision@10_ci_high": 0.171875,
+            "local_w1@10": 1.0575736296603713,
+            "local_w1@10_std": 0.15593907457904538,
+            "oracle_local_w1@10": 0.9639446282002989,
+            "local_w1@10_gap": 0.09362900146007236,
+            "local_w1@10_ci_low": 1.025766843856468,
+            "local_w1@10_ci_high": 1.088662322063793
+          }
+        }
+      ],
+      "ssl_encoder": [
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 42,
+          "best_epoch": 54,
+          "best_val_ssl_loss": 0.7281281352043152,
+          "cache_key": "diag_same_mv_diff_multimodal_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_42/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.141235470843424,
+            "spearman_pvalue": 9.447474447228948e-22,
+            "anchor_spearman_mean": 0.1526282253172826,
+            "anchor_spearman_std": 0.30318366581185047,
+            "precision@5": 0.07291666666666667,
+            "precision@10": 0.14583333333333334,
+            "precision@20": 0.27239583333333334,
+            "precision@10_ci_low": 0.11559895833333333,
+            "precision@10_ci_high": 0.17708333333333334
+          },
+          "test": {
+            "spearman": 0.22593300674624647,
+            "spearman_pvalue": 7.224474628608336e-54,
+            "anchor_spearman_mean": 0.24405147899029664,
+            "anchor_spearman_std": 0.33543122703178596,
+            "precision@5": 0.075,
+            "precision@10": 0.15520833333333334,
+            "precision@20": 0.2911458333333334,
+            "precision@10_ci_low": 0.1260416666666667,
+            "precision@10_ci_high": 0.1885416666666667,
+            "local_w1@10": 1.0519559956155156,
+            "local_w1@10_std": 0.18539810439470011,
+            "oracle_local_w1@10": 0.9735547845600242,
+            "local_w1@10_gap": 0.07840121105549136,
+            "local_w1@10_ci_low": 1.0135099555010683,
+            "local_w1@10_ci_high": 1.0908496665421468
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 102,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.6855779886245728,
+          "cache_key": "diag_same_mv_diff_multimodal_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_102/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.21647059584673983,
+            "spearman_pvalue": 1.7132603415213923e-49,
+            "anchor_spearman_mean": 0.18239557016691263,
+            "anchor_spearman_std": 0.2936981877272956,
+            "precision@5": 0.06666666666666667,
+            "precision@10": 0.1375,
+            "precision@20": 0.2609375,
+            "precision@10_ci_low": 0.11354166666666667,
+            "precision@10_ci_high": 0.16354166666666667
+          },
+          "test": {
+            "spearman": 0.2133918534020458,
+            "spearman_pvalue": 4.104983702618949e-48,
+            "anchor_spearman_mean": 0.19137096397909667,
+            "anchor_spearman_std": 0.30165999857012143,
+            "precision@5": 0.07083333333333335,
+            "precision@10": 0.12812500000000002,
+            "precision@20": 0.2703125,
+            "precision@10_ci_low": 0.10416666666666667,
+            "precision@10_ci_high": 0.15208333333333335,
+            "local_w1@10": 1.0723383190271265,
+            "local_w1@10_std": 0.1612086648172018,
+            "oracle_local_w1@10": 0.9894799096284602,
+            "local_w1@10_gap": 0.08285840939866629,
+            "local_w1@10_ci_low": 1.0381361104497961,
+            "local_w1@10_ci_high": 1.1046618258468923
+          }
+        },
+        {
+          "method": "ssl_encoder",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 202,
+          "best_epoch": 60,
+          "best_val_ssl_loss": 0.7090876549482346,
+          "cache_key": "diag_same_mv_diff_multimodal_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_202/ssl_encoder/best_model.pt",
+          "validation": {
+            "spearman": 0.10685710694291319,
+            "spearman_pvalue": 4.670217767884103e-13,
+            "anchor_spearman_mean": 0.11717423128966031,
+            "anchor_spearman_std": 0.3128851139052632,
+            "precision@5": 0.06250000000000001,
+            "precision@10": 0.125,
+            "precision@20": 0.2604166666666667,
+            "precision@10_ci_low": 0.10208333333333335,
+            "precision@10_ci_high": 0.14794270833333334
+          },
+          "test": {
+            "spearman": 0.2035594966287638,
+            "spearman_pvalue": 7.511001047147372e-44,
+            "anchor_spearman_mean": 0.196803039321736,
+            "anchor_spearman_std": 0.32100437814930527,
+            "precision@5": 0.07708333333333334,
+            "precision@10": 0.14583333333333334,
+            "precision@20": 0.26875,
+            "precision@10_ci_low": 0.11872395833333334,
+            "precision@10_ci_high": 0.1729166666666667,
+            "local_w1@10": 1.050997073797698,
+            "local_w1@10_std": 0.17914221615889414,
+            "oracle_local_w1@10": 0.9639446282002989,
+            "local_w1@10_gap": 0.087052445597399,
+            "local_w1@10_ci_low": 1.0153810157416114,
+            "local_w1@10_ci_high": 1.0848798121571142
+          }
+        }
+      ],
+      "fdar_dgce": [
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 42,
+          "best_epoch": 34,
+          "best_val_score": 0.8995033369075297,
+          "cache_key": "diag_same_mv_diff_multimodal_42",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_42/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.9114966892313002,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.6988342490201568,
+            "anchor_spearman_std": 0.25558573783720434,
+            "precision@5": 0.09583333333333333,
+            "precision@10": 0.2041666666666667,
+            "precision@20": 0.4161458333333334,
+            "precision@10_ci_low": 0.15414062500000003,
+            "precision@10_ci_high": 0.2572916666666667,
+            "desc_location_mae": 0.7740477306583649,
+            "desc_location_rmse": 1.0040343960495255,
+            "desc_location_r2": -0.028344099503095244,
+            "desc_temporal_mae": 0.3220506874630846,
+            "desc_temporal_rmse": 0.5307675985252805,
+            "desc_temporal_r2": 0.7176592692755036,
+            "desc_coupling_mae": 0.1613583553425724,
+            "desc_coupling_rmse": 0.2015242368314354,
+            "desc_coupling_r2": 0.9600767242259169,
+            "desc_tail_mode_mae": 0.6476361941519663,
+            "desc_tail_mode_rmse": 0.8646061046213975,
+            "desc_tail_mode_r2": 0.2787595192568454,
+            "desc_overall_mae": 0.476273241903997
+          },
+          "test": {
+            "spearman": 0.9001251006917561,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7074383724447969,
+            "anchor_spearman_std": 0.2357142306274813,
+            "precision@5": 0.08958333333333335,
+            "precision@10": 0.17604166666666668,
+            "precision@20": 0.3932291666666667,
+            "precision@10_ci_low": 0.12705729166666668,
+            "precision@10_ci_high": 0.23020833333333335,
+            "local_w1@10": 1.0169669641859356,
+            "local_w1@10_std": 0.21672768563124048,
+            "oracle_local_w1@10": 0.9735547845600242,
+            "local_w1@10_gap": 0.043412179625911373,
+            "local_w1@10_ci_low": 0.9718682109929829,
+            "local_w1@10_ci_high": 1.0622082143918345,
+            "desc_location_mae": 0.6982343727693747,
+            "desc_location_rmse": 0.9180656654066286,
+            "desc_location_r2": -0.004877705266597587,
+            "desc_temporal_mae": 0.3212670334117825,
+            "desc_temporal_rmse": 0.5256388960845517,
+            "desc_temporal_r2": 0.7410199343233885,
+            "desc_coupling_mae": 0.18510172481225406,
+            "desc_coupling_rmse": 0.23440351013149352,
+            "desc_coupling_r2": 0.9500332222882296,
+            "desc_tail_mode_mae": 0.630346165511812,
+            "desc_tail_mode_rmse": 0.8374402783835501,
+            "desc_tail_mode_r2": 0.3226129229130993,
+            "desc_overall_mae": 0.45873732412630586
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 102,
+          "best_epoch": 34,
+          "best_val_score": 0.9081665033142031,
+          "cache_key": "diag_same_mv_diff_multimodal_102",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_102/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.9199508281092108,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.6749523384729947,
+            "anchor_spearman_std": 0.2597578969730861,
+            "precision@5": 0.10208333333333335,
+            "precision@10": 0.19062500000000002,
+            "precision@20": 0.3770833333333334,
+            "precision@10_ci_low": 0.13958333333333334,
+            "precision@10_ci_high": 0.24479166666666666,
+            "desc_location_mae": 0.7532642020901957,
+            "desc_location_rmse": 1.0017570588908173,
+            "desc_location_r2": -0.037358739676288444,
+            "desc_temporal_mae": 0.3239928912876053,
+            "desc_temporal_rmse": 0.5439663909111492,
+            "desc_temporal_r2": 0.690343194929167,
+            "desc_coupling_mae": 0.15916536088319844,
+            "desc_coupling_rmse": 0.1991310651684465,
+            "desc_coupling_r2": 0.9572574485059374,
+            "desc_tail_mode_mae": 0.6360479393849485,
+            "desc_tail_mode_rmse": 0.8490754416634482,
+            "desc_tail_mode_r2": 0.23606309029984585,
+            "desc_overall_mae": 0.468117598411487
+          },
+          "test": {
+            "spearman": 0.9121349331580024,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.6909672160787608,
+            "anchor_spearman_std": 0.24766694979066858,
+            "precision@5": 0.06875,
+            "precision@10": 0.15312499999999998,
+            "precision@20": 0.3953125,
+            "precision@10_ci_low": 0.11140625000000004,
+            "precision@10_ci_high": 0.20000000000000004,
+            "local_w1@10": 1.0335406954067239,
+            "local_w1@10_std": 0.1998946763065625,
+            "oracle_local_w1@10": 0.9894799096284602,
+            "local_w1@10_gap": 0.04406078577826367,
+            "local_w1@10_ci_low": 0.9911689949548163,
+            "local_w1@10_ci_high": 1.073607437371122,
+            "desc_location_mae": 0.7752293177430537,
+            "desc_location_rmse": 1.0205838870569788,
+            "desc_location_r2": -0.022635075550245576,
+            "desc_temporal_mae": 0.32238789720100713,
+            "desc_temporal_rmse": 0.5344669042038941,
+            "desc_temporal_r2": 0.722904631575928,
+            "desc_coupling_mae": 0.16717329031211192,
+            "desc_coupling_rmse": 0.2069751484583508,
+            "desc_coupling_r2": 0.9590978544990116,
+            "desc_tail_mode_mae": 0.6388397722506117,
+            "desc_tail_mode_rmse": 0.8524434973868495,
+            "desc_tail_mode_r2": 0.28045478518638367,
+            "desc_overall_mae": 0.4759075693766961
+          }
+        },
+        {
+          "method": "fdar_dgce",
+          "generator": "diag_same_mv_diff_multimodal",
+          "seed": 202,
+          "best_epoch": 24,
+          "best_val_score": 0.8858412115336732,
+          "cache_key": "diag_same_mv_diff_multimodal_202",
+          "checkpoint": "/home/xyl001/zjy_work/FDG-Net/outputs/metrics/diagnostic_scenarios/same_mv_diff_multimodal/seed_202/fdar_dgce/best_model.pt",
+          "validation": {
+            "spearman": 0.8967766968966798,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.6604300811870101,
+            "anchor_spearman_std": 0.30920468874002444,
+            "precision@5": 0.09166666666666667,
+            "precision@10": 0.16458333333333333,
+            "precision@20": 0.39010416666666664,
+            "precision@10_ci_low": 0.12395833333333332,
+            "precision@10_ci_high": 0.205234375,
+            "desc_location_mae": 0.6879078326422673,
+            "desc_location_rmse": 0.8940099601819153,
+            "desc_location_r2": -0.03669225408131771,
+            "desc_temporal_mae": 0.3236640125722387,
+            "desc_temporal_rmse": 0.5333494358264346,
+            "desc_temporal_r2": 0.7032194505862783,
+            "desc_coupling_mae": 0.15585800171961334,
+            "desc_coupling_rmse": 0.1986591726876247,
+            "desc_coupling_r2": 0.9588345031406347,
+            "desc_tail_mode_mae": 0.62496161898481,
+            "desc_tail_mode_rmse": 0.8409800505480685,
+            "desc_tail_mode_r2": 0.2824597653009602,
+            "desc_overall_mae": 0.4480978664797323
+          },
+          "test": {
+            "spearman": 0.9072297755468485,
+            "spearman_pvalue": 0.0,
+            "anchor_spearman_mean": 0.7065399693866721,
+            "anchor_spearman_std": 0.2541447096126578,
+            "precision@5": 0.075,
+            "precision@10": 0.16979166666666667,
+            "precision@20": 0.390625,
+            "precision@10_ci_low": 0.13125,
+            "precision@10_ci_high": 0.21148437500000003,
+            "local_w1@10": 1.0119220874748251,
+            "local_w1@10_std": 0.21398586272486197,
+            "oracle_local_w1@10": 0.9639446282002989,
+            "local_w1@10_gap": 0.047977459274526235,
+            "local_w1@10_ci_low": 0.9695006980298003,
+            "local_w1@10_ci_high": 1.052384419049205,
+            "desc_location_mae": 0.7294679430857508,
+            "desc_location_rmse": 0.9870334032050709,
+            "desc_location_r2": -0.056588665393448645,
+            "desc_temporal_mae": 0.3181882173549108,
+            "desc_temporal_rmse": 0.542428154055815,
+            "desc_temporal_r2": 0.7261421879426658,
+            "desc_coupling_mae": 0.14466986260910442,
+            "desc_coupling_rmse": 0.18295130807360138,
+            "desc_coupling_r2": 0.9685775863600813,
+            "desc_tail_mode_mae": 0.630342206160687,
+            "desc_tail_mode_rmse": 0.8593363946543127,
+            "desc_tail_mode_r2": 0.3046247339806192,
+            "desc_overall_mae": 0.45566705730261325
+          }
+        }
+      ]
+    }
+  }
+}

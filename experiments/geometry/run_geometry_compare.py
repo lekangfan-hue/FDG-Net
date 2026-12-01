@@ -90,10 +90,30 @@ def main() -> None:
             bundle = get_or_build_oracle_bundle(cfg)
             base_dir = out_root / gen / f"seed_{seed}"
 
-            res_raw = evaluate_raw_euclidean(bundle, cfg, base_dir / "raw_euclidean")
-            res_mse = train_mse_encoder(bundle, cfg, base_dir / "mse_encoder", seed=seed)
-            res_ssl = train_ssl_encoder(bundle, cfg, base_dir / "ssl_encoder", seed=seed)
-            res_fdar = train_fdar_dgce(bundle, cfg, base_dir / "fdar_dgce", seed=seed)
+            def _run_or_load(method_name: str, fn: Any) -> Dict[str, Any]:
+                m_path = base_dir / method_name / "metrics.json"
+                e_path = base_dir / method_name / "test_embeddings.npy"
+                if m_path.exists() and e_path.exists():
+                    with open(m_path, "r", encoding="utf-8") as f:
+                        return json.load(f)
+                return fn()
+
+            res_raw = _run_or_load(
+                "raw_euclidean",
+                lambda: evaluate_raw_euclidean(bundle, cfg, base_dir / "raw_euclidean"),
+            )
+            res_mse = _run_or_load(
+                "mse_encoder",
+                lambda: train_mse_encoder(bundle, cfg, base_dir / "mse_encoder", seed=seed),
+            )
+            res_ssl = _run_or_load(
+                "ssl_encoder",
+                lambda: train_ssl_encoder(bundle, cfg, base_dir / "ssl_encoder", seed=seed),
+            )
+            res_fdar = _run_or_load(
+                "fdar_dgce",
+                lambda: train_fdar_dgce(bundle, cfg, base_dir / "fdar_dgce", seed=seed),
+            )
 
             all_runs[gen]["raw_euclidean"].append(res_raw)
             all_runs[gen]["mse_encoder"].append(res_mse)

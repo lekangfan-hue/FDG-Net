@@ -46,7 +46,7 @@ def evaluate_raw_euclidean(
         default_k=int(eval_cfg.get("default_k", 10)),
         w1_method=oracle_cfg.get("w1_method", "exact_lsa"),
         sinkhorn_reg=float(oracle_cfg.get("sinkhorn_reg", 0.05)),
-        compute_local_w1=True,
+        compute_local_w1=False,
         bootstrap_samples=int(eval_cfg.get("bootstrap_samples", 500)),
         confidence_level=float(eval_cfg.get("confidence_level", 0.95)),
     )
@@ -201,7 +201,7 @@ def train_mse_encoder(
     if ckpt_path.exists():
         load_checkpoint(ckpt_path, model, device=device)
 
-    val_res = evaluate_model(model, bundle.validation, bundle.w1_scales, device, cfg, compute_local_w1=True)
+    val_res = evaluate_model(model, bundle.validation, bundle.w1_scales, device, cfg, compute_local_w1=False)
     test_res = evaluate_model(model, bundle.test, bundle.w1_scales, device, cfg, compute_local_w1=True)
 
     summary = {
@@ -355,7 +355,7 @@ def train_ssl_encoder(
     if ckpt_path.exists():
         load_checkpoint(ckpt_path, model, device=device)
 
-    val_res = evaluate_model(model, bundle.validation, bundle.w1_scales, device, cfg, compute_local_w1=True)
+    val_res = evaluate_model(model, bundle.validation, bundle.w1_scales, device, cfg, compute_local_w1=False)
     test_res = evaluate_model(model, bundle.test, bundle.w1_scales, device, cfg, compute_local_w1=True)
 
     summary = {

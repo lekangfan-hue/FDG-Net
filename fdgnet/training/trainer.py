@@ -250,8 +250,7 @@ def train_fdar_dgce(
         bundle.w1_scales,
         device,
         cfg,
-        compute_local_w1=True,
-        max_local_w1_queries=None,
+        compute_local_w1=False,
     )
     test_res = evaluate_model(
         model,
