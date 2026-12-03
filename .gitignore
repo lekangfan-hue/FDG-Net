@@ -10,8 +10,12 @@ __pycache__/
 # Large binary caches, model checkpoints, dense arrays, and per-seed run subdirs
 # (all aggregated summary JSONs, logs, figures, and reports remain tracked)
 outputs/cache/
+outputs/cache_v2_history_conditioned/
 outputs/checkpoints/
 outputs/metrics/*/*/
+outputs/v2_history_conditioned/smoke/
+outputs/v2_history_conditioned/phase2a/*/
+outputs/v2_history_conditioned/phase2b/*/
 **/*.pt
 **/*.pth
 **/*.npz

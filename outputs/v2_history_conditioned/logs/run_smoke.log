@@ -1,0 +1,32 @@
+[2026-12-02 11:59:50][INFO][v2_smoke] Starting Phase 2A (smoke): mechanism=temporal modes=['history_only', 'condition_only', 'joint'] ablations=6 seeds=[42]
+[2026-12-02 11:59:51][INFO][v2_smoke] Oracle [temporal | history_only | seed=42] key=5c008a41f762c0db test_post_acc=1.0000 nll=0.0000
+[2026-12-02 11:59:51][INFO][v2_smoke] Oracle [temporal | condition_only | seed=42] key=c6e6375a60a4d82c test_post_acc=1.0000 nll=0.0000
+[2026-12-02 11:59:51][INFO][v2_smoke] Oracle [temporal | joint | seed=42] key=c3c88ab0a069b3ad test_post_acc=1.0000 nll=0.0000
+[2026-12-02 11:59:52][INFO][v2_smoke] [history_only | fdar_dgce | full              | s=42] GlobalSp=0.0314 | WithinSp=-0.0019 | P@3=0.3611 | LW1@3=1.2494 (Ora=1.2134)
+[2026-12-02 11:59:52][INFO][v2_smoke] [history_only | fdar_dgce | drop_condition    | s=42] GlobalSp=0.0286 | WithinSp=-0.0032 | P@3=0.3472 | LW1@3=1.2502 (Ora=1.2134)
+[2026-12-02 11:59:52][INFO][v2_smoke] [history_only | fdar_dgce | drop_history      | s=42] GlobalSp=-0.0115 | WithinSp=NA(deg) | P@3=0.2727 | LW1@3=1.2484 (Ora=1.2134)
+[2026-12-02 11:59:52][INFO][v2_smoke] [history_only | fdar_dgce | shuffle_history   | s=42] GlobalSp=-0.0335 | WithinSp=-0.0987 | P@3=0.2917 | LW1@3=1.2494 (Ora=1.2134)
+[2026-12-02 11:59:53][INFO][v2_smoke] [history_only | fdar_dgce | shuffle_condition | s=42] GlobalSp=-0.0243 | WithinSp=-0.0291 | P@3=0.3611 | LW1@3=1.2500 (Ora=1.2134)
+[2026-12-02 11:59:53][INFO][v2_smoke] [history_only | fdar_dgce | shuffle_time      | s=42] GlobalSp=-0.2873 | WithinSp=-0.2208 | P@3=0.2083 | LW1@3=1.2622 (Ora=1.2134)
+[2026-12-02 11:59:53][INFO][v2_smoke] [condition_only | fdar_dgce | full              | s=42] GlobalSp=0.6507 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2793 (Ora=1.2772)
+[2026-12-02 11:59:53][INFO][v2_smoke] [condition_only | fdar_dgce | drop_condition    | s=42] GlobalSp=0.0215 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2782 (Ora=1.2772)
+[2026-12-02 11:59:53][INFO][v2_smoke] [condition_only | fdar_dgce | drop_history      | s=42] GlobalSp=1.0000 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2760 (Ora=1.2772)
+[2026-12-02 11:59:53][INFO][v2_smoke] [condition_only | fdar_dgce | shuffle_history   | s=42] GlobalSp=0.4031 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2826 (Ora=1.2772)
+[2026-12-02 11:59:53][INFO][v2_smoke] [condition_only | fdar_dgce | shuffle_condition | s=42] GlobalSp=0.2040 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2792 (Ora=1.2772)
+[2026-12-02 11:59:53][INFO][v2_smoke] [condition_only | fdar_dgce | shuffle_time      | s=42] GlobalSp=0.7005 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2821 (Ora=1.2772)
+[2026-12-02 11:59:53][INFO][v2_smoke] [joint | fdar_dgce | full              | s=42] GlobalSp=0.1223 | WithinSp=0.0087 | P@3=0.3611 | LW1@3=1.2395 (Ora=1.2008)
+[2026-12-02 11:59:53][INFO][v2_smoke] [joint | fdar_dgce | drop_condition    | s=42] GlobalSp=0.0811 | WithinSp=0.0040 | P@3=0.3750 | LW1@3=1.2389 (Ora=1.2008)
+[2026-12-02 11:59:54][INFO][v2_smoke] [joint | fdar_dgce | drop_history      | s=42] GlobalSp=0.2514 | WithinSp=NA(deg) | P@3=0.2727 | LW1@3=1.2355 (Ora=1.2008)
+[2026-12-02 11:59:54][INFO][v2_smoke] [joint | fdar_dgce | shuffle_history   | s=42] GlobalSp=-0.0043 | WithinSp=-0.0919 | P@3=0.3333 | LW1@3=1.2332 (Ora=1.2008)
+[2026-12-02 11:59:54][INFO][v2_smoke] [joint | fdar_dgce | shuffle_condition | s=42] GlobalSp=0.0516 | WithinSp=-0.0197 | P@3=0.3750 | LW1@3=1.2388 (Ora=1.2008)
+[2026-12-02 11:59:54][INFO][v2_smoke] [joint | fdar_dgce | shuffle_time      | s=42] GlobalSp=-0.1826 | WithinSp=-0.2157 | P@3=0.1944 | LW1@3=1.2457 (Ora=1.2008)
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [history_only | raw_euclidean | full          ] Mean GlobalSp=0.0596 | WithinSp=0.0772
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [history_only | mse_encoder   | full          ] Mean GlobalSp=0.1066 | WithinSp=0.1648
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [history_only | ssl_encoder   | full          ] Mean GlobalSp=0.1554 | WithinSp=0.1708
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [condition_only | raw_euclidean | full          ] Mean GlobalSp=0.0217 | WithinSp=NA(deg)
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [condition_only | mse_encoder   | full          ] Mean GlobalSp=0.7652 | WithinSp=NA(deg)
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [condition_only | ssl_encoder   | full          ] Mean GlobalSp=0.8357 | WithinSp=NA(deg)
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [joint | raw_euclidean | full          ] Mean GlobalSp=0.0924 | WithinSp=0.0795
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [joint | mse_encoder   | full          ] Mean GlobalSp=0.1806 | WithinSp=0.1656
+[2026-12-02 11:59:54][INFO][v2_smoke] Baseline [joint | ssl_encoder   | full          ] Mean GlobalSp=0.2302 | WithinSp=0.1748
+[2026-12-02 11:59:55][INFO][v2_smoke] Phase 2A (smoke) finished cleanly in 4.13s

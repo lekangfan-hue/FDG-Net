@@ -1,0 +1,26 @@
+# Six canonical V2 input ablations
+input_ablations:
+  full:
+    description: "Original standardized history X and original standardized condition C"
+    history_mode: original
+    condition_mode: original
+  drop_condition:
+    description: "History-only input: original X, condition C set to zero"
+    history_mode: original
+    condition_mode: zero
+  drop_history:
+    description: "Condition-only input: history X set to zero, original C"
+    history_mode: zero
+    condition_mode: original
+  shuffle_history:
+    description: "Within-group derangement of history X; condition C unchanged"
+    history_mode: within_group_shuffle
+    condition_mode: original
+  shuffle_condition:
+    description: "Across-group derangement of group-level condition C; history X unchanged"
+    history_mode: original
+    condition_mode: across_group_shuffle
+  shuffle_time:
+    description: "Per-trajectory time-index permutation shared across all variables; C unchanged"
+    history_mode: time_shuffle
+    condition_mode: original

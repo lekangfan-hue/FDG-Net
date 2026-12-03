@@ -1,0 +1,53 @@
+project:
+  name: FDG-Net-V2
+  stage: v2_smoke_test
+  device: cuda
+  cache_dir: outputs/cache_v2_history_conditioned
+  output_dir: outputs/v2_history_conditioned/smoke
+
+data:
+  history_length: 48
+  prediction_length: 24
+  num_variables: 5
+  condition_dim: 4
+  train_groups: 3
+  validation_groups: 2
+  test_groups: 2
+  trajectories_per_state: 4
+
+oracle:
+  mc_samples_w1: 16
+  mc_samples_eval: 16
+  mc_samples_descriptor: 16
+  w1_method: exact_lsa
+  condition_beta: 0.5
+  condition_only_phi: 0.50
+  base_phi: 0.50
+  temporal_phis: [0.15, 0.50, 0.82]
+  coupling_rhos: [-0.18, 0.10, 0.65]
+  heavy_tail_dfs: [4.5, 8.0, 25.0]
+  multimodal_alphas: [0.0, 0.65, 0.85]
+  constant_time_position: 0.5
+
+training:
+  epochs: 2
+  batch_size: 36
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 4
+  eval_every: 1
+
+evaluation:
+  precision_ks: [1, 3, 5]
+  local_w1_ks: [3, 5]
+
+bootstrap:
+  repetitions: 200
+  confidence_level: 0.95
+
+experiment:
+  mechanisms: [temporal]
+  modes: [history_only, condition_only, joint]
+  ablations: [full, drop_condition, drop_history, shuffle_history, shuffle_condition, shuffle_time]
+  seeds: [42]

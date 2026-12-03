@@ -1,0 +1,175 @@
+# === Phase 2A Config ===
+project:
+  name: FDG-Net-V2
+  stage: phase2a_temporal_pilot
+  device: cuda
+  cache_dir: outputs/cache_v2_history_conditioned
+  output_dir: outputs/v2_history_conditioned/phase2a
+
+data:
+  history_length: 48
+  prediction_length: 24
+  num_variables: 5
+  condition_dim: 4
+  train_groups: 24
+  validation_groups: 8
+  test_groups: 8
+  trajectories_per_state: 4
+
+oracle:
+  mc_samples_w1: 32
+  mc_samples_eval: 64
+  mc_samples_descriptor: 64
+  w1_method: exact_lsa
+  random_seed: 42
+  condition_beta: 0.5
+  condition_only_phi: 0.50
+  base_phi: 0.50
+  temporal_phis: [0.15, 0.50, 0.82]
+  coupling_rhos: [-0.18, 0.10, 0.65]
+  heavy_tail_dfs: [4.5, 8.0, 25.0]
+  multimodal_alphas: [0.0, 0.65, 0.85]
+  constant_time_position: 0.5
+
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 8
+  patch_stride: 4
+  dropout: 0.1
+  active_tokens:
+    - location
+    - temporal
+    - coupling
+    - tail_mode
+
+loss:
+  lambda_token: 1.0
+  lambda_rank: 1.0
+  lambda_dist: 0.2
+  ranking_margin: 0.15
+  ranking_min_gap: 0.10
+  ranking_triplets_per_batch: 256
+  huber_delta: 1.0
+  token_weight:
+    location: 1.0
+    temporal: 1.0
+    coupling: 1.0
+    tail_mode: 1.0
+
+training:
+  epochs: 40
+  batch_size: 64
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 8
+  scheduler: cosine
+  min_lr: 1.0e-5
+  eval_every: 4
+  ssl_temperature: 0.2
+
+evaluation:
+  precision_ks: [1, 3, 5]
+  local_w1_ks: [3, 5]
+
+bootstrap:
+  repetitions: 1000
+  confidence_level: 0.95
+
+experiment:
+  mechanism: temporal
+  modes:
+    - history_only
+    - condition_only
+    - joint
+  ablations:
+    - full
+    - drop_condition
+    - drop_history
+    - shuffle_history
+    - shuffle_condition
+    - shuffle_time
+  baseline_methods:
+    - raw_euclidean
+    - mse_encoder
+    - ssl_encoder
+  baseline_ablations:
+    - full
+    - drop_condition
+    - drop_history
+  seeds: [42, 102, 202]
+
+# === Phase 2B Config ===
+project:
+  name: FDG-Net-V2
+  stage: phase2b_all_mechanisms_pilot
+  device: cuda
+  cache_dir: outputs/cache_v2_history_conditioned
+  output_dir: outputs/v2_history_conditioned/phase2b
+
+data:
+  history_length: 48
+  prediction_length: 24
+  num_variables: 5
+  condition_dim: 4
+  train_groups: 24
+  validation_groups: 8
+  test_groups: 8
+  trajectories_per_state: 4
+
+oracle:
+  mc_samples_w1: 32
+  mc_samples_eval: 64
+  mc_samples_descriptor: 64
+  w1_method: exact_lsa
+  random_seed: 42
+  condition_beta: 0.5
+  condition_only_phi: 0.50
+  base_phi: 0.50
+  temporal_phis: [0.15, 0.50, 0.82]
+  coupling_rhos: [-0.18, 0.10, 0.65]
+  heavy_tail_dfs: [4.5, 8.0, 25.0]
+  multimodal_alphas: [0.0, 0.65, 0.85]
+  constant_time_position: 0.5
+
+training:
+  epochs: 40
+  batch_size: 64
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 8
+  scheduler: cosine
+  min_lr: 1.0e-5
+  eval_every: 4
+  ssl_temperature: 0.2
+
+evaluation:
+  precision_ks: [1, 3, 5]
+  local_w1_ks: [3, 5]
+
+bootstrap:
+  repetitions: 1000
+  confidence_level: 0.95
+
+experiment:
+  mechanisms:
+    - temporal
+    - coupling
+    - heavy_tail
+    - multimodal
+  modes:
+    - joint
+  ablations:
+    - full
+    - drop_condition
+    - drop_history
+    - shuffle_history
+    - shuffle_time
+  baseline_methods:
+    - raw_euclidean
+    - mse_encoder
+    - ssl_encoder
+  seeds: [42, 102, 202]

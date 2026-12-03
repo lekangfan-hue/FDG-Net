@@ -1,0 +1,92 @@
+[2026-12-02 12:00:12][INFO][v2_phase2a] Starting Phase 2A (phase2a): mechanism=temporal modes=['history_only', 'condition_only', 'joint'] ablations=6 seeds=[42, 102, 202]
+[2026-12-02 12:00:15][INFO][v2_phase2a] Oracle [temporal | history_only | seed=42] key=2cb0408b850af0a7 test_post_acc=1.0000 nll=0.0009
+[2026-12-02 12:00:18][INFO][v2_phase2a] Oracle [temporal | history_only | seed=102] key=f2a70bcee5e9e5a1 test_post_acc=1.0000 nll=0.0000
+[2026-12-02 12:00:21][INFO][v2_phase2a] Oracle [temporal | history_only | seed=202] key=90357c77b98eea95 test_post_acc=1.0000 nll=0.0001
+[2026-12-02 12:00:23][INFO][v2_phase2a] Oracle [temporal | condition_only | seed=42] key=1a678fdb82525bb7 test_post_acc=1.0000 nll=0.0000
+[2026-12-02 12:00:26][INFO][v2_phase2a] Oracle [temporal | condition_only | seed=102] key=11c87784b33f544e test_post_acc=1.0000 nll=0.0001
+[2026-12-02 12:00:29][INFO][v2_phase2a] Oracle [temporal | condition_only | seed=202] key=fa6dce73dc436940 test_post_acc=1.0000 nll=0.0000
+[2026-12-02 12:00:32][INFO][v2_phase2a] Oracle [temporal | joint | seed=42] key=2267bc6ee46731e0 test_post_acc=1.0000 nll=0.0009
+[2026-12-02 12:00:35][INFO][v2_phase2a] Oracle [temporal | joint | seed=102] key=aaf38febbf52d338 test_post_acc=1.0000 nll=0.0000
+[2026-12-02 12:00:38][INFO][v2_phase2a] Oracle [temporal | joint | seed=202] key=dab661009cc00e72 test_post_acc=1.0000 nll=0.0001
+[2026-12-02 12:00:42][INFO][v2_phase2a] [history_only | fdar_dgce | full              | s=42] GlobalSp=0.3378 | WithinSp=0.3455 | P@3=0.3854 | LW1@3=1.1865 (Ora=1.1656)
+[2026-12-02 12:00:44][INFO][v2_phase2a] [history_only | fdar_dgce | full              | s=102] GlobalSp=0.3004 | WithinSp=0.3305 | P@3=0.3681 | LW1@3=1.1868 (Ora=1.1670)
+[2026-12-02 12:00:47][INFO][v2_phase2a] [history_only | fdar_dgce | full              | s=202] GlobalSp=0.4817 | WithinSp=0.4376 | P@3=0.4861 | LW1@3=1.1923 (Ora=1.1786)
+[2026-12-02 12:00:48][INFO][v2_phase2a] [history_only | fdar_dgce | drop_condition    | s=42] GlobalSp=0.4285 | WithinSp=0.4363 | P@3=0.4688 | LW1@3=1.1818 (Ora=1.1656)
+[2026-12-02 12:00:51][INFO][v2_phase2a] [history_only | fdar_dgce | drop_condition    | s=102] GlobalSp=0.3750 | WithinSp=0.3993 | P@3=0.4340 | LW1@3=1.1845 (Ora=1.1670)
+[2026-12-02 12:00:53][INFO][v2_phase2a] [history_only | fdar_dgce | drop_condition    | s=202] GlobalSp=0.4583 | WithinSp=0.4138 | P@3=0.4549 | LW1@3=1.1932 (Ora=1.1786)
+[2026-12-02 12:00:55][INFO][v2_phase2a] [history_only | fdar_dgce | drop_history      | s=42] GlobalSp=-0.0526 | WithinSp=NA(deg) | P@3=0.2727 | LW1@3=1.2109 (Ora=1.1656)
+[2026-12-02 12:00:56][INFO][v2_phase2a] [history_only | fdar_dgce | drop_history      | s=102] GlobalSp=0.0077 | WithinSp=NA(deg) | P@3=0.2727 | LW1@3=1.2071 (Ora=1.1670)
+[2026-12-02 12:00:58][INFO][v2_phase2a] [history_only | fdar_dgce | drop_history      | s=202] GlobalSp=0.0181 | WithinSp=NA(deg) | P@3=0.2727 | LW1@3=1.2206 (Ora=1.1786)
+[2026-12-02 12:01:00][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_history   | s=42] GlobalSp=0.0795 | WithinSp=0.0473 | P@3=0.2812 | LW1@3=1.2108 (Ora=1.1656)
+[2026-12-02 12:01:01][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_history   | s=102] GlobalSp=0.0681 | WithinSp=0.0808 | P@3=0.2847 | LW1@3=1.2033 (Ora=1.1670)
+[2026-12-02 12:01:02][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_history   | s=202] GlobalSp=0.0647 | WithinSp=0.0389 | P@3=0.3299 | LW1@3=1.2133 (Ora=1.1786)
+[2026-12-02 12:01:04][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_condition | s=42] GlobalSp=0.4901 | WithinSp=0.4890 | P@3=0.4583 | LW1@3=1.1824 (Ora=1.1656)
+[2026-12-02 12:01:06][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_condition | s=102] GlobalSp=0.3958 | WithinSp=0.4376 | P@3=0.4618 | LW1@3=1.1813 (Ora=1.1670)
+[2026-12-02 12:01:08][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_condition | s=202] GlobalSp=0.4821 | WithinSp=0.4381 | P@3=0.4792 | LW1@3=1.1918 (Ora=1.1786)
+[2026-12-02 12:01:10][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_time      | s=42] GlobalSp=0.1399 | WithinSp=0.1676 | P@3=0.3021 | LW1@3=1.2017 (Ora=1.1656)
+[2026-12-02 12:01:12][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_time      | s=102] GlobalSp=0.0799 | WithinSp=0.0410 | P@3=0.3438 | LW1@3=1.2011 (Ora=1.1670)
+[2026-12-02 12:01:14][INFO][v2_phase2a] [history_only | fdar_dgce | shuffle_time      | s=202] GlobalSp=0.0994 | WithinSp=0.1152 | P@3=0.3194 | LW1@3=1.2102 (Ora=1.1786)
+[2026-12-02 12:01:16][INFO][v2_phase2a] [condition_only | fdar_dgce | full              | s=42] GlobalSp=0.9956 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2114 (Ora=1.2121)
+[2026-12-02 12:01:18][INFO][v2_phase2a] [condition_only | fdar_dgce | full              | s=102] GlobalSp=0.9944 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2147 (Ora=1.2147)
+[2026-12-02 12:01:20][INFO][v2_phase2a] [condition_only | fdar_dgce | full              | s=202] GlobalSp=0.9976 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2170 (Ora=1.2179)
+[2026-12-02 12:01:21][INFO][v2_phase2a] [condition_only | fdar_dgce | drop_condition    | s=42] GlobalSp=-0.0078 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2121 (Ora=1.2121)
+[2026-12-02 12:01:22][INFO][v2_phase2a] [condition_only | fdar_dgce | drop_condition    | s=102] GlobalSp=-0.0345 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2147 (Ora=1.2147)
+[2026-12-02 12:01:23][INFO][v2_phase2a] [condition_only | fdar_dgce | drop_condition    | s=202] GlobalSp=0.0314 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2176 (Ora=1.2179)
+[2026-12-02 12:01:24][INFO][v2_phase2a] [condition_only | fdar_dgce | drop_history      | s=42] GlobalSp=0.9992 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2115 (Ora=1.2121)
+[2026-12-02 12:01:26][INFO][v2_phase2a] [condition_only | fdar_dgce | drop_history      | s=102] GlobalSp=0.9973 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2145 (Ora=1.2147)
+[2026-12-02 12:01:28][INFO][v2_phase2a] [condition_only | fdar_dgce | drop_history      | s=202] GlobalSp=1.0000 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2176 (Ora=1.2179)
+[2026-12-02 12:01:30][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_history   | s=42] GlobalSp=0.9958 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2123 (Ora=1.2121)
+[2026-12-02 12:01:31][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_history   | s=102] GlobalSp=0.9959 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2145 (Ora=1.2147)
+[2026-12-02 12:01:33][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_history   | s=202] GlobalSp=0.9980 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2174 (Ora=1.2179)
+[2026-12-02 12:01:34][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_condition | s=42] GlobalSp=0.0860 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2123 (Ora=1.2121)
+[2026-12-02 12:01:35][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_condition | s=102] GlobalSp=-0.0101 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2145 (Ora=1.2147)
+[2026-12-02 12:01:36][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_condition | s=202] GlobalSp=0.3567 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2175 (Ora=1.2179)
+[2026-12-02 12:01:38][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_time      | s=42] GlobalSp=0.9953 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2123 (Ora=1.2121)
+[2026-12-02 12:01:39][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_time      | s=102] GlobalSp=0.9944 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2139 (Ora=1.2147)
+[2026-12-02 12:01:41][INFO][v2_phase2a] [condition_only | fdar_dgce | shuffle_time      | s=202] GlobalSp=0.9982 | WithinSp=NA(deg) | P@3=NA(deg) | LW1@3=1.2186 (Ora=1.2179)
+[2026-12-02 12:01:43][INFO][v2_phase2a] [joint | fdar_dgce | full              | s=42] GlobalSp=0.5957 | WithinSp=0.3855 | P@3=0.3854 | LW1@3=1.1817 (Ora=1.1605)
+[2026-12-02 12:01:46][INFO][v2_phase2a] [joint | fdar_dgce | full              | s=102] GlobalSp=0.4327 | WithinSp=0.3281 | P@3=0.3958 | LW1@3=1.1769 (Ora=1.1588)
+[2026-12-02 12:01:49][INFO][v2_phase2a] [joint | fdar_dgce | full              | s=202] GlobalSp=0.5012 | WithinSp=0.3053 | P@3=0.4097 | LW1@3=1.1940 (Ora=1.1752)
+[2026-12-02 12:01:50][INFO][v2_phase2a] [joint | fdar_dgce | drop_condition    | s=42] GlobalSp=0.4078 | WithinSp=0.4328 | P@3=0.4757 | LW1@3=1.1786 (Ora=1.1605)
+[2026-12-02 12:01:52][INFO][v2_phase2a] [joint | fdar_dgce | drop_condition    | s=102] GlobalSp=0.3267 | WithinSp=0.3574 | P@3=0.4340 | LW1@3=1.1726 (Ora=1.1588)
+[2026-12-02 12:01:54][INFO][v2_phase2a] [joint | fdar_dgce | drop_condition    | s=202] GlobalSp=0.5289 | WithinSp=0.4913 | P@3=0.5069 | LW1@3=1.1872 (Ora=1.1752)
+[2026-12-02 12:01:55][INFO][v2_phase2a] [joint | fdar_dgce | drop_history      | s=42] GlobalSp=0.2700 | WithinSp=NA(deg) | P@3=0.2727 | LW1@3=1.2056 (Ora=1.1605)
+[2026-12-02 12:01:57][INFO][v2_phase2a] [joint | fdar_dgce | drop_history      | s=102] GlobalSp=0.1586 | WithinSp=NA(deg) | P@3=0.2727 | LW1@3=1.1988 (Ora=1.1588)
+[2026-12-02 12:01:58][INFO][v2_phase2a] [joint | fdar_dgce | drop_history      | s=202] GlobalSp=0.1774 | WithinSp=NA(deg) | P@3=0.2727 | LW1@3=1.2170 (Ora=1.1752)
+[2026-12-02 12:01:59][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_history   | s=42] GlobalSp=0.2738 | WithinSp=0.1267 | P@3=0.2778 | LW1@3=1.2079 (Ora=1.1605)
+[2026-12-02 12:02:00][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_history   | s=102] GlobalSp=0.1372 | WithinSp=0.1166 | P@3=0.2639 | LW1@3=1.1960 (Ora=1.1588)
+[2026-12-02 12:02:02][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_history   | s=202] GlobalSp=0.0745 | WithinSp=-0.0283 | P@3=0.2431 | LW1@3=1.2156 (Ora=1.1752)
+[2026-12-02 12:02:04][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_condition | s=42] GlobalSp=0.3805 | WithinSp=0.4363 | P@3=0.4306 | LW1@3=1.1802 (Ora=1.1605)
+[2026-12-02 12:02:05][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_condition | s=102] GlobalSp=0.4443 | WithinSp=0.4428 | P@3=0.4688 | LW1@3=1.1718 (Ora=1.1588)
+[2026-12-02 12:02:07][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_condition | s=202] GlobalSp=0.4755 | WithinSp=0.4547 | P@3=0.4479 | LW1@3=1.1902 (Ora=1.1752)
+[2026-12-02 12:02:10][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_time      | s=42] GlobalSp=0.3571 | WithinSp=0.1410 | P@3=0.3472 | LW1@3=1.1908 (Ora=1.1605)
+[2026-12-02 12:02:12][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_time      | s=102] GlobalSp=0.1386 | WithinSp=-0.0903 | P@3=0.2743 | LW1@3=1.1966 (Ora=1.1588)
+[2026-12-02 12:02:15][INFO][v2_phase2a] [joint | fdar_dgce | shuffle_time      | s=202] GlobalSp=0.2731 | WithinSp=0.1916 | P@3=0.3299 | LW1@3=1.2052 (Ora=1.1752)
+[2026-12-02 12:02:16][INFO][v2_phase2a] Baseline [history_only | raw_euclidean | full          ] Mean GlobalSp=0.1308 | WithinSp=0.1365
+[2026-12-02 12:02:17][INFO][v2_phase2a] Baseline [history_only | raw_euclidean | drop_condition] Mean GlobalSp=0.1308 | WithinSp=0.1365
+[2026-12-02 12:02:18][INFO][v2_phase2a] Baseline [history_only | raw_euclidean | drop_history  ] Mean GlobalSp=   nan | WithinSp=NA(deg)
+[2026-12-02 12:02:21][INFO][v2_phase2a] Baseline [history_only | mse_encoder   | full          ] Mean GlobalSp=-0.0148 | WithinSp=0.0097
+[2026-12-02 12:02:23][INFO][v2_phase2a] Baseline [history_only | mse_encoder   | drop_condition] Mean GlobalSp=-0.0270 | WithinSp=-0.0035
+[2026-12-02 12:02:26][INFO][v2_phase2a] Baseline [history_only | mse_encoder   | drop_history  ] Mean GlobalSp=-0.0043 | WithinSp=NA(deg)
+[2026-12-02 12:02:32][INFO][v2_phase2a] Baseline [history_only | ssl_encoder   | full          ] Mean GlobalSp=-0.1961 | WithinSp=-0.2069
+[2026-12-02 12:02:39][INFO][v2_phase2a] Baseline [history_only | ssl_encoder   | drop_condition] Mean GlobalSp=-0.2386 | WithinSp=-0.2151
+[2026-12-02 12:02:44][INFO][v2_phase2a] Baseline [history_only | ssl_encoder   | drop_history  ] Mean GlobalSp=-0.0087 | WithinSp=NA(deg)
+[2026-12-02 12:02:45][INFO][v2_phase2a] Baseline [condition_only | raw_euclidean | full          ] Mean GlobalSp=0.0359 | WithinSp=NA(deg)
+[2026-12-02 12:02:46][INFO][v2_phase2a] Baseline [condition_only | raw_euclidean | drop_condition] Mean GlobalSp=0.0359 | WithinSp=NA(deg)
+[2026-12-02 12:02:48][INFO][v2_phase2a] Baseline [condition_only | raw_euclidean | drop_history  ] Mean GlobalSp=   nan | WithinSp=NA(deg)
+[2026-12-02 12:02:50][INFO][v2_phase2a] Baseline [condition_only | mse_encoder   | full          ] Mean GlobalSp=0.7821 | WithinSp=NA(deg)
+[2026-12-02 12:02:52][INFO][v2_phase2a] Baseline [condition_only | mse_encoder   | drop_condition] Mean GlobalSp=0.0155 | WithinSp=NA(deg)
+[2026-12-02 12:02:55][INFO][v2_phase2a] Baseline [condition_only | mse_encoder   | drop_history  ] Mean GlobalSp=0.9857 | WithinSp=NA(deg)
+[2026-12-02 12:03:02][INFO][v2_phase2a] Baseline [condition_only | ssl_encoder   | full          ] Mean GlobalSp=0.5561 | WithinSp=NA(deg)
+[2026-12-02 12:03:09][INFO][v2_phase2a] Baseline [condition_only | ssl_encoder   | drop_condition] Mean GlobalSp=0.0035 | WithinSp=NA(deg)
+[2026-12-02 12:03:15][INFO][v2_phase2a] Baseline [condition_only | ssl_encoder   | drop_history  ] Mean GlobalSp=0.9602 | WithinSp=NA(deg)
+[2026-12-02 12:03:17][INFO][v2_phase2a] Baseline [joint | raw_euclidean | full          ] Mean GlobalSp=0.1250 | WithinSp=0.1362
+[2026-12-02 12:03:18][INFO][v2_phase2a] Baseline [joint | raw_euclidean | drop_condition] Mean GlobalSp=0.1250 | WithinSp=0.1362
+[2026-12-02 12:03:19][INFO][v2_phase2a] Baseline [joint | raw_euclidean | drop_history  ] Mean GlobalSp=   nan | WithinSp=NA(deg)
+[2026-12-02 12:03:22][INFO][v2_phase2a] Baseline [joint | mse_encoder   | full          ] Mean GlobalSp=0.1105 | WithinSp=-0.0083
+[2026-12-02 12:03:24][INFO][v2_phase2a] Baseline [joint | mse_encoder   | drop_condition] Mean GlobalSp=-0.0328 | WithinSp=0.0049
+[2026-12-02 12:03:27][INFO][v2_phase2a] Baseline [joint | mse_encoder   | drop_history  ] Mean GlobalSp=0.1904 | WithinSp=NA(deg)
+[2026-12-02 12:03:34][INFO][v2_phase2a] Baseline [joint | ssl_encoder   | full          ] Mean GlobalSp=-0.0683 | WithinSp=-0.2067
+[2026-12-02 12:03:41][INFO][v2_phase2a] Baseline [joint | ssl_encoder   | drop_condition] Mean GlobalSp=-0.2396 | WithinSp=-0.2151
+[2026-12-02 12:03:46][INFO][v2_phase2a] Baseline [joint | ssl_encoder   | drop_history  ] Mean GlobalSp=0.1936 | WithinSp=NA(deg)
+[2026-12-02 12:03:46][INFO][v2_phase2a] Phase 2A (phase2a) finished cleanly in 214.61s

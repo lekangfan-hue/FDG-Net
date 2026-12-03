@@ -1,0 +1,45 @@
+[2026-12-02 12:03:48][INFO][v2_phase2b] Phase2B Oracle [temporal | joint | s=42] test_post_acc=1.0000 nll=0.0009 brier=0.0001
+[2026-12-02 12:03:48][INFO][v2_phase2b] Phase2B Oracle [temporal | joint | s=102] test_post_acc=1.0000 nll=0.0000 brier=0.0000
+[2026-12-02 12:03:48][INFO][v2_phase2b] Phase2B Oracle [temporal | joint | s=202] test_post_acc=1.0000 nll=0.0001 brier=0.0000
+[2026-12-02 12:03:56][INFO][v2_phase2b] Phase2B [temporal | joint | fdar_dgce | full           ] GlobalSp=0.5098 WithinSp=0.3397 P@3=0.3970
+[2026-12-02 12:04:01][INFO][v2_phase2b] Phase2B [temporal | joint | fdar_dgce | drop_condition ] GlobalSp=0.4211 WithinSp=0.4272 P@3=0.4722
+[2026-12-02 12:04:06][INFO][v2_phase2b] Phase2B [temporal | joint | fdar_dgce | drop_history   ] GlobalSp=0.2020 WithinSp=NA(deg) P@3=0.2727
+[2026-12-02 12:04:09][INFO][v2_phase2b] Phase2B [temporal | joint | fdar_dgce | shuffle_history] GlobalSp=0.1618 WithinSp=0.0717 P@3=0.2616
+[2026-12-02 12:04:17][INFO][v2_phase2b] Phase2B [temporal | joint | fdar_dgce | shuffle_time   ] GlobalSp=0.2562 WithinSp=0.0807 P@3=0.3171
+[2026-12-02 12:04:18][INFO][v2_phase2b] Phase2B [temporal | joint | raw_euclidean | full           ] GlobalSp=0.1250 WithinSp=0.1362
+[2026-12-02 12:04:21][INFO][v2_phase2b] Phase2B [temporal | joint | mse_encoder   | full           ] GlobalSp=0.1105 WithinSp=-0.0083
+[2026-12-02 12:04:27][INFO][v2_phase2b] Phase2B [temporal | joint | ssl_encoder   | full           ] GlobalSp=-0.0683 WithinSp=-0.2067
+[2026-12-02 12:04:31][INFO][v2_phase2b] Phase2B Oracle [coupling | joint | s=42] test_post_acc=1.0000 nll=0.0000 brier=0.0000
+[2026-12-02 12:04:34][INFO][v2_phase2b] Phase2B Oracle [coupling | joint | s=102] test_post_acc=1.0000 nll=0.0000 brier=0.0000
+[2026-12-02 12:04:37][INFO][v2_phase2b] Phase2B Oracle [coupling | joint | s=202] test_post_acc=1.0000 nll=0.0000 brier=0.0000
+[2026-12-02 12:04:44][INFO][v2_phase2b] Phase2B [coupling | joint | fdar_dgce | full           ] GlobalSp=0.6715 WithinSp=0.6325 P@3=0.5463
+[2026-12-02 12:04:49][INFO][v2_phase2b] Phase2B [coupling | joint | fdar_dgce | drop_condition ] GlobalSp=0.5757 WithinSp=0.5986 P@3=0.5208
+[2026-12-02 12:04:53][INFO][v2_phase2b] Phase2B [coupling | joint | fdar_dgce | drop_history   ] GlobalSp=0.2076 WithinSp=NA(deg) P@3=0.2727
+[2026-12-02 12:04:57][INFO][v2_phase2b] Phase2B [coupling | joint | fdar_dgce | shuffle_history] GlobalSp=0.1807 WithinSp=0.0251 P@3=0.2894
+[2026-12-02 12:05:04][INFO][v2_phase2b] Phase2B [coupling | joint | fdar_dgce | shuffle_time   ] GlobalSp=0.6192 WithinSp=0.5896 P@3=0.5475
+[2026-12-02 12:05:05][INFO][v2_phase2b] Phase2B [coupling | joint | raw_euclidean | full           ] GlobalSp=0.0466 WithinSp=0.0640
+[2026-12-02 12:05:07][INFO][v2_phase2b] Phase2B [coupling | joint | mse_encoder   | full           ] GlobalSp=0.0727 WithinSp=-0.0198
+[2026-12-02 12:05:13][INFO][v2_phase2b] Phase2B [coupling | joint | ssl_encoder   | full           ] GlobalSp=0.1126 WithinSp=-0.0085
+[2026-12-02 12:05:17][INFO][v2_phase2b] Phase2B Oracle [heavy_tail | joint | s=42] test_post_acc=0.7812 nll=0.4981 brier=0.3100
+[2026-12-02 12:05:20][INFO][v2_phase2b] Phase2B Oracle [heavy_tail | joint | s=102] test_post_acc=0.6875 nll=0.6488 brier=0.4199
+[2026-12-02 12:05:24][INFO][v2_phase2b] Phase2B Oracle [heavy_tail | joint | s=202] test_post_acc=0.7292 nll=0.5681 brier=0.3587
+[2026-12-02 12:05:31][INFO][v2_phase2b] Phase2B [heavy_tail | joint | fdar_dgce | full           ] GlobalSp=0.4573 WithinSp=0.1664 P@3=0.3356
+[2026-12-02 12:05:35][INFO][v2_phase2b] Phase2B [heavy_tail | joint | fdar_dgce | drop_condition ] GlobalSp=0.0873 WithinSp=0.0699 P@3=0.2951
+[2026-12-02 12:05:40][INFO][v2_phase2b] Phase2B [heavy_tail | joint | fdar_dgce | drop_history   ] GlobalSp=0.4595 WithinSp=NA(deg) P@3=0.2727
+[2026-12-02 12:05:45][INFO][v2_phase2b] Phase2B [heavy_tail | joint | fdar_dgce | shuffle_history] GlobalSp=0.4252 WithinSp=0.0508 P@3=0.2523
+[2026-12-02 12:05:50][INFO][v2_phase2b] Phase2B [heavy_tail | joint | fdar_dgce | shuffle_time   ] GlobalSp=0.3977 WithinSp=0.0187 P@3=0.2778
+[2026-12-02 12:05:51][INFO][v2_phase2b] Phase2B [heavy_tail | joint | raw_euclidean | full           ] GlobalSp=0.0578 WithinSp=0.0962
+[2026-12-02 12:05:54][INFO][v2_phase2b] Phase2B [heavy_tail | joint | mse_encoder   | full           ] GlobalSp=0.4587 WithinSp=0.1561
+[2026-12-02 12:05:58][INFO][v2_phase2b] Phase2B [heavy_tail | joint | ssl_encoder   | full           ] GlobalSp=0.3099 WithinSp=0.0205
+[2026-12-02 12:06:02][INFO][v2_phase2b] Phase2B Oracle [multimodal | joint | s=42] test_post_acc=0.7604 nll=0.4239 brier=0.2937
+[2026-12-02 12:06:05][INFO][v2_phase2b] Phase2B Oracle [multimodal | joint | s=102] test_post_acc=0.8229 nll=0.3628 brier=0.2453
+[2026-12-02 12:06:08][INFO][v2_phase2b] Phase2B Oracle [multimodal | joint | s=202] test_post_acc=0.8021 nll=0.3482 brier=0.2380
+[2026-12-02 12:06:15][INFO][v2_phase2b] Phase2B [multimodal | joint | fdar_dgce | full           ] GlobalSp=0.5300 WithinSp=0.2600 P@3=0.4016
+[2026-12-02 12:06:19][INFO][v2_phase2b] Phase2B [multimodal | joint | fdar_dgce | drop_condition ] GlobalSp=0.1593 WithinSp=0.1981 P@3=0.3611
+[2026-12-02 12:06:23][INFO][v2_phase2b] Phase2B [multimodal | joint | fdar_dgce | drop_history   ] GlobalSp=0.5012 WithinSp=NA(deg) P@3=0.2727
+[2026-12-02 12:06:28][INFO][v2_phase2b] Phase2B [multimodal | joint | fdar_dgce | shuffle_history] GlobalSp=0.4704 WithinSp=0.0249 P@3=0.2778
+[2026-12-02 12:06:35][INFO][v2_phase2b] Phase2B [multimodal | joint | fdar_dgce | shuffle_time   ] GlobalSp=0.4170 WithinSp=0.0043 P@3=0.2882
+[2026-12-02 12:06:36][INFO][v2_phase2b] Phase2B [multimodal | joint | raw_euclidean | full           ] GlobalSp=-0.0129 WithinSp=-0.0433
+[2026-12-02 12:06:38][INFO][v2_phase2b] Phase2B [multimodal | joint | mse_encoder   | full           ] GlobalSp=0.4453 WithinSp=0.0720
+[2026-12-02 12:06:44][INFO][v2_phase2b] Phase2B [multimodal | joint | ssl_encoder   | full           ] GlobalSp=0.3291 WithinSp=-0.0223
+[2026-12-02 12:06:44][INFO][v2_phase2b] Phase 2B finished cleanly in 176.81s

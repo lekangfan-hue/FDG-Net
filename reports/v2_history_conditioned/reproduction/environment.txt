@@ -1,0 +1,14 @@
+Timestamp: 2026-12-02
+Platform: Linux-6.8.0-60-generic-x86_64-with-glibc2.39
+Python: 3.10.14
+Git Commit Base: 630b8cbc49414b1001c65e986af43f932a4b4afd
+PyTorch: 2.7.1+cu126 (CUDA available: True)
+GPU: NVIDIA GeForce RTX 4090
+NumPy: 1.26.4
+SciPy: 1.15.3
+Pandas: 2.2.3
+Scikit-learn: 1.7.2
+Matplotlib: 3.5.3
+Seaborn: 0.13.2
+PyYAML: 6.0.2
+Pytest: 9.2.0
