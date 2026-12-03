@@ -1,0 +1,25 @@
+project:
+  name: FDG-Net-V2.1
+  phase: phase_c_loss_ablation
+  device: cuda
+  cache_dir: outputs/cache_v2_1
+  output_dir: outputs/v2_1/phase_c/loss
+  report_dir: reports/v2_1/phase_c
+
+experiment:
+  mechanisms: [temporal, coupling]
+  dependency_mode: joint
+  ablation_variants:
+    - L1_token_only
+    - L2_rank_only
+    - L3_dist_only
+    - L4_token_rank
+    - L5_token_dist
+    - L6_rank_dist
+    - L7_full_fdar
+  # Scale-normalized 7-combination ablation across 10 confirmatory seeds
+  seeds: [42, 102, 202, 302, 402, 502, 602, 702, 802, 902]
+  normalize_scales: true
+  # Log-scale lambda sensitivity screening (3 seeds on validation, never test-selected)
+  lambda_grid: [0.001, 0.01, 0.1, 1.0, 10.0]
+  sensitivity_seeds: [42, 102, 202]

@@ -1,0 +1,31 @@
+project:
+  name: FDG-Net-V2.1
+  phase: phase_a_mc_convergence
+  cache_dir: outputs/cache_v2_1
+  output_dir: outputs/v2_1/phase_a
+  report_dir: reports/v2_1/phase_a
+
+mc_convergence:
+  mechanisms:
+    - temporal
+    - coupling
+    - heavy_tail
+    - multimodal
+  mc_sample_sizes: [32, 64, 128, 256, 512, 1024]
+  n_groups: 2
+  trajectories_per_state: 4
+  n_repeats: 10
+  large_m_repeats: 4
+  base_seed: 42
+  sinkhorn_regs: [0.20, 0.10, 0.05, 0.02, 0.01]
+
+statistical_simulation:
+  bootstrap_repetitions: 2000
+  confidence_level: 0.95
+  null_trials: 120
+  power_trials: 120
+  coverage_trials: 120
+  n_seeds: 10
+  n_groups_per_seed: 8
+  true_effect: 0.15
+  seed: 2026

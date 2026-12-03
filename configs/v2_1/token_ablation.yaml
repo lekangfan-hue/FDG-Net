@@ -1,0 +1,29 @@
+project:
+  name: FDG-Net-V2.1
+  phase: phase_c2_token_ablation
+  device: cuda
+  cache_dir: outputs/cache_v2_1
+  output_dir: outputs/v2_1/phase_c/token
+  report_dir: reports/v2_1/phase_c
+
+experiment:
+  mechanisms: [temporal, coupling]
+  dependency_mode: joint
+  screen_variants:
+    - A_full_tokens
+    - B_remove_location
+    - C_remove_temporal
+    - D_remove_coupling
+    - E_remove_tail_mode
+    - F_only_temporal
+    - G_only_coupling
+    - H_temporal_coupling
+    - F_only_temporal_param_matched
+  screen_seeds: [42, 102, 202]
+  confirm_variants:
+    - A_full_tokens
+    - C_remove_temporal
+    - D_remove_coupling
+    - E_remove_tail_mode
+    - H_temporal_coupling
+  confirm_seeds: [42, 102, 202, 302, 402, 502, 602, 702, 802, 902]

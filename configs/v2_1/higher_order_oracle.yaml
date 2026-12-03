@@ -1,0 +1,41 @@
+project:
+  name: FDG-Net-V2.1
+  phase: phase_d_higher_order
+  device: cuda
+  cache_dir: outputs/cache_v2_1
+  output_dir: outputs/v2_1/phase_d
+  report_dir: reports/v2_1/phase_d
+
+data:
+  history_length: 48
+  prediction_length: 24
+  num_variables: 5
+  condition_dim: 4
+  train_groups: 24
+  validation_groups: 8
+  test_groups: 8
+  trajectories_per_state: 4
+
+oracle:
+  mc_samples_w1: 64
+  mc_samples_eval: 64
+  mc_samples_descriptor: 64
+  w1_method: exact_lsa
+
+training:
+  epochs: 40
+  batch_size: 64
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 8
+  scheduler: cosine
+  min_lr: 1.0e-5
+  ssl_temperature: 0.2
+
+experiment:
+  seeds: [42, 102, 202, 302, 402]
+  heavy_tail_variants: [student_t, garch_clustering]
+  multimodal_variants: [moment_matched_bimodal, three_mode_mixture]
+  methods: [raw_euclidean, mse_encoder, ssl_encoder, fdar_dgce]
+  fdar_ablations: [full, drop_condition, shuffle_history, shuffle_time]

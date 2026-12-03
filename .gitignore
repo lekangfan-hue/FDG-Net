@@ -11,11 +11,15 @@ __pycache__/
 # (all aggregated summary JSONs, logs, figures, and reports remain tracked)
 outputs/cache/
 outputs/cache_v2_history_conditioned/
+outputs/cache_v2_1/
 outputs/checkpoints/
 outputs/metrics/*/*/
 outputs/v2_history_conditioned/smoke/
 outputs/v2_history_conditioned/phase2a/*/
 outputs/v2_history_conditioned/phase2b/*/
+outputs/v2_1/phase_b/*/
+outputs/v2_1/phase_c/*/*/
+outputs/v2_1/phase_d/*/
 **/*.pt
 **/*.pth
 **/*.npz
