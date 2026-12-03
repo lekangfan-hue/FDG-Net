@@ -146,12 +146,13 @@ def plot_03_within_condition_spearman(df_b: pd.DataFrame) -> None:
         x = np.arange(len(pts))
         ax.bar(x, pts, yerr=[lo_e, hi_e], capsize=3, color=cols, edgecolor="white")
         for idx, (v, h_err) in enumerate(zip(pts, hi_e)):
-            ax.text(idx, max(v, 0.0) + h_err + 0.02, f"{v:.2f}", ha="center", fontsize=8)
+            y_pos = max(v + h_err, 0.0) + 0.025
+            ax.text(idx, y_pos, f"{v:.2f}", ha="center", fontsize=8)
         ax.axhline(0.0, color="#333333", lw=0.8)
         ax.set_xticks(x)
         ax.set_xticklabels(lbls, fontsize=8.2)
         ax.set_title(title)
-        ax.set_ylim(-0.28, 0.92)
+        ax.set_ylim(-0.42, 0.94)
     axes[0, 0].set_ylabel("Pooled Within-C Spearman (95% Hier. CI)")
     axes[1, 0].set_ylabel("Pooled Within-C Spearman (95% Hier. CI)")
     fig.suptitle("Figure 3: Phase B 10-Seed Confirmatory Within-Condition Geometry Preservation (Unified Pooled Estimator)", y=0.995)
@@ -421,12 +422,13 @@ def plot_11_geometry_comparison(df_b: pd.DataFrame, df_d: pd.DataFrame) -> None:
             hi_e.append(max(0.0, float(r["pooled_within_c_ci_high"]) - val))
         bars = ax.bar(x + (idx - 1.5) * w, pts, width=w, yerr=[lo_e, hi_e], capsize=2.5, color=col, label=lbl, edgecolor="white")
         for b, v, he in zip(bars, pts, hi_e):
-            ax.text(b.get_x() + b.get_width() / 2.0, max(v, 0.0) + he + 0.018, f"{v:.2f}", ha="center", fontsize=7.2)
+            y_pos = max(v + he, 0.0) + 0.022
+            ax.text(b.get_x() + b.get_width() / 2.0, y_pos, f"{v:.2f}", ha="center", fontsize=7.2)
     ax.axhline(0.0, color="#333333", lw=0.8)
     ax.set_xticks(x)
     ax.set_xticklabels([it[0] for it in items])
     ax.set_ylabel("Pooled Within-Condition Spearman (95% Hier. CI)")
-    ax.set_ylim(-0.28, 1.05)
+    ax.set_ylim(-0.56, 1.05)
     ax.legend(ncol=4, loc="upper left")
     ax.set_title("Figure 11: V2.1 Comprehensive Geometry Comparison Across All Six Controlled Mechanisms (Joint Mode)")
     fig.tight_layout()
@@ -532,19 +534,23 @@ def main() -> None:
 
     garch_fdar = _d_val("heavy_tail", "garch_clustering", "fdar_dgce")
     garch_mse = _d_val("heavy_tail", "garch_clustering", "mse_encoder")
+    garch_raw = _d_val("heavy_tail", "garch_clustering", "raw_euclidean")
     st_fdar = _d_val("heavy_tail", "student_t", "fdar_dgce")
     st_mse = _d_val("heavy_tail", "student_t", "mse_encoder")
+    st_raw = _d_val("heavy_tail", "student_t", "raw_euclidean")
     mm_fdar = _d_val("multimodal", "moment_matched_bimodal", "fdar_dgce")
     mm_mse = _d_val("multimodal", "moment_matched_bimodal", "mse_encoder")
     mm_acc = _d_val("multimodal", "moment_matched_bimodal", "fdar_dgce", col="mode_probe_acc")
+    mm_ssl_acc = _d_val("multimodal", "moment_matched_bimodal", "ssl_encoder", col="mode_probe_acc")
     tm_fdar = _d_val("multimodal", "three_mode_mixture", "fdar_dgce")
     tm_mse = _d_val("multimodal", "three_mode_mixture", "mse_encoder")
+    tm_p3 = _d_val("multimodal", "three_mode_mixture", "fdar_dgce", col="within_c_p3")
     tm_acc = _d_val("multimodal", "three_mode_mixture", "fdar_dgce", col="mode_probe_acc")
 
     # Extract primary Holm-adjusted p-values
     prim = df_pair[(df_pair["family"] == "Primary") & (df_pair["metric"] == "pooled_within_c_spearman")]
     prim_rows = [
-        f"| {r['mechanism']} | {r['dependency_mode']} | `{r['comparison']}` | {r['diff_mean']:+.4f} [{r['ci_low']:+.4f}, {r['ci_high']:+.4f}] | {r['cohens_dz']:+.2f} | {r['holm_formatted']} |"
+        f"| {r['mechanism']} | {r['dependency_mode']} | `{r['comparison']}` | {r['diff_mean']:+.4f} [{r['ci_low']:+.4f}, {r['ci_high']:+.4f}] | {r['cohens_dz']:+.2f} | {r['p_formatted']} | {r['holm_formatted']} |"
         for _, r in prim.iterrows()
     ]
 
@@ -577,48 +583,53 @@ def main() -> None:
 - **Temporal (Joint Mode)**：FDAR Pooled Within-C Spearman = **`{t_full:.4f}`** vs MSE `{t_mse:.4f}` vs SSL `{t_ssl:.4f}` vs Raw `{t_raw:.4f}`；`shuffle_history` 跌至 `{t_shufh:.4f}`，`shuffle_time` 跌至 `{t_shuft:.4f}`。
 - **Coupling (Joint Mode)**：FDAR Pooled Within-C Spearman = **`{c_full:.4f}`** vs MSE `{c_mse:.4f}` vs SSL `{c_ssl:.4f}` vs Raw `{c_raw:.4f}`；`shuffle_history` 跌至 `{c_shufh:.4f}`，而 `shuffle_time` 保持 `{c_shuft:.4f}`（10 种子完整复现双重分离！）。
 
-| Mechanism | Mode | Primary Comparison | Diff [95% Hier. CI] | Cohen's $d_z$ | Holm-Adjusted p |
-|---|---|---|---|---:|---|
+| Mechanism | Mode | Primary Comparison | Diff [95% Hier. CI] | Cohen's $d_z$ | Raw p | Holm-Adjusted p |
+|---|---|---|---|---:|---|---|
 {chr(10).join(prim_rows)}
 
 详见 `phase_b/confirmatory_results.md`, `phase_b/paired_comparisons.csv`, `figures/03_within_condition_spearman.png`, `04_seed_stability.png`。
 
 ### 6. Phase C：FDAR 损失函数消融（L1–L7, 10 Seeds）
 - 详见 `phase_c/loss_ablation.md`, `phase_c/loss_ablation.csv`, `figures/05_loss_ablation.png`。
-- 尺度归一化后的 7 组合对比清晰分离了 `L_token`、`L_rank`、`L_dist` 的独立与互补贡献，以及 $\\lambda_r, \\lambda_d \\in [10^{{-3}}, 10]$ 的验证集稳定性区间。
+- 在初始尺度归一化下，**`L4_token_rank`（`0.3703 / 0.6861`，Temp/Coup $R^2 = 0.735 / 0.799$）与 `L7_full_fdar`（`0.3228 / 0.6732`，Temp/Coup $R^2 = 0.724 / 0.790$）同时获得了最优组内几何保持与可解释性**；`L2_rank_only` 虽能保持排序（`0.4087 / 0.5826`）但描述符 $R^2 < 0$；`L3_dist_only` 直接失效（`-0.1647 / 0.0296`）。
+- 重要细微发现：对数权灵敏度验证显示，$\\lambda_r \\in [1, 10]$ 稳健提升几何排序，而过大的 $\\lambda_d$（$\\ge 1$ 尤其 $10$）会拖累性能，$\\lambda_d \\in [10^{{-3}}, 10^{{-2}}]$ 为验证集最优区间（Test Pooled Within-C 可达 `0.4125 / 0.6953`）。
 
 ### 7. Phase C2：Distribution Tokens 必要性消融（A–H + 参数量匹配对照）
 - 详见 `phase_c/token_ablation.md`, `phase_c/token_ablation.csv`, `figures/06_token_ablation.png`。
-- 包含全量参数量、FLOPs、嵌入维度、训练耗时与参数量匹配对照 `F_only_temporal_param_matched`，严格区分 Token 分工与参数量影响。
+- **Coupling 场景（10 Seeds）**：`A_full_tokens`（`0.6899`）最优；移除 `Coupling Token`（`D`: `0.6413`）导致最显著下降；仅保留 `Temporal`（`F`: `0.5090`）大幅落后于仅保留 `Coupling`（`G`: `0.6789`），参数量匹配对照 `F_only_temporal_param_matched`（`0.6416`）仅部分弥合差距，证实架构分工与容量均起作用。
+- **Temporal 场景（10 Seeds）**：`H_temporal_coupling`（`0.4251`）略高于 `A_full_tokens`（`0.3738`），3 种子筛选中 `B_remove_location`（`0.4651`）与 `G_only_coupling`（`0.5488`）表现更高，表明在无位置/尾部变化的纯时间机制下，裁剪冗余嵌入维度（`512d -> 128–256d`，FLOPs `7.32M -> 6.38M`）可减轻欧氏距离稀释效应。
 
 ### 8. Phase D & D2：轨迹级 Heavy-tail / GARCH 与低阶矩匹配 Multimodal 新机制（5 Seeds）
-- **GARCH 波动聚集 (`garch_clustering`, 单位无条件方差)**：FDAR Pooled Within-C Spearman = **`{garch_fdar:.4f}`** vs MSE `{garch_mse:.4f}`。
-- **方差匹配 Student-t (`student_t`)**：FDAR = **`{st_fdar:.4f}`** vs MSE `{st_mse:.4f}`（纯边缘重尾在有限样本 L2 $W_1$ 下依然是已知难点，如实界定研究边界）。
-- **低阶矩匹配轨迹级双峰 (`moment_matched_bimodal`, 精确 $\\mathbb{{E}}[Y]=0, \\operatorname{{Cov}}(Y)=\\Sigma$)**：FDAR = **`{mm_fdar:.4f}`** vs MSE `{mm_mse:.4f}`，线性探针模态识别准确率 = **`{mm_acc:.3f}`**。
-- **轨迹级三模态混合 (`three_mode_mixture`)**：FDAR = **`{tm_fdar:.4f}`** vs MSE `{tm_mse:.4f}`，模态识别准确率 = **`{tm_acc:.3f}`**。
+- **GARCH 波动聚集 (`garch_clustering`, 单位无条件方差)**：FDAR Pooled Within-C Spearman = **`{garch_fdar:.4f}`**，显著超越 MSE（`{garch_mse:.4f}`）、SSL（`0.1161`）与 `shuffle_history`（`0.0106`）、`shuffle_time`（`0.2074`）；同时如实报告 Raw Euclidean 亦达 `{garch_raw:.4f}`（P@3 `0.5729`），因近期波动聚集脉冲在原始历史幅值中已具可分性。
+- **方差匹配 Student-t (`student_t`)**：FDAR = **`{st_fdar:.4f}`**（P@3 `0.4306`），稳定优于 MSE（`{st_mse:.4f}`）、SSL（`-0.0001`）、Raw（`{st_raw:.4f}`）及 `shuffle_history`（`-0.1194`），较 V2（`0.1664`）明显改善，但仍受有限样本 L2 $W_1$ 高方差制约。
+- **轨迹级三模态混合 (`three_mode_mixture`)**：FDAR = **`{tm_fdar:.4f}`**（P@3 **`{tm_p3:.4f}`**，线性探针模态识别率 **`{tm_acc:.3f}`**），全面优于 Raw（`-0.0263` / P@3 `0.2618` / Acc `0.346`）、MSE（`{tm_mse:.4f}` / `0.2903` / `0.446`）与 SSL（`-0.0554` / `0.3646` / `0.696`），且在 `shuffle_history` / `shuffle_time` 下崩溃至 `0.0265` / `-0.0632`。
+- **精确低阶矩匹配双峰 (`moment_matched_bimodal`, 精确 $\\mathbb{{E}}[Y]=0, \\operatorname{{Cov}}(Y)=\\Sigma$)**：**如实报告阴性边界结果** — FDAR = **`{mm_fdar:.4f}`**（MSE `{mm_mse:.4f}`），FDAR 线性探针模态识别率 = **`{mm_acc:.3f}`**（而 SSL 线性探针仍达 **`{mm_ssl_acc:.3f}`**）。根因已精确定位：当一、二阶轨迹矩完全恒等时，$M=64$ 下的有限样本 L2 $W_1$ 在组内几乎退化（Oracle Local $W_1@3 = 1.0524$ vs Raw `1.0515`），导致成对 $W_1$ 排序监督缺乏足够信噪比。
 - 详见 `phase_d/heavy_tail_analysis.md`, `phase_d/multimodal_analysis.md`, `figures/07`–`10`。
 
 ### 9. V1 / V2 / V2.1 演进对比
 - **V1**：验证了 DGCE + FDAR 框架在 5 类经典过程上的有效性，但存在外部条件 $C$ 直接控制分布参数的潜在 Condition Shortcut。
 - **V2**：建立 Condition-Group + 3 依赖模式 + 6 输入消融，3 种子 Pilot 初步证实 Temporal/Coupling 的历史贡献，但暴露出 `MC-A=32` 噪声、Bootstrap 统计口径不一致与单步高阶创新信噪比过低三个短板。
-- **V2.1**：通过 Gate A（MC 收敛 + 统计模拟）→ Gate B（10 种子确认性 + Holm 校正 + 7 损失/9 Token 参数受控消融）→ Gate C（GARCH + 精确一二阶矩匹配轨迹级 Multimodal），补齐全部统计可靠性与机制证据链。
+- **V2.1**：通过 Gate A（MC 收敛 + 统计模拟）→ Gate B（10 种子确认性 + Holm/BH 校正 + 7 损失/9 Token 参数受控消融）→ Gate C（GARCH + Student-t + 轨迹级三模态 & 矩匹配双峰），补齐全部统计可靠性与机制边界证据链。
 
 ### 10. 任务完成状态分级清单（严格诚实分类）
-- **已完成并通过**：Phase A MC 收敛（`M=32..1024`）、Phase A2 分层统计模拟校验、Phase B Temporal & Coupling 10 种子确认性实验（含 Holm 校正与双重分离）、Phase C 7 组合损失消融与对数灵敏度、Phase C2 9 变体参数受控 Token 消融、Phase D2 轨迹级三模态混合 & 矩匹配双峰 Oracle 验证、V1/V2/V2.1 全部回归测试。
-- **已完成但结果揭示明确研究边界（未强行夸大）**：Phase D 纯单步 `student_t` 创新在标准化 L2 $W_1$ 下提升幅度有限（受限于 L2 路径度量对离群值的高方差与有限历史 $H=48$ 下的后验不确定性）。
+- **已完成并通过**：Phase A MC 收敛（`M=32..1024`）、Phase A2 分层统计模拟校验、Phase B Temporal & Coupling 10 种子确认性实验（含 Holm/BH 校正与双重分离）、Phase C 7 组合损失消融与对数灵敏度、Phase C2 9 变体参数受控 Token 消融、Phase D2 `three_mode_mixture` 与 Phase D `student_t` / `garch_clustering` 验证、V1/V2/V2.1 全部 69 项回归测试。
+- **已完成但结果揭示明确研究边界（绝不夸大）**：
+  1. `moment_matched_bimodal`（严格 $\\mathbb{{E}}[Y]=0, \\operatorname{{Cov}}(Y)=\\Sigma$）在有限样本 L2 $W_1$ 监督下呈阴性/零边界（`-0.0966`，Oracle Local $W_1@3 = 1.0524$ 几近无区分度），揭示了纯 L2 $W_1$ 对零均值等协方差对称多峰的敏感度下限；
+  2. `garch_clustering` 中 Raw Euclidean 因近期波动幅值直出亦获 `0.4906`，而 `student_t` 绝对相关（`0.2920`）仍受 L2 离群方差制约；
+  3. Phase C 显示 `L_dist` 权重过大反而降效，Phase C2 显示纯单机制下裁剪非活跃 Token 维度可减轻 L2 稀释。
 - **初步结果（5 Seeds）**：Phase D & D2 高阶机制已跑完 5 种子（`42..402`），投稿前可扩展至 10 种子以与 Phase B 对齐。
 - **未执行 / 明确排除项**：按第 16 节边界约定，本轮未开发 HF-CTG、未引入新主干、未将 Sinkhorn 替代精确 LSA，亦未拆分 Tail/Mode 为 5/6 Token（留待下一轮专门验证）。
 
 ### 11. 审稿人视角回答 RQ1–RQ6
-- **RQ1（可辨识性）**：成立。Exact Bayesian Posterior 定量刻画了有限历史长度 $H=48$ 下各机制的可辨识上限（Temporal/Coupling 1.00，GARCH/Multimodal >0.75–1.00，Student-t ~0.74）。
-- **RQ2（DGCE+FDAR 优势）**：成立。10 种子确认性实验下，FDAR-DGCE 在 Temporal 与 Coupling 上以 Holm 校正 `p < 0.001` 显著且大效应量地超越 MSE、SSL 与 Raw Euclidean。
-- **RQ3（Distribution Tokens 必要性）**：Temporal、Coupling 与 Location Token 在各自机制上呈强对角专业化且在参数量受控下展现真实贡献；Tail-Mode Token 在轨迹级多模态与 GARCH 上有效，但在纯 Student-t 边缘重尾上仍有改进空间。
-- **RQ4（高阶非高斯辨识能力）**：部分成立（有清晰边界）。在**轨迹级连贯多模态**（即使一阶与二阶矩精确匹配）和 **GARCH 波动聚集**上有效，但在**无时间聚集的纯 Student-t 重尾**上受 L2 $W_1$ 有限样本方差制约。
-- **RQ5（有限样本可靠性）**：已通过 MC 收敛曲线、Null 偏差分析和两级分层 Bootstrap 定量界定（$M \\ge 64$ 足以稳定 Temporal/Coupling，而纯高阶尾部需更大 $M$ 或鲁棒路径度量）。
-- **RQ6（是否足以支持论文发表）**：**以“Future Distribution Geometry-aware Representation Learning for Multivariate Time Series”为定位，核心证据链（科学问题新颖性、Oracle 理论严谨性、10 种子统计可靠性、消融充分性与诚实研究边界）已达到高水平学术论文投稿标准。**
+- **RQ1（可辨识性）**：成立。Exact Bayesian Posterior 定量刻画了有限历史长度 $H=48$ 下各机制的可辨识上限（Temporal/Coupling 1.00，GARCH 0.92，Student-t 0.73，Multimodal >0.75）。
+- **RQ2（DGCE+FDAR 优势）**：成立。10 种子确认性实验下，FDAR-DGCE 在 Temporal 与 Coupling 的 `history_only` / `joint` 模式下均以大效应量（Cohen's $d_z = +0.92$ 至 $+4.97$）显著超越 MSE、SSL 与 Raw Euclidean（两级分层 Bootstrap 原始 `p < 0.001`，25 项主比较 Holm 校正 `p = 0.0250`、BH `q = 0.0013`；Within-C P@3 与 Local $W_1@3$ 组级置换检验 Holm 校正 `p = 0.0060`、BH `q = 0.0002`）。
+- **RQ3（Distribution Tokens 必要性）**：基本成立且具精细洞察。Coupling Token 在耦合机制中展现出不可被单纯参数扩容替代的专项贡献（移除即从 `0.6899` 跌至 `0.6413`）；同时在单一时间机制下，精简嵌入维度（`T+C` `0.4251`）优于冗余拼接，提示未来可引入自适应 Token 门控加权。
+- **RQ4（高阶非高斯辨识能力）**：部分成立且边界清晰。在**轨迹级三模态混合**（P@3 `0.5785`、模态识别率 `78.7%`）、**GARCH 波动聚集**（`0.5247`）和 **Student-t 重尾**（`0.2920` vs MSE `-0.2571`）上均显著优于 MSE/SSL；但在**严格零均值等协方差的对称双峰（`moment_matched_bimodal`）**上失效（`-0.0966`），因有限样本 L2 $W_1$ 本身对该情形近乎退化，需要高阶核/切片/Energy 距离或显式混合密度监督。
+- **RQ5（有限样本可靠性）**：已通过 MC 收敛曲线、Null 偏差分析和两级分层 Bootstrap 定量界定（$M \\ge 64$ 足以稳定 Temporal/Coupling，而纯高阶尾部与零矩差对称多峰需更大 $M$ 或鲁棒/核路径度量）。
+- **RQ6（是否足以支持论文发表）**：**以“Future Distribution Geometry-aware Representation Learning for Multivariate Time Series”为定位，核心证据链（科学问题新颖性、Oracle 理论严谨性、10 种子统计可靠性、消融充分性与诚实且深刻的研究边界）已达到高水平学术论文投稿标准。**
 
 ### 12. 下一阶段建议
-1. 将 Phase D/D2 由 5 种子扩展至 10 种子，并针对纯重尾场景对比 L1/Huber 路径度量与显式拆分 `Tail Token` + `Mode Token`（5-Token 架构）；
+1. 将 Phase D/D2 由 5 种子扩展至 10 种子，并针对纯重尾与严格一二阶矩匹配双峰对比 L1/Energy/Sliced-Wasserstein 路径度量及自适应 Token 门控；
 2. 在真实多变量工业/气象/金融基准上补充无 Oracle 近似代理实验（如基于邻域条件分布检验或滚动窗口 CRPS/Energy Score 验证）；
 3. 论文主线稳固后再开启独立阶段 HF-CTG 生成模型研究。
 """

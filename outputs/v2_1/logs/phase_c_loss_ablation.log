@@ -1,0 +1,15 @@
+[2026-12-03 16:17:14][INFO][v2_1_phase_c_loss] LossAbl [temporal | L1_token_only  ] PooledWithinC=-0.1544 [-0.1970, -0.1069] P@3=0.3187 LW1@3=1.1904 TempR2=0.739 CoupR2=-0.041
+[2026-12-03 16:17:38][INFO][v2_1_phase_c_loss] LossAbl [temporal | L2_rank_only   ] PooledWithinC=0.4087 [0.3333, 0.4872] P@3=0.4146 LW1@3=1.1842 TempR2=-0.046 CoupR2=-0.063
+[2026-12-03 16:17:52][INFO][v2_1_phase_c_loss] LossAbl [temporal | L3_dist_only   ] PooledWithinC=-0.1647 [-0.2592, -0.0634] P@3=0.2108 LW1@3=1.2111 TempR2=-0.042 CoupR2=-0.057
+[2026-12-03 16:18:23][INFO][v2_1_phase_c_loss] LossAbl [temporal | L4_token_rank  ] PooledWithinC=0.3703 [0.2975, 0.4349] P@3=0.4076 LW1@3=1.1845 TempR2=0.735 CoupR2=-0.023
+[2026-12-03 16:18:50][INFO][v2_1_phase_c_loss] LossAbl [temporal | L5_token_dist  ] PooledWithinC=0.0140 [-0.0730, 0.1001] P@3=0.3229 LW1@3=1.1916 TempR2=0.607 CoupR2=-0.019
+[2026-12-03 16:19:10][INFO][v2_1_phase_c_loss] LossAbl [temporal | L6_rank_dist   ] PooledWithinC=0.3239 [0.2633, 0.3848] P@3=0.3865 LW1@3=1.1868 TempR2=-0.042 CoupR2=-0.071
+[2026-12-03 16:19:43][INFO][v2_1_phase_c_loss] LossAbl [temporal | L7_full_fdar   ] PooledWithinC=0.3228 [0.2420, 0.3898] P@3=0.3635 LW1@3=1.1873 TempR2=0.724 CoupR2=-0.024
+[2026-12-03 16:21:19][INFO][v2_1_phase_c_loss] LossAbl [coupling | L1_token_only  ] PooledWithinC=0.4238 [0.3788, 0.4717] P@3=0.5118 LW1@3=1.1798 TempR2=-0.034 CoupR2=0.744
+[2026-12-03 16:21:39][INFO][v2_1_phase_c_loss] LossAbl [coupling | L2_rank_only   ] PooledWithinC=0.5826 [0.5161, 0.6650] P@3=0.5858 LW1@3=1.1739 TempR2=-0.061 CoupR2=-0.038
+[2026-12-03 16:21:51][INFO][v2_1_phase_c_loss] LossAbl [coupling | L3_dist_only   ] PooledWithinC=0.0296 [-0.1177, 0.1518] P@3=0.2747 LW1@3=1.2098 TempR2=-0.056 CoupR2=-0.040
+[2026-12-03 16:22:15][INFO][v2_1_phase_c_loss] LossAbl [coupling | L4_token_rank  ] PooledWithinC=0.6861 [0.6511, 0.7273] P@3=0.6038 LW1@3=1.1730 TempR2=-0.028 CoupR2=0.799
+[2026-12-03 16:22:38][INFO][v2_1_phase_c_loss] LossAbl [coupling | L5_token_dist  ] PooledWithinC=0.2608 [0.0843, 0.4156] P@3=0.4184 LW1@3=1.1906 TempR2=-0.032 CoupR2=0.479
+[2026-12-03 16:22:59][INFO][v2_1_phase_c_loss] LossAbl [coupling | L6_rank_dist   ] PooledWithinC=0.4891 [0.2066, 0.6743] P@3=0.5458 LW1@3=1.1784 TempR2=-0.061 CoupR2=-0.042
+[2026-12-03 16:23:26][INFO][v2_1_phase_c_loss] LossAbl [coupling | L7_full_fdar   ] PooledWithinC=0.6732 [0.6384, 0.7109] P@3=0.5840 LW1@3=1.1741 TempR2=-0.031 CoupR2=0.790
+[2026-12-03 16:24:34][INFO][v2_1_phase_c_loss] Phase C loss ablation finished in 471.20s

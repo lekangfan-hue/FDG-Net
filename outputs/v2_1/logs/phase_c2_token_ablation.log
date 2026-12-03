@@ -1,0 +1,19 @@
+[2026-12-03 16:25:02][INFO][v2_1_phase_c2_token] TokenAbl [temporal | A_full_tokens                | 10s] Params=1131799 FLOPs=7.32M PooledWithinC=0.3738 [0.2851, 0.4481] P@3=0.3878
+[2026-12-03 16:25:10][INFO][v2_1_phase_c2_token] TokenAbl [temporal | B_remove_location            |  3s] Params=1131799 FLOPs=7.01M PooledWithinC=0.4651 [0.3476, 0.5216] P@3=0.4051
+[2026-12-03 16:25:36][INFO][v2_1_phase_c2_token] TokenAbl [temporal | C_remove_temporal            | 10s] Params=1131799 FLOPs=7.01M PooledWithinC=0.3522 [0.2656, 0.4375] P@3=0.3858
+[2026-12-03 16:26:03][INFO][v2_1_phase_c2_token] TokenAbl [temporal | D_remove_coupling            | 10s] Params=1131799 FLOPs=7.01M PooledWithinC=0.3216 [0.2531, 0.3861] P@3=0.3736
+[2026-12-03 16:26:28][INFO][v2_1_phase_c2_token] TokenAbl [temporal | E_remove_tail_mode           | 10s] Params=1131799 FLOPs=6.99M PooledWithinC=0.3637 [0.3001, 0.4251] P@3=0.3875
+[2026-12-03 16:26:36][INFO][v2_1_phase_c2_token] TokenAbl [temporal | F_only_temporal              |  3s] Params=1131799 FLOPs=6.38M PooledWithinC=0.3825 [0.2609, 0.4565] P@3=0.3843
+[2026-12-03 16:26:42][INFO][v2_1_phase_c2_token] TokenAbl [temporal | G_only_coupling              |  3s] Params=1131799 FLOPs=6.38M PooledWithinC=0.5488 [0.4687, 0.5955] P@3=0.4514
+[2026-12-03 16:27:06][INFO][v2_1_phase_c2_token] TokenAbl [temporal | H_temporal_coupling          | 10s] Params=1131799 FLOPs=6.69M PooledWithinC=0.4251 [0.3447, 0.4881] P@3=0.4031
+[2026-12-03 16:27:14][INFO][v2_1_phase_c2_token] TokenAbl [temporal | F_only_temporal_param_matched |  3s] Params=1272151 FLOPs=7.18M PooledWithinC=0.4306 [0.3447, 0.4963] P@3=0.3970
+[2026-12-03 16:27:41][INFO][v2_1_phase_c2_token] TokenAbl [coupling | A_full_tokens                | 10s] Params=1131799 FLOPs=7.32M PooledWithinC=0.6899 [0.6576, 0.7265] P@3=0.6080
+[2026-12-03 16:27:48][INFO][v2_1_phase_c2_token] TokenAbl [coupling | B_remove_location            |  3s] Params=1131799 FLOPs=7.01M PooledWithinC=0.6707 [0.6311, 0.7351] P@3=0.5880
+[2026-12-03 16:28:14][INFO][v2_1_phase_c2_token] TokenAbl [coupling | C_remove_temporal            | 10s] Params=1131799 FLOPs=7.01M PooledWithinC=0.6761 [0.6391, 0.7150] P@3=0.5913
+[2026-12-03 16:28:41][INFO][v2_1_phase_c2_token] TokenAbl [coupling | D_remove_coupling            | 10s] Params=1131799 FLOPs=7.01M PooledWithinC=0.6413 [0.6016, 0.6905] P@3=0.5830
+[2026-12-03 16:29:06][INFO][v2_1_phase_c2_token] TokenAbl [coupling | E_remove_tail_mode           | 10s] Params=1131799 FLOPs=6.99M PooledWithinC=0.6808 [0.6500, 0.7139] P@3=0.5910
+[2026-12-03 16:29:13][INFO][v2_1_phase_c2_token] TokenAbl [coupling | F_only_temporal              |  3s] Params=1131799 FLOPs=6.38M PooledWithinC=0.5090 [0.4606, 0.6677] P@3=0.5451
+[2026-12-03 16:29:19][INFO][v2_1_phase_c2_token] TokenAbl [coupling | G_only_coupling              |  3s] Params=1131799 FLOPs=6.38M PooledWithinC=0.6789 [0.6288, 0.7406] P@3=0.5856
+[2026-12-03 16:29:40][INFO][v2_1_phase_c2_token] TokenAbl [coupling | H_temporal_coupling          | 10s] Params=1131799 FLOPs=6.69M PooledWithinC=0.6568 [0.6068, 0.7071] P@3=0.5750
+[2026-12-03 16:29:46][INFO][v2_1_phase_c2_token] TokenAbl [coupling | F_only_temporal_param_matched |  3s] Params=1272151 FLOPs=7.18M PooledWithinC=0.6416 [0.5268, 0.7386] P@3=0.5405
+[2026-12-03 16:29:46][INFO][v2_1_phase_c2_token] Phase C2 token ablation finished in 310.94s
