@@ -1,0 +1,2 @@
+[Phase 0] Audit complete! H0 Type-I (seed SF)=0.0567, naive group SF=0.4200, H1 power=0.9967, CI95 cov(H1)=0.8967
+[Phase 0] GARCH posterior NLL: fixed=0.1804 -> stationary_marginal=0.1800 (PF=0.1832, mean|diff|=0.00518)

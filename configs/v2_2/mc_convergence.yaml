@@ -1,0 +1,26 @@
+# Phase 1: Finite-Sample Oracle Distance Estimation & MC Convergence
+seed: 42
+n_anchors_per_state: 8  # 24 fixed within-condition anchors => 276 anchor pairs per Oracle
+dependency_mode: joint
+top_k: 5
+
+oracles:
+  - gaussian_temporal
+  - gaussian_coupling
+  - student_t
+  - garch_clustering
+  - moment_matched_bimodal
+
+# Sample sizes M
+mc_sample_sizes_exact_w1: [32, 64, 128, 256, 512]
+mc_sample_sizes_fast_metrics: [32, 64, 128, 256, 512, 1024, 2048]
+reference_mc_sizes_fast: [4096, 8192, 16384]
+reference_mc_sizes_sinkhorn: [1024, 2048, 4096]
+n_repetitions: 20
+
+# Metric grids
+sliced_w1_projections: [32, 64, 128, 256]
+mmd_bandwidth_multipliers: [0.25, 0.5, 1.0, 2.0, 4.0]
+sinkhorn_regs: [0.05, 0.10, 0.20, 0.50]
+sinkhorn_default_reg: 0.05
+sinkhorn_iters: 45

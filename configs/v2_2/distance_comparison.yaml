@@ -1,0 +1,7 @@
+# Phase 1b: Cross-metric Distance Comparison & Sinkhorn/Bandwidth Sensitivity
+# Shares anchor definitions and cache with mc_convergence.yaml
+reference_config: configs/v2_2/mc_convergence.yaml
+runtime_benchmark_sizes: [32, 64, 128, 256, 512, 1024]
+runtime_benchmark_pairs: 20
+null_same_dist_sizes: [32, 64, 128, 256, 512]
+null_same_dist_anchors: 12

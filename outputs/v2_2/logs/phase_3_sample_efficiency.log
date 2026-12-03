@@ -1,0 +1,17 @@
+[Sample Efficiency] Oracle=gaussian_temporal | unique (N,M) points=7
+  [gaussian_temporal N=128 M=64] M2(Hard)=0.3798 | M4(WSoft)=0.1606
+  [gaussian_temporal N=256 M=64] M2(Hard)=0.4079 | M4(WSoft)=0.2195
+  [gaussian_temporal N=256 M=128] M2(Hard)=0.3716 | M4(WSoft)=0.1335
+  [gaussian_temporal N=256 M=256] M2(Hard)=0.4315 | M4(WSoft)=0.1501
+  [gaussian_temporal N=256 M=512] M2(Hard)=0.4377 | M4(WSoft)=0.1519
+  [gaussian_temporal N=512 M=64] M2(Hard)=0.4369 | M4(WSoft)=0.3231
+  [gaussian_temporal N=1024 M=64] M2(Hard)=0.4454 | M4(WSoft)=0.3166
+[Sample Efficiency] Oracle=gaussian_coupling | unique (N,M) points=7
+  [gaussian_coupling N=128 M=64] M2(Hard)=0.4047 | M4(WSoft)=0.1481
+  [gaussian_coupling N=256 M=64] M2(Hard)=0.6434 | M4(WSoft)=0.5084
+  [gaussian_coupling N=256 M=128] M2(Hard)=0.6534 | M4(WSoft)=0.5434
+  [gaussian_coupling N=256 M=256] M2(Hard)=0.6838 | M4(WSoft)=0.6481
+  [gaussian_coupling N=256 M=512] M2(Hard)=0.6900 | M4(WSoft)=0.5171
+  [gaussian_coupling N=512 M=64] M2(Hard)=0.7344 | M4(WSoft)=0.7502
+  [gaussian_coupling N=1024 M=64] M2(Hard)=0.8051 | M4(WSoft)=0.7697
+[Sample Efficiency] Done in 1193.1s | min_N={'gaussian_temporal': {'threshold': 0.35, 'M2_token_hard_rank_min_N': 128, 'M4_token_wsoft_rank_min_N': None}, 'gaussian_coupling': {'threshold': 0.65, 'M2_token_hard_rank_min_N': 512, 'M4_token_wsoft_rank_min_N': 512}}

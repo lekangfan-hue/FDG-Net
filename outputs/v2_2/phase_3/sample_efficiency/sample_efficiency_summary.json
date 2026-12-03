@@ -1,0 +1,15 @@
+{
+  "total_sec": 1193.08,
+  "min_n_summary": {
+    "gaussian_temporal": {
+      "threshold": 0.35,
+      "M2_token_hard_rank_min_N": 128,
+      "M4_token_wsoft_rank_min_N": null
+    },
+    "gaussian_coupling": {
+      "threshold": 0.65,
+      "M2_token_hard_rank_min_N": 512,
+      "M4_token_wsoft_rank_min_N": 512
+    }
+  }
+}

@@ -1,0 +1,43 @@
+# Phase 4: Future Conditional Distribution Retrieval & Probabilistic Forecast Evaluation
+project:
+  device: cuda
+
+oracles:
+  - gaussian_temporal
+  - gaussian_coupling
+  - garch_clustering
+seeds: [42, 102, 202]
+dependency_mode: joint
+
+retrieval_k: [3, 5, 10, 20, 50]
+weightings: [uniform, distance]
+
+# Reuse Phase 3 bundle layout (strictly Train library -> Test queries, zero leakage)
+dataset:
+  n_train_groups: 20
+  n_val_groups: 6
+  n_test_groups: 8
+  anchors_per_group: 12
+  mc_train: 64
+  mc_val: 64
+  mc_test: 128
+  n_train_reps: 20
+  n_val_reps: 10
+
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 8
+  patch_stride: 4
+  dropout: 0.1
+
+training:
+  batch_size: 64
+  epochs: 35
+  lr: 1.0e-3
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 7
+  ssl_temperature: 0.2

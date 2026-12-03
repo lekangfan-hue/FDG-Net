@@ -1,0 +1,12 @@
+[Phase 2] Running 10 unique (H, noise, sep) points x 3 seeds
+  [H12_N0.10_S0.50] PostAcc=0.646 NLL=0.731 | OracleRef=0.633, FDAR=0.636, MSE=-0.070, Raw=0.074
+  [H24_N0.10_S0.50] PostAcc=0.698 NLL=0.608 | OracleRef=0.697, FDAR=0.279, MSE=-0.136, Raw=0.021
+  [H48_N0.00_S0.50] PostAcc=0.948 NLL=0.184 | OracleRef=0.768, FDAR=0.003, MSE=-0.037, Raw=-0.070
+  [H48_N0.10_S0.25] PostAcc=0.625 NLL=0.768 | OracleRef=0.683, FDAR=0.033, MSE=-0.015, Raw=0.028
+  [H48_N0.10_S0.50] PostAcc=0.844 NLL=0.322 | OracleRef=0.724, FDAR=-0.009, MSE=-0.102, Raw=-0.024
+  [H48_N0.10_S1.00] PostAcc=1.000 NLL=0.013 | OracleRef=0.823, FDAR=0.581, MSE=0.012, Raw=0.072
+  [H48_N0.10_S2.00] PostAcc=1.000 NLL=0.000 | OracleRef=0.833, FDAR=0.628, MSE=0.334, Raw=0.002
+  [H48_N0.30_S0.50] PostAcc=0.781 NLL=0.506 | OracleRef=0.757, FDAR=0.026, MSE=-0.055, Raw=0.000
+  [H48_N0.50_S0.50] PostAcc=0.698 NLL=0.625 | OracleRef=0.693, FDAR=-0.011, MSE=-0.144, Raw=0.038
+  [H96_N0.10_S0.50] PostAcc=0.969 NLL=0.107 | OracleRef=0.805, FDAR=-0.004, MSE=-0.030, Raw=-0.026
+[Phase 2] Complete in 117.7s! Report written to /home/xyl001/zjy_work/FDG-Net/reports/v2_2/phase_2

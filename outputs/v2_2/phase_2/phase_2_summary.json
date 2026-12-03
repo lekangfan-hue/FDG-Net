@@ -1,0 +1,485 @@
+{
+  "total_sec": 117.74,
+  "points": [
+    {
+      "tag": "H12_N0.10_S0.50",
+      "post_diag": {
+        "posterior_accuracy": 0.6458333333333334,
+        "posterior_nll": 0.7310570598676168,
+        "posterior_brier": 0.43628946551405184,
+        "posterior_entropy": 0.7425725373544467,
+        "posterior_norm_entropy": 0.6759186521158399,
+        "posterior_ece": 0.09941059180480946
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.6334998090727457,
+          "pooled_within_c_kendall": 0.4625093439135185,
+          "within_c_precision@3": 0.49652777777777773,
+          "within_c_local_w1@3": 1.0752423173676202,
+          "oracle_within_c_local_w1@3": 1.0638200957811668
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": 0.0740553992303561,
+          "pooled_within_c_spearman_std": 0.0,
+          "pooled_within_c_kendall": 0.04884710482433443,
+          "within_c_precision@3": 0.3263888888888889,
+          "within_c_local_w1@3": 1.1145351930173293
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": -0.07041509095974398,
+          "pooled_within_c_spearman_std": 0.013228681697485256,
+          "pooled_within_c_kendall": -0.046456021313706325,
+          "within_c_precision@3": 0.27546296296296297,
+          "within_c_local_w1@3": 1.134315628913405
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.17726130859463954,
+          "pooled_within_c_spearman_std": 0.007148790117366943,
+          "pooled_within_c_kendall": -0.11820290188411631,
+          "within_c_precision@3": 0.24652777777777776,
+          "within_c_local_w1@3": 1.13850934279038
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": 0.636359179763907,
+          "pooled_within_c_spearman_std": 0.059503478374866484,
+          "pooled_within_c_kendall": 0.4525616698292221,
+          "within_c_precision@3": 0.4525462962962963,
+          "within_c_local_w1@3": 1.086883077740906
+        }
+      }
+    },
+    {
+      "tag": "H24_N0.10_S0.50",
+      "post_diag": {
+        "posterior_accuracy": 0.6979166666666666,
+        "posterior_nll": 0.6080246710703411,
+        "posterior_brier": 0.37554252725160014,
+        "posterior_entropy": 0.6086689324722397,
+        "posterior_norm_entropy": 0.5540343383653141,
+        "posterior_ece": 0.058489434645693394
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.6974319876684799,
+          "pooled_within_c_kendall": 0.5254298200218505,
+          "within_c_precision@3": 0.5138888888888888,
+          "within_c_local_w1@3": 1.0544854321462125,
+          "oracle_within_c_local_w1@3": 1.0404650424080426
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": 0.020793624757998484,
+          "pooled_within_c_spearman_std": 0.0,
+          "pooled_within_c_kendall": 0.013368983957219254,
+          "within_c_precision@3": 0.27777777777777773,
+          "within_c_local_w1@3": 1.1120023162517758
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": -0.1357108532008006,
+          "pooled_within_c_spearman_std": 0.02630500560470822,
+          "pooled_within_c_kendall": -0.09102409292162612,
+          "within_c_precision@3": 0.2905092592592593,
+          "within_c_local_w1@3": 1.12189925745543
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.14413738653469918,
+          "pooled_within_c_spearman_std": 0.029860942998355986,
+          "pooled_within_c_kendall": -0.09710961608494817,
+          "within_c_precision@3": 0.2523148148148148,
+          "within_c_local_w1@3": 1.1267086140741633
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": 0.27942306925153804,
+          "pooled_within_c_spearman_std": 0.06600432990786566,
+          "pooled_within_c_kendall": 0.18610200678511876,
+          "within_c_precision@3": 0.349537037037037,
+          "within_c_local_w1@3": 1.0930518217572451
+        }
+      }
+    },
+    {
+      "tag": "H48_N0.00_S0.50",
+      "post_diag": {
+        "posterior_accuracy": 0.9479166666666666,
+        "posterior_nll": 0.18359337982125087,
+        "posterior_brier": 0.09869002976144481,
+        "posterior_entropy": 0.3065552865509525,
+        "posterior_norm_entropy": 0.2790386469485075,
+        "posterior_ece": 0.076213729951739
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.7684392357301035,
+          "pooled_within_c_kendall": 0.5873440285204992,
+          "within_c_precision@3": 0.6319444444444444,
+          "within_c_local_w1@3": 1.05850259372026,
+          "oracle_within_c_local_w1@3": 1.0471597033900117
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": -0.06971306780477356,
+          "pooled_within_c_spearman_std": 0.0,
+          "pooled_within_c_kendall": -0.044045770800989016,
+          "within_c_precision@3": 0.2708333333333333,
+          "within_c_local_w1@3": 1.1689595939390562
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": -0.037121573540580446,
+          "pooled_within_c_spearman_std": 0.047776803241757544,
+          "pooled_within_c_kendall": -0.025233358250436048,
+          "within_c_precision@3": 0.25925925925925924,
+          "within_c_local_w1@3": 1.1636776177321286
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.07947679845266858,
+          "pooled_within_c_spearman_std": 0.009638223132605282,
+          "pooled_within_c_kendall": -0.05159277787361279,
+          "within_c_precision@3": 0.23263888888888887,
+          "within_c_local_w1@3": 1.16685570958687
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": 0.0028045871237529266,
+          "pooled_within_c_spearman_std": 0.05338026036952354,
+          "pooled_within_c_kendall": 0.00034979778812796,
+          "within_c_precision@3": 0.2824074074074074,
+          "within_c_local_w1@3": 1.1527928514012964
+        }
+      }
+    },
+    {
+      "tag": "H48_N0.10_S0.25",
+      "post_diag": {
+        "posterior_accuracy": 0.625,
+        "posterior_nll": 0.7675230808381839,
+        "posterior_brier": 0.4574891487470984,
+        "posterior_entropy": 0.7521845621548661,
+        "posterior_norm_entropy": 0.6846678941364915,
+        "posterior_ece": 0.1092707754580897
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.6828990974733363,
+          "pooled_within_c_kendall": 0.5072307515381519,
+          "within_c_precision@3": 0.5069444444444445,
+          "within_c_local_w1@3": 1.0657969118481736,
+          "oracle_within_c_local_w1@3": 1.053807227685244
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": 0.02837658354673381,
+          "pooled_within_c_spearman_std": 0.0,
+          "pooled_within_c_kendall": 0.01758093266632166,
+          "within_c_precision@3": 0.2673611111111111,
+          "within_c_local_w1@3": 1.1172946493191545
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": -0.015234750303782492,
+          "pooled_within_c_spearman_std": 0.0148995264714516,
+          "pooled_within_c_kendall": -0.010973108696068845,
+          "within_c_precision@3": 0.2789351851851852,
+          "within_c_local_w1@3": 1.117048943799242
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.06958874497695015,
+          "pooled_within_c_spearman_std": 0.029795976356328982,
+          "pooled_within_c_kendall": -0.046144557529756776,
+          "within_c_precision@3": 0.2523148148148148,
+          "within_c_local_w1@3": 1.1278473574455177
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": 0.03250026984167875,
+          "pooled_within_c_spearman_std": 0.07906183157627626,
+          "pooled_within_c_kendall": 0.020767446763651696,
+          "within_c_precision@3": 0.3113425925925926,
+          "within_c_local_w1@3": 1.1094227174500702
+        }
+      }
+    },
+    {
+      "tag": "H48_N0.10_S0.50",
+      "post_diag": {
+        "posterior_accuracy": 0.84375,
+        "posterior_nll": 0.3217521241348596,
+        "posterior_brier": 0.19948499756668636,
+        "posterior_entropy": 0.33991965082047787,
+        "posterior_norm_entropy": 0.3094082000780964,
+        "posterior_ece": 0.03590115076942753
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.7240106593169731,
+          "pooled_within_c_kendall": 0.547725835202116,
+          "within_c_precision@3": 0.6076388888888888,
+          "within_c_local_w1@3": 1.0527460980122507,
+          "oracle_within_c_local_w1@3": 1.0403016334233812
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": -0.02407811158434404,
+          "pooled_within_c_spearman_std": 4.2491873609703695e-18,
+          "pooled_within_c_kendall": -0.016869418339402035,
+          "within_c_precision@3": 0.2673611111111111,
+          "within_c_local_w1@3": 1.1446298841062508
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": -0.10197118666967979,
+          "pooled_within_c_spearman_std": 0.027092643762382948,
+          "pooled_within_c_kendall": -0.06580990167327928,
+          "within_c_precision@3": 0.2604166666666667,
+          "within_c_local_w1@3": 1.1558014888752572
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.10583342817194956,
+          "pooled_within_c_spearman_std": 0.01620348244301058,
+          "pooled_within_c_kendall": -0.07115270350564469,
+          "within_c_precision@3": 0.2696759259259259,
+          "within_c_local_w1@3": 1.1504211627187872
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": -0.009015837124975777,
+          "pooled_within_c_spearman_std": 0.031076278490201593,
+          "pooled_within_c_kendall": -0.005074463803116555,
+          "within_c_precision@3": 0.2604166666666667,
+          "within_c_local_w1@3": 1.1468165968260122
+        }
+      }
+    },
+    {
+      "tag": "H48_N0.10_S1.00",
+      "post_diag": {
+        "posterior_accuracy": 1.0,
+        "posterior_nll": 0.013100914763946985,
+        "posterior_brier": 0.005815850101541192,
+        "posterior_entropy": 0.02982049419649875,
+        "posterior_norm_entropy": 0.027143783575051112,
+        "posterior_ece": 0.011026028523601175
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.8230643877568595,
+          "pooled_within_c_kendall": 0.611536773430958,
+          "within_c_precision@3": 0.6631944444444445,
+          "within_c_local_w1@3": 1.0463299553517769,
+          "oracle_within_c_local_w1@3": 1.03828292102738
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": 0.0720069666436554,
+          "pooled_within_c_spearman_std": 0.0,
+          "pooled_within_c_kendall": 0.04659019032833075,
+          "within_c_precision@3": 0.2881944444444444,
+          "within_c_local_w1@3": 1.1530368127974642
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": 0.012454022293216222,
+          "pooled_within_c_spearman_std": 0.050939639298639317,
+          "pooled_within_c_kendall": 0.009339121767964273,
+          "within_c_precision@3": 0.31597222222222215,
+          "within_c_local_w1@3": 1.1489144274089045
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.10096923978778327,
+          "pooled_within_c_spearman_std": 0.013965943984046852,
+          "pooled_within_c_kendall": -0.0670557568090775,
+          "within_c_precision@3": 0.25578703703703703,
+          "within_c_local_w1@3": 1.1759419265225068
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": 0.5811472624683977,
+          "pooled_within_c_spearman_std": 0.05099984023844158,
+          "pooled_within_c_kendall": 0.41199470990742343,
+          "within_c_precision@3": 0.47800925925925924,
+          "within_c_local_w1@3": 1.087484221035058
+        }
+      }
+    },
+    {
+      "tag": "H48_N0.10_S2.00",
+      "post_diag": {
+        "posterior_accuracy": 1.0,
+        "posterior_nll": 1.5991579539702676e-05,
+        "posterior_brier": 3.204648294998192e-08,
+        "posterior_entropy": 0.0001294039293738086,
+        "posterior_norm_entropy": 0.00011778853259568941,
+        "posterior_ece": 1.598356176535365e-05
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.8327174370018757,
+          "pooled_within_c_kendall": 0.64282619813361,
+          "within_c_precision@3": 0.6875,
+          "within_c_local_w1@3": 1.0425114991586606,
+          "oracle_within_c_local_w1@3": 1.0333774559949562
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": 0.0015835059722240795,
+          "pooled_within_c_spearman_std": 0.0,
+          "pooled_within_c_kendall": -0.0006037605658099017,
+          "within_c_precision@3": 0.3020833333333333,
+          "within_c_local_w1@3": 1.1376953226850959
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": 0.33389225615796114,
+          "pooled_within_c_spearman_std": 0.046212002943976586,
+          "pooled_within_c_kendall": 0.21338144250857724,
+          "within_c_precision@3": 0.5219907407407408,
+          "within_c_local_w1@3": 1.0767554207066024
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.07227248759461988,
+          "pooled_within_c_spearman_std": 0.032709631271921766,
+          "pooled_within_c_kendall": -0.043288674218465495,
+          "within_c_precision@3": 0.2789351851851851,
+          "within_c_local_w1@3": 1.1576729892332642
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": 0.6277988669149538,
+          "pooled_within_c_spearman_std": 0.03552737904796536,
+          "pooled_within_c_kendall": 0.4410518850746555,
+          "within_c_precision@3": 0.5891203703703703,
+          "within_c_local_w1@3": 1.055510696686283
+        }
+      }
+    },
+    {
+      "tag": "H48_N0.30_S0.50",
+      "post_diag": {
+        "posterior_accuracy": 0.78125,
+        "posterior_nll": 0.5058664925410684,
+        "posterior_brier": 0.30700854052780974,
+        "posterior_entropy": 0.45221384070244336,
+        "posterior_norm_entropy": 0.4116227766309439,
+        "posterior_ece": 0.03735483815545664
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.7568807182386563,
+          "pooled_within_c_kendall": 0.5836639641193722,
+          "within_c_precision@3": 0.6319444444444444,
+          "within_c_local_w1@3": 1.0567776746826711,
+          "oracle_within_c_local_w1@3": 1.0447215372421264
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": 0.00034215272680315393,
+          "pooled_within_c_spearman_std": 6.639355251516202e-20,
+          "pooled_within_c_kendall": 0.00017250301880282904,
+          "within_c_precision@3": 0.24652777777777776,
+          "within_c_local_w1@3": 1.1464250696969893
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": -0.05467772316450322,
+          "pooled_within_c_spearman_std": 0.009080070837536843,
+          "pooled_within_c_kendall": -0.03413643072087095,
+          "within_c_precision@3": 0.2604166666666667,
+          "within_c_local_w1@3": 1.1509801679140947
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.07197669437476027,
+          "pooled_within_c_spearman_std": 0.009842456515561152,
+          "pooled_within_c_kendall": -0.04855959979299638,
+          "within_c_precision@3": 0.2974537037037037,
+          "within_c_local_w1@3": 1.1411226171617492
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": 0.02551438671915889,
+          "pooled_within_c_spearman_std": 0.09133638695070333,
+          "pooled_within_c_kendall": 0.017791769689302895,
+          "within_c_precision@3": 0.2986111111111111,
+          "within_c_local_w1@3": 1.1355866408619681
+        }
+      }
+    },
+    {
+      "tag": "H48_N0.50_S0.50",
+      "post_diag": {
+        "posterior_accuracy": 0.6979166666666666,
+        "posterior_nll": 0.6245395338045,
+        "posterior_brier": 0.38203449507913767,
+        "posterior_entropy": 0.5662457286227008,
+        "posterior_norm_entropy": 0.5154190741022772,
+        "posterior_ece": 0.07841137462563166
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.6928362007204693,
+          "pooled_within_c_kendall": 0.5188747053073429,
+          "within_c_precision@3": 0.5104166666666666,
+          "within_c_local_w1@3": 1.0556851849116415,
+          "oracle_within_c_local_w1@3": 1.041852292030739
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": 0.03780115065057117,
+          "pooled_within_c_spearman_std": 0.0,
+          "pooled_within_c_kendall": 0.02532919326088207,
+          "within_c_precision@3": 0.2638888888888889,
+          "within_c_local_w1@3": 1.1261715772456506
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": -0.1442000235004113,
+          "pooled_within_c_spearman_std": 0.020172594789710844,
+          "pooled_within_c_kendall": -0.0973683706131524,
+          "within_c_precision@3": 0.2488425925925926,
+          "within_c_local_w1@3": 1.1401282429173287
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.10674431367766328,
+          "pooled_within_c_spearman_std": 0.018344786924239683,
+          "pooled_within_c_kendall": -0.070616027447147,
+          "within_c_precision@3": 0.2199074074074074,
+          "within_c_local_w1@3": 1.1435387927036835
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": -0.01089478305000773,
+          "pooled_within_c_spearman_std": 0.08815593044941991,
+          "pooled_within_c_kendall": -0.006420945699883082,
+          "within_c_precision@3": 0.25,
+          "within_c_local_w1@3": 1.1333804064719075
+        }
+      }
+    },
+    {
+      "tag": "H96_N0.10_S0.50",
+      "post_diag": {
+        "posterior_accuracy": 0.96875,
+        "posterior_nll": 0.10741149942123111,
+        "posterior_brier": 0.05707213509133366,
+        "posterior_entropy": 0.1498004548720715,
+        "posterior_norm_entropy": 0.1363542501911028,
+        "posterior_ece": 0.027665075242213018
+      },
+      "methods": {
+        "oracle_posterior_ref": {
+          "pooled_within_c_spearman": 0.8047559310548806,
+          "pooled_within_c_kendall": 0.6109625668449198,
+          "within_c_precision@3": 0.6701388888888888,
+          "within_c_local_w1@3": 1.05002571016594,
+          "oracle_within_c_local_w1@3": 1.039920385725269
+        },
+        "raw_euclidean": {
+          "pooled_within_c_spearman": -0.026475055704779187,
+          "pooled_within_c_spearman_std": 4.2491873609703695e-18,
+          "pooled_within_c_kendall": -0.021160370306480363,
+          "within_c_precision@3": 0.3368055555555555,
+          "within_c_local_w1@3": 1.1478262616827797
+        },
+        "mse_encoder": {
+          "pooled_within_c_spearman": -0.029695247927708307,
+          "pooled_within_c_spearman_std": 0.052828191294114604,
+          "pooled_within_c_kendall": -0.018788453797941463,
+          "within_c_precision@3": 0.27777777777777773,
+          "within_c_local_w1@3": 1.1577093341430202
+        },
+        "ssl_encoder": {
+          "pooled_within_c_spearman": -0.05716798413537457,
+          "pooled_within_c_spearman_std": 0.013390709237696015,
+          "pooled_within_c_kendall": -0.03752419834013762,
+          "within_c_precision@3": 0.27546296296296297,
+          "within_c_local_w1@3": 1.162854400455332
+        },
+        "fdar_dgce": {
+          "pooled_within_c_spearman": -0.003724059736262777,
+          "pooled_within_c_spearman_std": 0.020287091224466317,
+          "pooled_within_c_kendall": -0.003129013091062427,
+          "within_c_precision@3": 0.26273148148148145,
+          "within_c_local_w1@3": 1.1596417776862211
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+# Phase 3: Uncertainty-Aware Ranking (M1-M5) + 10-Seed Confirmatory & Extended Verification
+project:
+  device: cuda
+
+# Strictly verified reliable mechanisms from Gate 1 (moment_matched_bimodal excluded due to Gate 1 non-convergence!)
+confirmatory_oracles:
+  - gaussian_temporal
+  - gaussian_coupling
+confirmatory_seeds: [42, 102, 202, 302, 402, 502, 602, 702, 802, 902]
+
+extended_oracles:
+  - student_t
+  - garch_clustering
+extended_seeds: [42, 102, 202, 302, 402]
+
+screening_seeds: [42, 102, 202]
+dependency_mode: joint
+
+dataset:
+  n_train_groups: 20     # N = 240 anchors
+  n_val_groups: 6        # 72 anchors
+  n_test_groups: 8       # 96 anchors
+  anchors_per_group: 12
+  mc_train: 64
+  mc_val: 64
+  mc_test: 128
+  n_train_reps: 20
+  n_val_reps: 10
+
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 8
+  patch_stride: 4
+  dropout: 0.1
+
+training:
+  batch_size: 64
+  epochs: 40
+  lr: 1.0e-3
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 8
+
+# Weighting functions sensitivity & M5 validation selection grid
+weight_modes_screen: [linear, quadratic, entropy, threshold]
+m5_lambda_dist_grid: [0.005, 0.01, 0.05, 0.1]
+ranking_mc_repetitions_audit: [10, 20, 30, 50]

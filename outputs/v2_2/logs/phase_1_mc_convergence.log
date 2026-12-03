@@ -1,0 +1,7 @@
+[Phase 1] Running on device=cuda | Oracles=['gaussian_temporal', 'gaussian_coupling', 'student_t', 'garch_clustering', 'moment_matched_bimodal'] | n_reps=20
+  [gaussian_temporal] done in 132.2s | M_90: exact_w1=64, sinkhorn_w1=64, sliced_w1_256=64, energy_distance=32, rbf_mmd_med=32
+  [gaussian_coupling] done in 132.7s | M_90: exact_w1=64, sinkhorn_w1=64, sliced_w1_256=128, energy_distance=128, rbf_mmd_med=128
+  [student_t] done in 136.9s | M_90: exact_w1=NA, sinkhorn_w1=1024, sliced_w1_256=128, energy_distance=128, rbf_mmd_med=128
+  [garch_clustering] done in 141.0s | M_90: exact_w1=32, sinkhorn_w1=32, sliced_w1_256=128, energy_distance=64, rbf_mmd_med=64
+  [moment_matched_bimodal] done in 136.8s | M_90: exact_w1=NA, sinkhorn_w1=NA, sliced_w1_256=NA, energy_distance=NA, rbf_mmd_med=NA
+[Phase 1] Complete in 682.2s! Reports written to /home/xyl001/zjy_work/FDG-Net/reports/v2_2/phase_1

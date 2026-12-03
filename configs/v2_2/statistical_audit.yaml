@@ -1,0 +1,38 @@
+# Phase 0: V2.2 Statistical Audit & GARCH Stationary Posterior Validation
+seed: 42
+bootstrap_reps: 2000
+confidence_level: 0.95
+
+# Pre-specified Primary Confirmatory Family (Holm-corrected within family)
+primary_mechanisms:
+  - temporal
+  - coupling
+primary_modes:
+  - joint
+  - history_only
+primary_comparisons:
+  - fdar_vs_mse
+  - fdar_vs_ssl
+  - fdar_vs_raw
+
+# Exploratory Family (reported separately, never cherry-picked into primary)
+exploratory_comparisons:
+  - full_vs_shuffle_history
+  - full_vs_shuffle_time
+  - full_vs_drop_condition
+
+# Calibration simulation settings
+simulation:
+  n_trials: 300
+  n_seeds: 10
+  n_groups_per_seed: 8
+  true_effect_h1: 0.25
+  seed_effect_sd: 0.14
+  group_noise_sd: 0.10
+  bootstrap_reps: 400
+
+# GARCH stationary-initial-condition posterior audit
+garch_audit:
+  n_per_state: 120
+  burn_in: 80
+  n_init_particles: 128

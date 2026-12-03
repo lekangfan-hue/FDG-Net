@@ -1,0 +1,54 @@
+# Phase 2: Statistical Identifiability of Historical Observations
+seed: 42
+seeds: [42, 102, 202]
+dependency_mode: joint
+
+# Baseline operating point for 1D controlled sweeps (moderate separation where H & noise transitions are clearly visible)
+base:
+  history_length: 48
+  noise_level: 0.1
+  state_separation: 0.5
+
+sweeps:
+  history_lengths: [12, 24, 48, 96]
+  noise_levels: [0.0, 0.1, 0.3, 0.5]
+  state_separations: [0.25, 0.5, 1.0, 2.0]
+
+# Dataset & MC sizes (strictly independent Train/Val/Test MC streams)
+dataset:
+  n_train_groups: 20
+  n_val_groups: 6
+  n_test_groups: 8
+  anchors_per_group: 12
+  mc_train: 64
+  mc_val: 64
+  mc_test_w1: 64
+  mc_test_eval: 64
+
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 4
+  patch_stride: 2
+  dropout: 0.1
+
+training:
+  batch_size: 64
+  epochs: 30
+  lr: 1.0e-3
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 6
+  ssl_temperature: 0.2
+
+# V2.1 best baseline loss: Token + Ranking
+loss:
+  lambda_token: 1.0
+  lambda_rank: 1.0
+  lambda_dist: 0.0
+  ranking_margin: 0.15
+  ranking_min_gap: 0.08
+  ranking_triplets_per_batch: 256
+  normalize_scales: true

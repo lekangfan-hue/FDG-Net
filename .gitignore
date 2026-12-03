@@ -12,6 +12,7 @@ __pycache__/
 outputs/cache/
 outputs/cache_v2_history_conditioned/
 outputs/cache_v2_1/
+outputs/cache_v2_2/
 outputs/checkpoints/
 outputs/metrics/*/*/
 outputs/v2_history_conditioned/smoke/
@@ -20,6 +21,10 @@ outputs/v2_history_conditioned/phase2b/*/
 outputs/v2_1/phase_b/*/
 outputs/v2_1/phase_c/*/*/
 outputs/v2_1/phase_d/*/
+outputs/v2_2/phase_2/runs/
+outputs/v2_2/phase_3/runs/
+outputs/v2_2/phase_3/sample_efficiency/*/
+outputs/v2_2/phase_4/baselines/
 **/*.pt
 **/*.pth
 **/*.npz

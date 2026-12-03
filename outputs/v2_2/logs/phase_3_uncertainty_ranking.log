@@ -1,0 +1,34 @@
+[Phase 3] Step 1: Ranking confidence calibration audit (R=10..50)...
+[Phase 3] Building/loading bundle for gaussian_temporal (confirmatory_10seed, 10 seeds)...
+  [gaussian_temporal] M5 validation-selected lambda_dist = 0.005 (Val rho=0.4399)
+  [gaussian_temporal | M1_v21_hard_full] Pooled Within-C rho = 0.4821 [0.441, 0.527] | P@3=0.420 | LW1@3=1.1697
+  [gaussian_temporal | M2_token_hard_rank] Pooled Within-C rho = 0.5347 [0.485, 0.581] | P@3=0.441 | LW1@3=1.1677
+  [gaussian_temporal | M2b_hard_ens_mean] Pooled Within-C rho = 0.5551 [0.520, 0.592] | P@3=0.438 | LW1@3=1.1678
+  [gaussian_temporal | M3_token_soft_rank] Pooled Within-C rho = 0.5143 [0.482, 0.545] | P@3=0.405 | LW1@3=1.1682
+  [gaussian_temporal | M4_token_wsoft_rank] Pooled Within-C rho = 0.5229 [0.487, 0.557] | P@3=0.409 | LW1@3=1.1685
+  [gaussian_temporal | M5_token_soft_dist] Pooled Within-C rho = 0.5171 [0.484, 0.550] | P@3=0.398 | LW1@3=1.1692
+[Phase 3] Building/loading bundle for gaussian_coupling (confirmatory_10seed, 10 seeds)...
+  [gaussian_coupling] M5 validation-selected lambda_dist = 0.05 (Val rho=0.5924)
+  [gaussian_coupling | M1_v21_hard_full] Pooled Within-C rho = 0.6313 [0.593, 0.668] | P@3=0.567 | LW1@3=1.1519
+  [gaussian_coupling | M2_token_hard_rank] Pooled Within-C rho = 0.6443 [0.608, 0.686] | P@3=0.589 | LW1@3=1.1491
+  [gaussian_coupling | M2b_hard_ens_mean] Pooled Within-C rho = 0.6802 [0.646, 0.714] | P@3=0.589 | LW1@3=1.1499
+  [gaussian_coupling | M3_token_soft_rank] Pooled Within-C rho = 0.5993 [0.505, 0.667] | P@3=0.565 | LW1@3=1.1538
+  [gaussian_coupling | M4_token_wsoft_rank] Pooled Within-C rho = 0.5729 [0.450, 0.656] | P@3=0.550 | LW1@3=1.1546
+  [gaussian_coupling | M5_token_soft_dist] Pooled Within-C rho = 0.5458 [0.499, 0.591] | P@3=0.518 | LW1@3=1.1565
+[Phase 3] Building/loading bundle for student_t (exploratory_5seed, 5 seeds)...
+  [student_t] M5 validation-selected lambda_dist = 0.1 (Val rho=0.2860)
+  [student_t | M1_v21_hard_full] Pooled Within-C rho = 0.3428 [0.280, 0.413] | P@3=0.465 | LW1@3=1.1750
+  [student_t | M2_token_hard_rank] Pooled Within-C rho = 0.1223 [0.060, 0.208] | P@3=0.394 | LW1@3=1.1769
+  [student_t | M2b_hard_ens_mean] Pooled Within-C rho = 0.2112 [0.097, 0.346] | P@3=0.446 | LW1@3=1.1758
+  [student_t | M3_token_soft_rank] Pooled Within-C rho = -0.0397 [-0.099, 0.040] | P@3=0.378 | LW1@3=1.1766
+  [student_t | M4_token_wsoft_rank] Pooled Within-C rho = -0.0687 [-0.131, 0.007] | P@3=0.344 | LW1@3=1.1778
+  [student_t | M5_token_soft_dist] Pooled Within-C rho = 0.2104 [0.148, 0.274] | P@3=0.432 | LW1@3=1.1761
+[Phase 3] Building/loading bundle for garch_clustering (exploratory_5seed, 5 seeds)...
+  [garch_clustering] M5 validation-selected lambda_dist = 0.005 (Val rho=0.2343)
+  [garch_clustering | M1_v21_hard_full] Pooled Within-C rho = 0.3387 [0.268, 0.420] | P@3=0.386 | LW1@3=1.1559
+  [garch_clustering | M2_token_hard_rank] Pooled Within-C rho = 0.2909 [0.204, 0.415] | P@3=0.365 | LW1@3=1.1584
+  [garch_clustering | M2b_hard_ens_mean] Pooled Within-C rho = 0.3599 [0.266, 0.452] | P@3=0.404 | LW1@3=1.1584
+  [garch_clustering | M3_token_soft_rank] Pooled Within-C rho = 0.1752 [0.083, 0.278] | P@3=0.316 | LW1@3=1.1699
+  [garch_clustering | M4_token_wsoft_rank] Pooled Within-C rho = 0.1678 [0.074, 0.268] | P@3=0.309 | LW1@3=1.1694
+  [garch_clustering | M5_token_soft_dist] Pooled Within-C rho = 0.1630 [0.080, 0.295] | P@3=0.319 | LW1@3=1.1659
+[Phase 3] Complete in 1329.4s! Reports written to /home/xyl001/zjy_work/FDG-Net/reports/v2_2/phase_3
