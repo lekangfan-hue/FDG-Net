@@ -28,4 +28,4 @@ tests/v2_2_1/test_v221_all.py ........                                   [100%]
     @pytest.mark.tryfirst
 
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
-======================== 8 passed, 3 warnings in 2.22s =========================
+======================== 8 passed, 3 warnings in 2.31s =========================

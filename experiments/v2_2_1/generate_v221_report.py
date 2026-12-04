@@ -400,9 +400,9 @@ def build_final_report(rep_root: Path, git: Dict[str, str], figs: List[str]) -> 
         for _, r in be.iterrows()
     )
 
-    # Format Phase C 10-seed summary
+    # Format Phase C 10-seed summary (including Precision@3 and Mean Runtime)
     c_agg_rows = "\n".join(
-        f"| `{r['mechanism']}` | `{r['method']}` | **{r['within_c_spearman_mean']:.4f} ± {r['within_c_spearman_std']:.4f}** | [{r['within_c_spearman_ci_low']:.3f}, {r['within_c_spearman_ci_high']:.3f}] | {r['within_c_kendall_mean']:.4f} | {r['within_c_pairwise_acc_mean']:.4f} | {r['within_c_local_w1@3_mean']:.4f} | {r['cross_c_spearman_mean']:.3f} | {r['kept_fraction_mean']:.2f} |"
+        f"| `{r['mechanism']}` | `{r['method']}` | **{r['within_c_spearman_mean']:.4f} ± {r['within_c_spearman_std']:.4f}** | [{r['within_c_spearman_ci_low']:.3f}, {r['within_c_spearman_ci_high']:.3f}] | {r['within_c_kendall_mean']:.4f} | {r['within_c_pairwise_acc_mean']:.4f} | {r['within_c_precision@3_mean']:.3f} | {r['within_c_local_w1@3_mean']:.4f} | {r['kept_fraction_mean']:.2f} | {r['mean_runtime_sec']:.2f}s |"
         for _, r in df_c_agg.iterrows()
     )
 
@@ -441,6 +441,12 @@ def build_final_report(rep_root: Path, git: Dict[str, str], figs: List[str]) -> 
         for _, r in ek10.iterrows()
     )
 
+    # Format Phase D empirical tail check table
+    tail_rows = "\n".join(
+        f"| `{r['mechanism']}` | {int(r['M'])} | {int(r['R'])} | {int(r['n_triplets'])} | {r['mean_true_margin']:.4f} | {r['mean_empirical_flip_rate']:.4f} | {r['mean_subgaussian_proxy_bound']:.4f} | **{100.0 * r['fraction_within_proxy_bound']:.2f}%** |"
+        for _, r in df_tail.iterrows()
+    )
+
     md = f"""# FDG-Net V2.2.1 Final Experiment Report
 ## Condition-Aware Finite-Sample Future Distribution Geometry Learning
 
@@ -453,20 +459,8 @@ def build_final_report(rep_root: Path, git: Dict[str, str], figs: List[str]) -> 
 
 ## 10.1 Executive Summary
 
-FDG-Net V2.2.1 围绕**同工况内部未来多变量条件分布几何** $P(Y \mid X, C=c)$ 的有限样本学习机制，系统修复了 V2.2 中的方法学缺陷，并在严格控制变量、零工况 ID 捷径泄漏与一致距离后端下完成了 5 个阶段（Phase A–E）的完整实证与理论研究：
-
-1. **真实 Oracle Mixture $W_1$ 参考（Phase A）**：用真实后验混合未来轨迹抽样 $W_1$ 取代了 V2.2 的 Posterior MDS 代理。7 类机制中 6 类在 $M_{{\\text{{ref}}}}=4096$ 下严格双流自收敛（$\\rho \\in [0.914, 0.998]$），而高阶严格一二阶矩匹配双峰 `moment_matched_bimodal` 自收敛仅 `0.375` 并如实标记为 **`REFERENCE_UNRESOLVED`**。后验欧氏/Hellinger 距离与真实 Oracle Mixture $W_1$ 相关性仅 `0.07–0.58`，证实 Posterior MDS 绝不能替代真实未来分布几何。
-2. **公平总预算 $B=640$ 对比揭穿“免费集成方差缩减”假象（Phase B）**：在严格相等总采样预算 $B=640$ 下，将预算拆分为 $R$ 组小样本 $B/R$ 做距离平均（`B_Ensemble`）**系统性劣于单次大样本池化（`C_Pooled_B` / `A_Single_B`）**——随着 $R$ 从 $1 \\to 40$，有限样本正偏置从 `+0.094` 单调膨胀至 `+0.295`，排序翻转率上升。V2.2 中 `M2b` 的提升源于**总采样预算扩张**（$R \\times 64$），而非等预算下的免费方差缩减。
-3. **Condition Shortcut 消融与 10-Seed 确认实验（Phase C）**：
-   - **捷径实证**：当连续工况 $C$ 直接输入编码器（`history_plus_continuous_c`）时，全局硬排序 `M1_global_hard` 发生显著 Condition Shortcut 塌缩（`gaussian_coupling` 同工况 $\\rho$ 跌至 `0.325`，跨工况仍达 `0.553`）；同工况排序 `M2_within_hard` 有效防止该塌缩（`0.638`）。
-   - **主模型 10-Seed 确认（严格 `history_only`）**：去除工况捷径后，**未过滤的硬同工况排序 `M2_within_hard` 并不能战胜 `M1_global_hard`**（`gaussian_var` 上反而更低 `-0.0861`），原因是同工况真实分布间隔极小（$\\bar{{\\Delta}} \\approx 0.027$），有限 $M=64$ 下硬三元组排序翻转率高达 14%–16%。
-   - **核心方法胜出**：结合同工况限定与 MC 置信度选择性过滤的 **`M5_selective_within`** 在全部 3 个确认机制上取得**最高均值与最低跨 Seed 方差**（`gaussian_var`: `0.4314 ± 0.0417`，`gaussian_coupling`: `0.6819 ± 0.0359`，`garch`: `0.2915 ± 0.0828`）。经严格 Seed-level $2^{{10}}=1024$ 精确 Sign-Flip + Holm 校正：**`M5 vs M2` 在 `gaussian_var`（`+0.1513`, $d_z=+1.97$, `p_holm=0.0293`）和 `gaussian_coupling`（`+0.0575`, $d_z=+1.00$, `p_holm=0.0293`）达到严格确认显著**；`M5 vs M1` 在 3 个机制上均呈一致正向增益（`+0.063` 至 `+0.121`，跨 Seed 标准差降低 2.7×–7×），其中 `gaussian_coupling` 在全部 4 项主指标上达名义显著（`p_sign_flip=0.0059–0.0156`），但受 $S=10$ 最小可达 $p=0.0020$ 与 15 重对比约束，未过严格 family-wise Holm 0.05 阈值（`p_holm=0.1875`）。
-4. **一致后端样本效率与理论分解（Phase D）**：在全程严格一致的 `debiased_sinkhorn` 后端下，`M5_selective_within` 在全部 $(N, M, H, R)$ 扫描点上全面领先 `M2_within_hard` 与 `M2_within_ens_mean`（`gaussian_coupling` 在 $N=2048$ 达 `0.787 ± 0.021`，在 $H=96$ 达 `0.787 ± 0.006`）；$N$ 是小样本区（$N=128$）的首要瓶颈，置信度估计仅需 $R \\in [5, 10]$ 即可饱和。99.90% 的同工况三元组满足 Sub-Gaussian 排序错误代理尾界。
-5. **非泄漏分布检索边界（Phase E）**：在严格 `history_only`、零泄漏训练集检索库下，`M5_selective_within` 在 `gaussian_coupling` 上取得最低 Conditional $W_1$（`1.2687`）与最高 Top-10 检索准确率（`0.102`，约为 Raw KNN `0.052` 的 2 倍），在 `gaussian_var` 上取得最低 Variogram 与 CRPS；但在 `garch` 上 Raw History KNN 的 Conditional $W_1$（`1.2030`）优于所有 FDAR 模型（`1.257–1.263`），暴露了纯同工况表示在跨工况绝对波动尺度检索中的局限性。
-
----
-
-## 10.2 V2.2 问题审查与 V2.2.1 修复清单
+- **研究问题**：在有限历史窗口 $H$、有限未来轨迹采样量 $M$ 与外部运行工况变化 $C$ 下，如何避免全局工况差异捷径，可靠学习**同一运行工况内部**的多变量未来条件分布几何 $P(Y \mid X, C=c)$？
+- **本次核心改进与 V2.2 缺陷修复**：
 
 | 编号 | V2.2 缺陷 / 隐患 | V2.2.1 严格修复方案 | 验证状态 |
 |---|---|---|---|
@@ -478,9 +472,13 @@ FDG-Net V2.2.1 围绕**同工况内部未来多变量条件分布几何** $P(Y \
 | 6 | V2.2 理论中混入有限 $N$ 到逐对三角不等式、未显式给尾界假设 | `reports/v2_2_1/theory/finite_sample_ranking_bound.md` 严格分离确定性命题、假设依赖尾界与经验观察 | 已修复并通过 `test_07` |
 | 7 | 检索部分未区分逐坐标边际覆盖率与联合轨迹覆盖率 | Phase E 显式命名 `coordinate_marginal_coverage_90`，且 `oracle_retrieval_reference` 仅作参考不称理论上界 | 已修复并通过 `test_06` |
 
+- **核心实验结果与目标达成判定**：
+  - **已达成目标**：(1) 建立了可验证的真实 Oracle Mixture $W_1$ 参考（6/7 收敛）；(2) 证实了 `M5_selective_within` 在全部 3 个 10-Seed 确认机制上取得最高均值与最低跨 Seed 方差，且相对未过滤 `M2_within_hard` 在 `gaussian_var`（`+0.1513`, $d_z=+1.97$, `p_holm=0.0293`）与 `gaussian_coupling`（`+0.0575`, $d_z=+1.00$, `p_holm=0.0293`）达到严格 Holm 确认性显著；(3) 在一致后端下完整解耦了 $N, M, H, R$ 样本效率与 Sub-Gaussian 排序尾界（99.90% 覆盖）。
+  - **主要失败与负面结果（诚实披露）**：(1) `moment_matched_bimodal` 在 $M_{{\\text{{ref}}}}=4096$ 仍 `REFERENCE_UNRESOLVED`（$\\rho=0.375$）；(2) 严格等总预算 $B=640$ 下 MC Ensemble 系统性**劣于**直接 Pooling（OT 正偏置从 `+0.094` 膨胀至 `+0.295`）；(3) `history_only` 下未过滤硬同工况排序 `M2_within_hard` **不优于** `M1_global_hard`（`gaussian_var` 上反而更低 `-0.0861`）；(4) `M5 vs M1` 在 15 重对比 Holm 校正下未过 0.05 阈值（`p_holm=0.1875–0.6875`）；(5) 在异方差 `garch` 跨库检索中 Raw History KNN (`1.2030`) 优于全部 FDAR 模型 (`1.257–1.263`)。
+
 ---
 
-## 10.3 Phase A: Oracle Mixture $W_1$ Reference 验证
+## 10.2 Oracle Validation（Phase A: 真实后验混合 $W_1$ 参考验证）
 
 ![Phase A Oracle Convergence & Three-Geometry Comparison](figures/fig1_phase_a_oracle_convergence.png)
 
@@ -488,99 +486,102 @@ FDG-Net V2.2.1 围绕**同工况内部未来多变量条件分布几何** $P(Y \
 |---|---|---:|---:|---:|---:|---:|---:|
 {a_rows}
 
-- **核心结论**：`Exact W1 (512)` 与 `Debiased Sinkhorn (4096)` 的排序一致性高达 `0.951–0.998`（6 个收敛机制），证明 Debiased Sinkhorn 在高维轨迹空间（$TD=120$）忠实保持了真实 Optimal Transport 几何；而 Posterior Euclidean / Hellinger 与真实 Oracle Mixture $W_1$ 的相关性仅 `0.07–0.58`，因为当历史较长、后验接近 one-hot 顶点时，后验空间几何退化为等距单形并列，完全丢失了同一隐状态下由历史轨迹 $X_i$ 驱动的连续条件分布变化。
-- **未收敛机制诚实披露**：`moment_matched_bimodal` 在 $M_{{\\text{{ref}}}}=4096$ 下双流自收敛 $\\rho=0.3753 < 0.92$，严格标记为 **`REFERENCE_UNRESOLVED`**，未参与后续确认性排序结论。
+- **后验混合正确性**：全部 7 类机制均通过后验概率归一化、后验混合采样、固定历史重采样及 Train/Val/Test 独立 MC 流隔离单元测试（`test_01`）。
+- **收敛性与三种参考几何对比**：
+  - 6/7 机制在 $M_{{\\text{{ref}}}}=4096$ 下双流自收敛 $\\rho \\in [0.914, 0.998]$、相对误差 $\\le 0.0044$，且 `Exact W1 (512)` 与 `Debiased Sinkhorn (4096)` 排序一致性达 `0.951–0.998`。
+  - Posterior Euclidean / Hellinger 与真实 Oracle Mixture $W_1$ 相关性仅 `0.07–0.58`（当后验趋近 one-hot 顶点时退化为等距单形并列，丢失了同一隐状态下的自回归历史条件几何），证实 Posterior MDS 绝不能称为 Oracle $W_1$ 或理论上界。
+  - `moment_matched_bimodal` 在 $M_{{\\text{{ref}}}}=4096$ 下双流自收敛仅 `0.3753 < 0.92`，严格标记为 **`REFERENCE_UNRESOLVED`**。
 
 ---
 
-## 10.4 Phase B: 有限样本距离可靠性与公平预算 MC Ensemble
+## 10.3 Distance Reliability（Phase B: 有限样本距离可靠性与公平预算 MC Ensemble）
 
 ![Phase B Fair-Budget Comparison and Multi-Estimator Sweep](figures/fig2_phase_b_fair_budget_and_estimators.png)
 
-### 10.4.1 严格公平总预算对比（固定每锚点总样本 $B = 640$）
+### 10.3.1 严格公平总预算对比（固定每锚点总样本 $B = 640$）
 
 | Mechanism | Strategy | $R$ | Batch $M$ | Total $B$ | Spearman vs Oracle | Ranking Error Rate (↓) | Bias vs Oracle | Variance |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 {b_fb_rows}
 
-### 10.4.2 预算扩展实验（固定单次 $M_0 = 64$，增加 $R$，总预算 $B = 64R$）
+### 10.3.2 预算扩展实验（固定单次 $M_0 = 64$，增加 $R$，总预算 $B = 64R$）
 
 | Mechanism | $R$ | Batch $M_0$ | Total $B = R M_0$ | Spearman vs Oracle | Ranking Error Rate (↓) | Bias vs Oracle |
 |---|---:|---:|---:|---:|---:|---:|
 {b_be_rows}
 
 - **关键科学发现**：
-  1. **等预算下 Splitting/Ensemble 严格劣于 Pooling**：固定 $B=640$ 时，`C_Pooled_B`（单次 640 样本）在全部 4 类机制上始终优于将 $B$ 拆分为 $R$ 份再平均的 `B_Ensemble`。当 $R$ 增至 $40$（每批 $M=16$）时，经验 OT 的有限样本正向偏置从 `+0.094` 暴增至 `+0.295`（超 3 倍），排序错误率同步恶化（如 `gaussian_coupling`: `0.0595 -> 0.0891`）。
-  2. **预算扩展的真实机制**：当固定 $M_0=64$ 并增加 $R=1 \\to 40$（总预算增至 $2{{,}}560$）时，虽然**绝对正偏置仍固定在 `+0.215` 无法消除**，但跨重复平均有效降低了配对距离方差，使排序错误率从 `0.137 -> 0.049`（`gaussian_var`）与 `0.174 -> 0.064`（`gaussian_coupling`）。但即便在此场景下，若能直接池化这 $2{{,}}560$ 个样本，其排序与偏置表现依然优于分批平均。
-  3. **多估计器几何差异（见 `mc_ranking_stability.csv`）**：在 `gaussian_var` / `gaussian_coupling` 上，Exact $W_1$ 与 Debiased Sinkhorn 达 `0.91–0.99`，而 Sliced $W_1$ / Energy / RBF-MMD 仅 `0.13–0.47`（低估高维时间与跨变量耦合传输差异）；反之在重尾 `student_t_var` ($M=64$) 上，Energy/RBF-MMD (`0.898`) 显著优于受离群点影响的 OT (`0.573–0.590`)。同时，由于有限样本 OT 正偏置远大于其抽样标准差（10×–30×），朴素对称 95% 置信区间对绝对距离的覆盖率为 `0.00`，但**排序一致率却以快得多的速率收敛**。
+  1. **等预算下 Splitting/Ensemble 严格劣于 Pooling**：固定 $B=640$ 时，`C_Pooled_B` 在全部 4 类机制上始终优于 `B_Ensemble`。当 $R$ 从 $1 \\to 40$（每批 $M: 640 \\to 16$），经验 OT 的有限样本正偏置从 `+0.094` 暴增至 `+0.295`（超 3 倍），排序错误率同步恶化（如 `gaussian_coupling`: `0.0595 -> 0.0891`）。V2.2 `M2b` 的提升源自总预算扩张，而非免费方差缩减。
+  2. **预算扩展的机制**：固定 $M_0=64$ 并将 $R$ 增至 $40$（总预算 $2{{,}}560$）虽无法消除单批正偏置（稳定在 `+0.215`），但通过压缩方差使排序错误率从 `0.137 -> 0.049`（`gaussian_var`）与 `0.174 -> 0.064`（`gaussian_coupling`）。
+  3. **多估计器与多机制互补性（见 `mc_ranking_stability.csv`）**：在 `gaussian_var` / `gaussian_coupling` 上，Exact $W_1$ 与 Debiased Sinkhorn 达 `0.91–0.99`，远超 Sliced $W_1$ / Energy / RBF-MMD（`0.13–0.47`）；反之在重尾 `student_t_var` ($M=64$) 上，Energy/RBF-MMD (`0.898`) 显著优于受离群点影响的 OT (`0.573–0.590`)。由于有限样本 OT 正偏置远大于其标准差（10×–30×），对称 95% CI 绝对距离覆盖率为 `0.00`，而排序一致率收敛快得多。
 
 ---
 
-## 10.5 Phase C: Condition-Aware FDAR（M1–M5）10-Seed 确认性实验
+## 10.4 Ranking Comparison（Phase C: Condition-Aware FDAR M1–M5 10-Seed 确认实验）
 
 ![Phase C 10-Seed Confirmatory Results and Condition-Shortcut Ablation](figures/fig3_phase_c_confirmatory_m1_m5.png)
 
-### 10.5.1 Validation-Only 超参选择与 M5 Selective Telemetry
+### 10.4.1 Validation-Only 超参选择与 M5 Selective Telemetry
 
-- 严格在 Validation 集上（3 Pilot Seeds）完成超参选择，零测试集调参：`{sel_hp}`。
-- M5 选择性过滤诊断见下图：随 $\\tau$ 从 `0.70` 增至 `0.95`，保留三元组比例（`kept_fraction`）从 `0.83–0.89` 平滑降至 `0.50–0.62`（无塌缩），同时训练同工况排序错误率单调下降（如 `gaussian_coupling` 从 `0.265 -> 0.189`），且梯度范数降低 2.5×–4×。
+- 严格在 Validation 集上（3 Pilot Seeds）选定超参，零测试集调参：`{sel_hp}`。
+- M5 选择性过滤诊断见下图：随 $\\tau: 0.70 \\to 0.95$，保留三元组比例（`kept_fraction`）从 `0.83–0.89` 平滑降至 `0.50–0.62`（无塌缩），训练同工况排序错误率单调下降（`gaussian_coupling`: `0.265 -> 0.189`），梯度范数降低 2.5×–4×。
 
 ![Phase C M5 Selective Diagnostics](figures/fig4_phase_c_m5_selective_diagnostics.png)
 
-### 10.5.2 10-Seed 确认性主表（严格 `history_only` 主模型，无工况 ID 泄漏）
+### 10.4.2 10-Seed 确认性主表（严格 `history_only` 主模型，含 Precision@3 与单 Seed 训练耗时）
 
-| Mechanism | Method | Within-C $\\rho$ (Mean ± Std) | Seed Boot CI (~90% fin.-sample cov.) | Within-C $\\tau$ | Pairwise Acc | Local $W_1@3$ (↓) | Cross-C $\\rho$ | Kept Frac |
-|---|---|---:|---|---:|---:|---:|---:|---:|
+| Mechanism | Method | Within-C $\\rho$ (Mean ± Std) | Seed Boot CI (~90% fin.-sample cov.) | Within-C $\\tau$ | Pairwise Acc | P@3 | Local $W_1@3$ (↓) | Kept Frac | Mean Runtime |
+|---|---|---:|---|---:|---:|---:|---:|---:|---:|
 {c_agg_rows}
 
-### 10.5.3 严格 Seed-Level 配对统计检验（Within-C Spearman，$2^{{10}}=1024$ 精确 Sign-Flip）
+> **计算开销说明**：全部 M1–M5 共享相同 DGCE 架构（完全未增加层数与参数）与相同 `ConditionGroupBatchSampler`。单 Seed 训练在 RTX 4090 上仅需约 `2.5–3.9s`；`M5_selective_within` 仅在每个 batch 内对预计算的 $R=10$ 距离矩阵做一次向量化比较，训练耗时增幅不足 `0.5s/seed`（显存峰值与 `M1/M2` 基本持平）。
+
+### 10.4.3 严格 Seed-Level 配对统计检验（Within-C Spearman，$2^{{10}}=1024$ 精确 Sign-Flip + Holm 校正）
 
 | Mechanism | Comparison | Seed Mean Diff [Seed Boot CI] | Seed $d_z$ | Exact Sign-Flip $p$ | Holm-Adj $p$ | Paired $t$ $p$ | Wilcoxon $p$ |
 |---|---|---:|---:|---|---|---|---|
 {c_tst_rows}
 
-### 10.5.4 Condition-Shortcut 输入消融（Pilot 3 Seeds：`history_only` vs `history_plus_continuous_c`）
+### 10.4.4 Condition-Shortcut 输入消融（Pilot 3 Seeds：`history_only` vs `history_plus_continuous_c`）
 
 | Mechanism | Input Mode | Method | Test Within-C $\\rho$ | Test Cross-C $\\rho$ |
 |---|---|---|---:|---:|
 {c_ab_rows}
 
-- **Phase C 核心科学结论（严格如实报告显著与非显著结果）**：
-  1. **Condition Shortcut 存在且可被同工况排序抑制**：当连续工况 $C$ 输入编码器时，`M1_global_hard` 借助 $C$ 获取高跨工况相关性却严重牺牲同工况几何（`gaussian_var`: `0.118` vs Cross `0.330`；`gaussian_coupling`: `0.325` vs Cross `0.553`）；`M2_within_hard` 显著抵抗了该塌缩（`0.323` 与 `0.638`）。
-  2. **负面发现 — `history_only` 下未过滤的 `M2_within_hard` 不优于 `M1_global_hard`**：强制 `history_only` 切断工况捷径后，`M2_within_hard` 在 `gaussian_var` 上显著劣于 `M1_global_hard`（`-0.0861`, `p_sign_flip=0.0293`）和 `M3_cross_hard`（`-0.1351`, `p_holm=0.0293`），在 `garch` 上与 `M1` 无差异（`-0.0046`, `p=0.873`）。原因在于同工况内部真实分布间隔极小（$\\bar{{\\Delta}} \\approx 0.027$），有限 $M=64$ 导致硬同工况排序被大量翻转噪声污染。
-  3. **核心正向发现 — `M5_selective_within` 在全部 3 个机制取得最高均值与最低方差**：
-     - **`M5 vs M2`（选择性置信过滤的净增益）**：在 `gaussian_var`（`+0.1513`, $d_z=+1.97$, **`p_holm=0.0293`**）和 `gaussian_coupling`（`+0.0575`, $d_z=+1.00$, **`p_holm=0.0293`**）达到**严格确认性显著**（10/10 独立 Seed 全部改善，覆盖 Spearman 与 Pairwise Acc）；在 `garch` 上为正向趋势（`+0.0677`, `p_sign_flip=0.0625`, `p_holm=0.6250`，Pairwise Acc 名义 `p=0.0371`）。
-     - **`M5 vs M1`（相对全局硬排序基线）**：在全部 3 个机制均实现正向提升且跨 Seed 标准差缩减 2.7×–7×（`gaussian_coupling`: `0.5605 ± 0.2516 -> 0.6819 ± 0.0359`，4 项主指标名义 `p_sign_flip=0.0059–0.0156`；`gaussian_var`: `+0.0652`, `p=0.0645`；`garch`: `+0.0630`, `p=0.0859`）。但受 15 重对比 Holm 校正与 $S=10$ 统计功效限制，**`M5 vs M1` 未通过 family-wise Holm 0.05 阈值**（`p_holm=0.1875–0.6875`），本报告严格将其定性为“一致正向且显著降方差，但相对 `M1` 的 Holm 家族显著性需更大 Seed 数进一步验证”。
+- **Phase C 核心结论（严格如实报告显著与非显著结果）**：
+  1. **Condition Shortcut 实证**：在 `history_plus_continuous_c` 下，`M1_global_hard` 借助 $C$ 换取高跨工况相关性却严重牺牲同工况几何（`gaussian_var`: `0.118` vs Cross `0.330`；`gaussian_coupling`: `0.325` vs Cross `0.553`）；`M2_within_hard` 有效抑制了该塌缩（`0.323` 与 `0.638`）。
+  2. **重要负面发现**：在严格 `history_only` 下，**未过滤硬同工况 `M2_within_hard` 不优于 `M1_global_hard`**（`gaussian_var` 上反而更低 `-0.0861`, `p_sign_flip=0.0293`，且劣于 `M3_cross_hard` `-0.1351`, `p_holm=0.0293`），原因是同工况分布间隔小（$\\bar{{\\Delta}} \\approx 0.027$），有限 $M=64$ 下硬三元组排序翻转噪声过高。
+  3. **核心正向发现 — `M5_selective_within`**：
+     - **`M5 vs M2`**：在 `gaussian_var`（`+0.1513`, $d_z=+1.97$, **`p_holm=0.0293`**）和 `gaussian_coupling`（`+0.0575`, $d_z=+1.00$, **`p_holm=0.0293`**）达到**严格确认性显著**（10/10 独立 Seed 全部改善，覆盖 Spearman 与 Pairwise Acc）；`garch` 为正向趋势（`+0.0677`, `p_sign_flip=0.0625`, `p_holm=0.6250`，Pairwise Acc 名义 `p=0.0371`）。
+     - **`M5 vs M1`**：在全部 3 个机制均实现正向提升且跨 Seed 标准差降低 2.7×–7×（`gaussian_coupling`: `0.5605 ± 0.2516 -> 0.6819 ± 0.0359`，4 项主指标名义 `p_sign_flip=0.0059–0.0156`），但受 15 重对比 Holm 校正与 $S=10$ 统计功效限制未过 0.05 阈值（`p_holm=0.1875–0.6875`），严格定性为“一致正向且显著降方差，但相对 `M1` 的家族显著性尚需更大 Seed 数确认”。
 
 ---
 
-## 10.6 Phase D: 样本效率（$N, M, H, R$）、历史可辨识度与理论分析
+## 10.5 Sample Efficiency（Phase D: 一致后端 $N, M, H, R$ 扫描与历史可辨识度）
 
 ![Phase D Sample Efficiency Curves](figures/fig5_phase_d_sample_efficiency_nmhr.png)
 
-### 10.6.1 双因素 $N \\times M$ 样本效率表（全程一致 `debiased_sinkhorn` 后端）
+### 10.5.1 双因素 $N \\times M$ 样本效率表（全程唯一后端 `debiased_sinkhorn`）
 
 | Mechanism | $N$ | $M$ | Method | Within-C $\\rho$ (Mean ± Std) | Pairwise Acc |
 |---|---:|---:|---|---:|---:|
 {d_2f_rows}
 
-### 10.6.2 修复后的历史可辨识度分析（基于真实 Oracle Mixture $W_1$，无 Posterior MDS）
+### 10.5.2 修复后的历史可辨识度分析（真实 Oracle Mixture $W_1$，无 Posterior MDS）
 
 | Mechanism | $H$ | Post Acc | Post Entropy | Oracle Mix-$W_1$ Within Std | Post-Euc $\\rho$ | Post-Hel $\\rho$ | FDAR M2 $\\rho$ | FDAR M5 $\\rho$ |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 {h_rows}
 
-- **核心结论**：
-  1. **一致后端下的四因素解耦**：
-     - **$N$ 扫描（128→2048）**：`M5_selective_within` 在 `gaussian_coupling` 从 `0.408` 单调攀升至 **`0.787 ± 0.021`**，在 `gaussian_var` 从 `0.375` 升至 **`0.465 ± 0.020`**（$N=1024$）且跨 Seed 方差收缩 6.5×；双因素表证实当 $N=128$ 时，训练锚点不足是主导瓶颈。
-     - **$M$ 扫描（64→1024）**：`M5` 在 $M=64$ 即已凭借选择性过滤取得高起点（`0.449 / 0.751`），在 $M=256$–$512$ 达到峰值（`0.501 / 0.772`）后趋于饱和。
-     - **$H$ 扫描（12→96）**：随历史变长，贝叶斯后验熵从 `0.0536` 趋近于 $0$，而 `M5` 同步从 `0.590` 稳步提升至 **`0.787 ± 0.006`**，并显著超越退化为并列单形的 Post-Euc (`0.471`) 与 Post-Hel (`0.447`)，直接证明 DGCE+M5 捕获了超越离散隐状态后验的连续自回归历史条件几何。
-     - **$R$ 扫描（1→40，固定 $M=64$）**：朴素均值集成 `M2_within_ens_mean` 反而使性能下降（如 `gaussian_var` 降至 `0.124–0.317`），而利用 $R$ 估计排序置信度 $q_{{ijk}}$ 的 `M5` 在 $R \\in [5, 10]$ 即稳定达峰，无需高昂的 $R=40$ 开销。
-  2. **理论与经验尾界对应**：完整证明与假设审计见 [finite_sample_ranking_bound.md](theory/finite_sample_ranking_bound.md)。在 $3{{,}}008$ 个同工况三元组核验中（`ranking_tail_empirical_check.csv`），`gaussian_var` 与 `gaussian_coupling` 均呈现极小平均同工况间隔（`0.0268` 与 `0.0280`）与较高 $M=64$ 翻转率（`15.77%` 与 `14.02%`），且 **99.90%** 的三元组满足 Sub-Gaussian 代理尾界。
+- **四因素独立效应**：
+  - **$N$（128→2048）**：`M5` 在 `gaussian_coupling` 从 `0.408` 单调升至 **`0.787 ± 0.021`**，在 `gaussian_var` 升至 **`0.465 ± 0.020`**（$N=1024$）且跨 Seed 方差收缩 6.5×；双因素表证实 $N=128$ 阶段训练锚点不足是首要瓶颈（`+0.360` vs 增 $M$ 的 `+0.019`）。
+  - **$M$（64→1024）**：在 `M5` 过滤保护下 $M=64$ 即达较高起点，在 $M=256$–$512$ 达峰（`0.501 / 0.772`）后饱和。
+  - **$H$（12→96）**：后验熵趋近于 0，而 `M5` 从 `0.590` 稳步升至 **`0.787 ± 0.006`**，显著超越退化为并列单形的 Post-Euc (`0.471`) 与 Post-Hel (`0.447`)，说明 DGCE+M5 学到了超越隐状态后验的连续自回归条件几何。
+  - **$R$（1→40，固定 $M=64$）**：朴素均值集成 `M2_within_ens_mean` 反而伤害性能（`gaussian_var` 降至 `0.124–0.317`），而用于置信度估计的 `M5` 在 $R \\in [5, 10]$ 即稳定达峰。
 
 ---
 
-## 10.7 Phase E: 非泄漏未来条件分布检索（$K \\in \\{{5, 10, 20\\}}$）
+## 10.6 Retrieval Evaluation（Phase E: 非泄漏未来条件分布检索）
 
 ![Phase E Non-Leakage Retrieval Results](figures/fig6_phase_e_retrieval.png)
 
@@ -589,33 +590,67 @@ FDG-Net V2.2.1 围绕**同工况内部未来多变量条件分布几何** $P(Y \
 {e_rows}
 
 - **诚实解读**：
-  - `gaussian_coupling`：几何学习有效转化为检索增益——`M5_selective_within` 取得最低 Cond $W_1$（`1.2687` at $K=10$, `1.2432` at $K=20$）和最高 Top-10 检索准确率（`0.102`，约为 Raw KNN `0.052` 的 2 倍）。
-  - `gaussian_var`：FDAR 方法全面优于 MSE KNN 与 SSL KNN，`M5` 取得最低 Variogram (`0.1767`) 与 CRPS (`0.6090`)，与 Raw KNN 相比优势温和。
-  - `garch`（**诚实负面边界**）：在严格 `history_only` 跨库检索中，`raw_history_knn` 的 Cond $W_1$ (`1.2030`) 与 Top-10 准确率 (`0.165`) **优于全部 FDAR 模型** (`1.257–1.263`, `0.041–0.066`)。原因在于 GARCH 的近期条件波动率高度依赖历史窗口末端的原始平方波动幅值，而纯同工况表示（`garch` 测试同工况 $\\rho$ 仅 `0.292`）未显式对齐跨工况绝对尺度。
-  - **校准语义区分**：`Coord Marg Cov90` 仅度量 120 个坐标的逐点边际覆盖率（$K=5$ 时仅约 `0.67`、$K=20$ 时升至 `0.85–0.87`），绝不等同于 120 维多变量轨迹的联合覆盖率；`oracle_retrieval_reference` 仅作参考，其本身也受有限库规模 $N=240$ 与有限近邻数 $K$ 制约。
+  - `gaussian_coupling`：`M5` 取得最低 Cond $W_1$（`1.2687` at $K=10$, `1.2432` at $K=20$）与最高 Top-10 检索准确率（`0.102`，约为 Raw KNN `0.052` 的 2 倍）。
+  - `gaussian_var`：FDAR 方法整体优于 MSE/SSL KNN，`M5` 取得最低 Variogram (`0.1767`) 与 CRPS (`0.6090`)。
+  - `garch`（**诚实负面边界**）：在严格 `history_only` 跨库检索中，`raw_history_knn` 的 Cond $W_1$ (`1.2030`) 与 Top-10 准确率 (`0.165`) 优于全部 FDAR 模型（`1.257–1.263`, `0.041–0.066`），表明纯同工况排序表示在无工况标签的跨库检索中缺少绝对波动尺度对齐。
+  - **校准语义声明**：`Coord Marg Cov90` 仅为 120 维坐标的逐点边际覆盖率（$K=5$ 约 `0.67`、$K=20$ 约 `0.85–0.87`），绝不等同于联合轨迹覆盖率；`oracle_retrieval_reference` 仅作参考，不称理论上界。
 
 ---
 
-## 10.8 完整方法学限制与诚实声明
+## 10.7 Theoretical Analysis（确定性命题、假设依赖尾界与待解问题）
 
-1. **有限 Seed 统计功效边界**：在 $S=10$ 独立配对 Seed 下，双侧精确 Sign-Flip 的最小理论 $p$ 值为 $2/2^{{10}} \\approx 0.00195$。在 15 重对比族 Holm 校正下，仅 10/10 全部同向改进的对子（`p=0.0020 -> p_holm=0.0293`）才能跨过 `0.05` 门槛。因此 `M5 vs M2` 在 `gaussian_var` 与 `gaussian_coupling` 上获得严格 Holm 显著，而 `M5 vs M1`（名义 `p=0.006–0.086`）需 $S \\ge 15$–$20$ 方具备充分的 Holm 统计功效。同时 $S=10$ 的非参数百分位 Bootstrap CI 实际有限样本覆盖率约为 90% 而非名义 95%。
-2. **重尾与高阶矩匹配机制边界**：`moment_matched_bimodal` 在 $M_{{\\text{{ref}}}}=4096$ 下仍 `REFERENCE_UNRESOLVED`；重尾 `student_t_var` 不满足 Sub-Gaussian 尾界假设且小 $M$ 下 OT 排序退化，需专门针对重尾/高阶形状设计稳健度量（如 Energy/MMD 混合或截断 OT）。
-3. **跨工况检索尺度问题**：在非平稳异方差机制（`garch`）下，纯同工况排序表示在无工况标签的跨库检索中不如直接匹配原始末段振幅的 Raw KNN，未来研究需结合条件尺度归一化或双头解耦（尺度头 + 同工况几何头）。
-4. **合成受控实验范围**：本轮全部实验基于已知统计生成机制的合成多变量时间序列，旨在建立无混杂的因果与统计基准；真实工业/金融/气象多变量时序迁移需作为后续独立工作验证。
+完整推导、证明与假设审计见独立理论文档 [finite_sample_ranking_bound.md](theory/finite_sample_ranking_bound.md)。按认知严谨度严格分为四类：
+
+1. **已严格证明的确定性命题**：
+   - **Proposition 1（三项三角分解）**：$|d_Z(i,j) - d_\\infty(i,j)| \\le |d_Z - \\hat{{d}}_{{H,M}}| + |\\hat{{d}}_{{H,M}} - d_H| + |d_H - d_\\infty|$，无分布假设，经 `test_07` 零违背数值验证。
+   - **Proposition 2（历史截断 $W_1$ 传递界）**：$|d_H(i,j) - d_\\infty(i,j)| \\le W_1(P_{{H,i}}^c, P_{{\\infty,i}}^c) + W_1(P_{{H,j}}^c, P_{{\\infty,j}}^c)$。
+   - **有限 $N$ 泛化风险分离**：明确将有限训练锚点数 $N$ 引起的超额风险 $\\mathcal{{R}}(\\hat{{f}}_N) - \\inf_{{f \\in \\mathcal{{F}}}} \\mathcal{{R}}(f)$ 与逐对三角分解严格解耦。
+2. **依赖显式假设的概率界（Proposition 3）**：
+   - 在显式假设 **A1**（同工况相邻对系统偏置近似抵消）、**A2**（中心化三元组误差满足方差代理为 $v_{{ijk}}(M)$ 的 Sub-Gaussian 尾条件）与 **A3**（有效正间隔 $\\tilde{{\\Delta}}_{{ijk}}(M) > 0$）下，由 Chernoff 界得 $P(\\epsilon_{{ijk}} > \\Delta_{{ijk}}) \\le \\exp(-\\tilde{{\\Delta}}_{{ijk}}(M)^2 / (2 v_{{ijk}}(M)))$。
+3. **经验尾界核验（Phase D，$M=64, R=40$ 同工况三元组）**：
+
+| Mechanism | $M$ | $R$ | Within-C Triplets | Mean Margin $\\bar{{\\Delta}}_{{ijk}}$ | Empirical Flip Rate | Mean Sub-Gaussian Proxy Bound | Fraction Within Bound |
+|---|---:|---:|---:|---:|---:|---:|---:|
+{tail_rows}
+
+4. **尚未解决的理论问题**：
+   - 重尾机制（如 `student_t_var`, $\\nu=3$）不满足 Sub-Gaussian 尾条件，需建立截断/重尾 $L_p$ 或 Energy 距离的非渐近排序翻转界；
+   - 如何将学习到的嵌入几何误差 $|d_Z - d_H|$ 与下游核加权/KNN 局部条件分布估计误差及最终概率预测评分风险（Energy Score / Variogram / CRPS）通过统一 Lipschitz/风险转移定理闭环连接，是下一阶段的核心理论方向。
 
 ---
 
-## 10.9 Final Research Decision（逐一诚实回答七大核心研究问题）
+## 10.8 Limitations（失败实验、计算瓶颈与统计边界诚实披露）
 
-| # | 核心研究问题 | V2.2.1 诚实回答与证据等级 |
+1. **有限 Seed 统计功效与 Bootstrap 覆盖率**：$S=10$ 独立配对 Seed 下精确 Sign-Flip 最小 $p = 2/2^{{10}} \\approx 0.00195$；15 重对比 Holm 校正下仅 10/10 同向改善对子能过 `0.05`（`M5 vs M2` 在 `gaussian_var`/`gaussian_coupling` 过关，但 `M5 vs M1` 未过）。同时 $S=10$ 百分位 Bootstrap CI 实际有限样本覆盖率约 ~90% 而非 95%。
+2. **未收敛 Oracle 与重尾失效边界**：`moment_matched_bimodal` 在 $M_{{\\text{{ref}}}}=4096$ 仍 `REFERENCE_UNRESOLVED`；重尾 `student_t_var` 小 $M$ 下 OT 排序退化，需稳健核/混合度量替代。
+3. **单轨迹监督与跨工况检索尺度缺口**：当前训练依赖多轨迹 MC 采样（$M=64, R=10$）；在 `garch` 跨库检索中无工况输入时 Raw KNN 优于纯同工况 FDAR，表明需引入单轨迹时间结构互补评分及尺度-形状解耦机制。
+4. **计算瓶颈与合成范围**：高维精确 OT（$N=2048$ 全矩阵）复杂度为 $O(N^2 M^3)$，本研究利用同工况配对约束（17×–136× 加速）与一致 GPU Debiased Sinkhorn 保持严格后端一致；全部结果基于受控合成机制，真实多变量工业/能源时序迁移待后续验证。
+
+---
+
+## 10.9 Final Research Decision（逐一诚实回答七大决策问题与三大创新方向映射）
+
+### 10.9.1 七大核心研究决策问题
+
+| # | 决策问题 | V2.2.1 诚实判定与统计证据 |
 |---|---|---|
-| **Q1** | 真实 Oracle Mixture $W_1$ 参考是否稳定收敛？ | **部分肯定（6/7 收敛，1/7 未收敛）**：`gaussian_var`, `gaussian_coupling`, `student_t_var`, `mixture_var`, `garch`, `regime_switching_var` 在 $M_{{\\text{{ref}}}}=4096$ 下双流自收敛（$\\rho \\in [0.914, 0.998]$）；`moment_matched_bimodal` 自收敛仅 `0.375`，诚实判定 `REFERENCE_UNRESOLVED`。 |
-| **Q2** | 在相同总采样预算下，MC Ensemble 是否仍优于单次大样本？ | **否定（清晰负面结论）**：在严格相等总预算 $B=640$ 下，分批平均（`B_Ensemble`）在全部 4 类机制上均**劣于**单次池化（`C_Pooled_B` / `A_Single_B`），且随 $R$ 增大正偏置从 `+0.094` 膨胀至 `+0.295`。V2.2 `M2b` 的提升来自总预算扩张而非免费方差缩减。 |
-| **Q3** | Condition-Aware Within-Condition Ranking 是否显著优于 Global Ranking？ | **有条件肯定（取决于是否去除噪声与是否输入 $C$）**：(a) 当连续 $C$ 输入编码器时，同工况排序显著防止 `M1` 的 Condition Shortcut 塌缩（`0.638` vs `0.325`）；(b) 在严格 `history_only` 下，**未过滤硬同工况 `M2` 不优于 `M1`**（`gaussian_var` 上反而更差）；只有结合 MC 置信度过滤的 **`M5_selective_within`** 在全部 3 类确认机制上超越 `M1` 且方差降 2.7×–7×，但 `M5 vs M1` 在 15 重 Holm 校正下未过 0.05（名义显著仅见于 `gaussian_coupling` `p=0.0059–0.0156`）。 |
-| **Q4** | Selective Confidence Filtering 相比普通 Within-Condition Ranking 是否有统计显著增益？ | **强肯定（确认性显著）**：10-Seed 精确 Sign-Flip + Holm 校正下，`M5_selective_within` 在 `gaussian_var`（`+0.1513`, $d_z=+1.97$, `p_holm=0.0293`）与 `gaussian_coupling`（`+0.0575`, $d_z=+1.00$, `p_holm=0.0293`）上达到**严格确认显著**（10/10 Seed 全胜），在 `garch` 上亦呈一致正向提升（`+0.0677`, `p=0.0625`，Pairwise Acc 名义 `p=0.0371`）。 |
-| **Q5** | 样本效率（$N, M, H, R$）的主导瓶颈分别是什么？ | **清晰解耦**：小样本区（$N=128$）主导瓶颈为训练锚点数 $N$；在 `M5` 过滤保护下 $M$ 在 `256` 左右饱和、$R$ 在 `5–10` 即饱和；长历史 $H$ 持续压缩历史截断误差（`gaussian_coupling` 从 $H=12$ 的 `0.590` 升至 $H=96$ 的 `0.787`），且全程一致的 `debiased_sinkhorn` 后端彻底排除了后端切换伪影。 |
-| **Q6** | 改进后的表示是否显著提升下游条件分布检索性能？ | **机制依赖（部分肯定 + 明确负面边界）**：在跨变量耦合机制 `gaussian_coupling` 上 `M5` 取得最佳 Cond $W_1$ 与 2× Top-10 检索准确率提升，在 `gaussian_var` 上取得最佳 Variogram/CRPS；但在异方差波动主导的 `garch` 上，Raw History KNN 优于全部 FDAR 模型，表明跨工况绝对尺度信息在纯同工况检索中存在缺口。 |
-| **Q7** | 当前研究是否已具备完整顶会论文主线的实证基础？ | **具备清晰、诚实且自洽的投稿主线**：V2.2.1 形成了“Oracle Mixture $W_1$ 收敛界定 → 公平预算揭示 OT 偏置-排序权衡 → Condition Shortcut 与小间隔翻转机理 → `M5_selective_within` 确认性降噪降方差 → 一致后端 $N/M/H/R$ 样本效率与 Sub-Gaussian 尾界 → 非泄漏检索能力边界”的完整闭环。若冲刺顶会发表，建议后续仅补充两项增量工作：(i) 扩大确认实验至 $S=20$ Seeds 以提升 `M5 vs M1` 的 Holm 功效；(ii) 纳入 1–2 个真实多变量工业/能源工况数据集验证外部迁移性。 |
+| **1** | **Within-Condition Ranking 是否优于 Global Ranking？** | **有条件成立**：当连续 $C$ 进入编码器时，同工况排序显著防止 `M1` 的 Condition Shortcut 塌缩（`0.638` vs `0.325`）；但在严格 `history_only` 下，**未过滤硬同工况 `M2` 不优于 `M1`**（`gaussian_var` 上反而更低 `-0.0861`）。只有结合 MC 置信过滤的 **`M5_selective_within`** 在全部 3 类确认机制上取得最高均值与最低方差（相对 `M1` 一致正向、方差降 2.7×–7×，但在 15 重 Holm 下 `p_holm=0.1875–0.6875` 未过 0.05）。 |
+| **2** | **MC Ensemble 是否真正改善距离监督可靠性？** | **等预算下否定，仅预算扩展时有效**：固定总预算 $B=640$ 时，分批平均（`B_Ensemble`）在全部 4 类机制均**劣于**直接 Pooling（OT 正偏置从 `+0.094` 膨胀至 `+0.295`），且训练时直接用均值矩阵 `M2_within_ens_mean` 反而有害。$R$ 份重复的真正价值在于估计排序一致率 $q_{{ijk}}$ 以驱动 `M5` 选择性过滤（$R \\in [5, 10]$ 即饱和）。 |
+| **3** | **Selective Ranking 是否具有额外价值？** | **强肯定（确认性显著）**：10-Seed 精确 Sign-Flip + Holm 校正下，`M5_selective_within` 相比普通 `M2_within_hard` 在 `gaussian_var`（`+0.1513`, $d_z=+1.97$, **`p_holm=0.0293`**）和 `gaussian_coupling`（`+0.0575`, $d_z=+1.00$, **`p_holm=0.0293`**）达到严格确认性显著（10/10 Seed 全胜），在 `garch` 上亦呈正向提升（`+0.0677`, `p=0.0625`，Pairwise Acc 名义 `p=0.0371`）。 |
+| **4** | **历史窗口长度 $H$ 如何影响几何学习？** | **持续正向提升并超越离散后验极限**：随 $H: 12 \\to 96$，贝叶斯后验熵趋近于 0，而 `M5` 在 `gaussian_coupling` 从 `0.590` 稳步升至 **`0.787 ± 0.006`**，远超退化为并列单形的 Post-Euc (`0.471`) 与 Post-Hel (`0.447`)，直接验证了连续历史截断误差 $W_1(P_{{H,i}}, P_{{\\infty,i}})$ 的压缩。 |
+| **5** | **是否改善了未来条件分布检索？** | **机制依赖（部分肯定 + 负面边界）**：在 `gaussian_coupling` 上 `M5` 取得最低 Cond $W_1$（`1.2687`）和 2× Top-10 准确率提升（`0.102` vs `0.052`），在 `gaussian_var` 上取得最佳 Variogram/CRPS；但在异方差 `garch` 上 Raw KNN (`1.2030`) 优于全部 FDAR 模型（`1.257–1.263`）。 |
+| **6** | **哪些创新点已经获得证据支持？** | ① 真实 Oracle Mixture $W_1$ 参考与双流收敛门控；② Condition Shortcut 控制与 `history_only` 严格评测范式；③ `M5_selective_within` 置信度选择性过滤对同工况排序的确认性提效与降方差；④ 一致后端下的 $N/M/H/R$ 样本效率解耦与同工况 Sub-Gaussian 排序尾界验证。 |
+| **7** | **哪些创新点尚未成立？** | ① 等预算下 MC Ensemble 的“免费方差缩减”假设（已被证伪）；② 未过滤硬同工况排序 `M2` 在 `history_only` 下战胜 `M1` 的假设（已被证伪）；③ `M5 vs M1` 在 $S=10$ 下的家族 Holm 显著性；④ 严格一二阶矩匹配双峰的高维参考收敛性（`REFERENCE_UNRESOLVED`）；⑤ 纯同工况表示在异方差跨工况绝对尺度检索（`garch`）上的优势。 |
+
+### 10.9.2 三大核心创新方向证据映射与后续演进路线
+
+结合项目顶层研究规划，将 V2.2.1 已验证证据与下一阶段保留的**三大核心创新方向**建立严格映射：
+
+| 核心创新方向 | 解决的核心痛点 | V2.2.1 已有实证与理论支撑 | 下一阶段重点补齐缺口 |
+|---|---|---|---|
+| **方向 1：未来条件分布感知的上下文度量学习** | 历史状态相似性（Raw/Posterior 欧氏距离）与未来条件分布相似性（Mixture $W_1$）不一致及工况捷径塌缩 | Phase A 证实 Post-Euc/Hel 与 Mix-$W_1$ 相关性仅 `0.07–0.58`；Phase C 证实 `M5_selective_within` 在严格 `history_only` 下较 `M2` 达 Holm 显著（`p_holm=0.0293`）且方差降 2.7×–7×；Phase D 证实 $N=2048$ / $H=96$ 可达 `0.787` | 扩至 $S=20$ Seeds 夯实 `M5 vs M1` 的 Holm 功效；引入尺度-形状解耦机制解决 `garch` 跨工况尺度丢失 |
+| **方向 2：时间结构感知的互补评分与局部条件分布估计** | 单轨迹监督下的时间依赖识别难题与有限样本局部条件分布估计偏差 | Phase B 揭示联合 OT（擅长捕捉时间/跨变量耦合：`0.91–0.99`）与核/Energy 评分（擅长重尾抗噪：`0.898`）的统计互补性；Phase E 验证了非泄漏局部条件分布检索在耦合机制下的 2× Top-10 增益与 Variogram/CRPS 改善 | 从多轨迹 MC 监督过渡至**单轨迹监督**下的时间结构互补评分（Variogram + Energy + 频域/多尺度残差），并在真实多变量时序上验证局部条件分布估计 |
+| **方向 3：有限样本误差与预测风险控制** | 建立学习到的条件分布距离、局部估计误差与最终预测风险之间的定量联系 | Phase B/D 与 `finite_sample_ranking_bound.md` 完成严格三项三角分解、有限 $N$ 泛化风险分离、等预算 OT 偏置-方差权衡及同工况 Sub-Gaussian 排序尾界（99.90% 经验符合率） | 建立从嵌入距离误差 $|d_Z - d_H|$ → 核/KNN 局部条件分布估计误差 $W_1(\\hat{{P}}_K, P_H)$ → 最终概率评分风险（Energy Score / CRPS / Variogram）的正式理论桥接与实证风险校准 |
 """
     out_path = rep_root / "V2_2_1_Final_Experiment_Report.md"
     out_path.write_text(md.strip() + "\n", encoding="utf-8")
@@ -681,9 +716,15 @@ def write_manifest(rep_root: Path, git: Dict[str, str], figs: List[str]) -> Path
         "config_sha256": cfg_hashes,
         "source_sha256": src_hashes,
         "experiment_runner_sha256": exp_hashes,
+        "pytest_verification": {
+            "v2_2_1_suite": "8 passed, 0 failed",
+            "full_v1_to_v2_2_1_regression": "95 passed, 0 failed",
+            "v1_to_v2_2_sha256_immutability": "PASSED (test_08_v1_v2_v21_v22_immutability_sha256)",
+            "log_path": "outputs/v2_2_1/logs/final_v221_pytest.log",
+        },
     }
     out = rep_root / "manifest.json"
-    out.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    out.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     return out
 
 

@@ -1,11 +1,11 @@
 {
   "version": "FDG-Net V2.2.1",
   "title": "Condition-Aware Finite-Sample Future Distribution Geometry Learning",
-  "generated_utc": "2026-12-04T04:57:23.266742+00:00",
+  "generated_utc": "2026-12-04T05:59:04.545888+00:00",
   "git": {
     "branch": "v2.2.1-condition-aware-geometry",
-    "head_sha": "453fe8794c524ae580cc302ab823515fca38ef2d",
-    "short_sha": "453fe87"
+    "head_sha": "8e6d820bda2e9e0c5a08635b19cdfbf94bf10d62",
+    "short_sha": "8e6d820"
   },
   "environment": {
     "os": "Linux-6.8.0-60-generic-x86_64-with-glibc2.39",
@@ -133,7 +133,7 @@
     "fdgnet/v2_2_1/training/v221_trainer.py": "c7db2b019e027968fc4217429d353ca45a7559b27599a7bd4f5134d3832cc41c"
   },
   "experiment_runner_sha256": {
-    "experiments/v2_2_1/generate_v221_report.py": "c4657bdfc062b9001f733ad7e44cebf6050ac8eadd2b8602646d641b2d492217",
+    "experiments/v2_2_1/generate_v221_report.py": "8730be06ffead4a2b7ba4f29b1cbf70ee59500a662a580b58458a0d2ca55c6b2",
     "experiments/v2_2_1/run_phase_a.py": "09780c43e67731d51f26471aed5c8ee15c50c14b34209bd77a4a319aabd364cd",
     "experiments/v2_2_1/run_phase_b.py": "c7cf2c3d1ac3e78eb6b4110babc75ff73c398d0a7766f9aa00d3df56bccc21bc",
     "experiments/v2_2_1/run_phase_c.py": "07ef7c6aad597f14bea66db07061a1f84aed20c5c8a27f654ca9a015987af7f1",
@@ -141,7 +141,7 @@
     "experiments/v2_2_1/run_phase_e.py": "4defcb65d562c05d420bddc7ff3342649492d90b4f60b4352d91b38390d6a9eb"
   },
   "pytest_verification": {
-    "v2_2_1_suite": "8 passed, 0 failed (2.22s)",
+    "v2_2_1_suite": "8 passed, 0 failed",
     "full_v1_to_v2_2_1_regression": "95 passed, 0 failed",
     "v1_to_v2_2_sha256_immutability": "PASSED (test_08_v1_v2_v21_v22_immutability_sha256)",
     "log_path": "outputs/v2_2_1/logs/final_v221_pytest.log"
