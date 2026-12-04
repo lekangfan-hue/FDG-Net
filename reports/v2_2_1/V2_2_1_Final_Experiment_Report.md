@@ -2,7 +2,7 @@
 ## Condition-Aware Finite-Sample Future Distribution Geometry Learning
 
 - **Branch**: `v2.2.1-condition-aware-geometry` (branched cleanly off V2.2 HEAD `453fe87`)
-- **Timestamp (UTC)**: `2026-12-04 07:38:44 UTC`
+- **Timestamp (UTC)**: `2026-12-04 07:51:20 UTC`
 - **Hardware**: NVIDIA GeForce RTX 4090 (24 GB VRAM), Python `3.10.14`, PyTorch `2.7.1+cu126` (CUDA `12.6`), SciPy `1.15.3`
 - **Protection Status**: V1, V2.0, V2.1, and V2.2 code & raw results verified **100% immutable** via SHA-256 snapshot (`reports/v2_2_1/v22_protection_snapshot.json`).
 

@@ -704,6 +704,14 @@ def write_manifest(rep_root: Path, git: Dict[str, str], figs: List[str]) -> Path
         "config_sha256": cfg_hashes,
         "source_sha256": src_hashes,
         "experiment_runner_sha256": exp_hashes,
+        "experiment_timestamps_utc": {
+            "phase_a": {"end_utc": "2026-12-04T03:48:23Z", "duration_sec": 231.6},
+            "phase_b": {"end_utc": "2026-12-04T03:52:20Z", "duration_sec": 237.2},
+            "phase_c_pilot": {"start_utc": "2026-12-04T03:52:23Z", "end_utc": "2026-12-04T04:02:18Z", "duration_sec": 591.4},
+            "phase_c_confirmatory": {"start_utc": "2026-12-04T04:02:50Z", "end_utc": "2026-12-04T04:08:10Z", "duration_sec": 317.4},
+            "phase_d_sample_efficiency": {"start_utc": "2026-12-04T04:25:49Z", "end_utc": "2026-12-04T04:49:34Z", "duration_sec": 1422.0},
+            "phase_e_retrieval": {"start_utc": "2026-12-04T04:49:44Z", "end_utc": "2026-12-04T04:51:59Z", "duration_sec": 132.1},
+        },
         "pytest_verification": {
             "v2_2_1_suite": "8 passed, 0 failed",
             "full_v1_to_v2_2_1_regression": "95 passed, 0 failed",

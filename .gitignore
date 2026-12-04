@@ -30,4 +30,5 @@ outputs/v2_2/phase_4/baselines/
 **/*.pt
 **/*.pth
 **/*.npz
+!reports/v2_2_1/phase_a/oracle_distance_matrix.npz
 **/*.npy
