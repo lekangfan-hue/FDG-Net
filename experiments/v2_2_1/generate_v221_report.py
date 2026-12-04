@@ -628,9 +628,7 @@ def build_final_report(rep_root: Path, git: Dict[str, str], figs: List[str]) -> 
 
 ---
 
-## 10.9 Final Research Decision（逐一诚实回答七大决策问题与三大创新方向映射）
-
-### 10.9.1 七大核心研究决策问题
+## 10.9 Final Research Decision
 
 | # | 决策问题 | V2.2.1 诚实判定与统计证据 |
 |---|---|---|
@@ -641,16 +639,6 @@ def build_final_report(rep_root: Path, git: Dict[str, str], figs: List[str]) -> 
 | **5** | **是否改善了未来条件分布检索？** | **机制依赖（部分肯定 + 负面边界）**：在 `gaussian_coupling` 上 `M5` 取得最低 Cond $W_1$（`1.2687`）和 2× Top-10 准确率提升（`0.102` vs `0.052`），在 `gaussian_var` 上取得最佳 Variogram/CRPS；但在异方差 `garch` 上 Raw KNN (`1.2030`) 优于全部 FDAR 模型（`1.257–1.263`）。 |
 | **6** | **哪些创新点已经获得证据支持？** | ① 真实 Oracle Mixture $W_1$ 参考与双流收敛门控；② Condition Shortcut 控制与 `history_only` 严格评测范式；③ `M5_selective_within` 置信度选择性过滤对同工况排序的确认性提效与降方差；④ 一致后端下的 $N/M/H/R$ 样本效率解耦与同工况 Sub-Gaussian 排序尾界验证。 |
 | **7** | **哪些创新点尚未成立？** | ① 等预算下 MC Ensemble 的“免费方差缩减”假设（已被证伪）；② 未过滤硬同工况排序 `M2` 在 `history_only` 下战胜 `M1` 的假设（已被证伪）；③ `M5 vs M1` 在 $S=10$ 下的家族 Holm 显著性；④ 严格一二阶矩匹配双峰的高维参考收敛性（`REFERENCE_UNRESOLVED`）；⑤ 纯同工况表示在异方差跨工况绝对尺度检索（`garch`）上的优势。 |
-
-### 10.9.2 三大核心创新方向证据映射与后续演进路线
-
-结合项目顶层研究规划，将 V2.2.1 已验证证据与下一阶段保留的**三大核心创新方向**建立严格映射：
-
-| 核心创新方向 | 解决的核心痛点 | V2.2.1 已有实证与理论支撑 | 下一阶段重点补齐缺口 |
-|---|---|---|---|
-| **方向 1：未来条件分布感知的上下文度量学习** | 历史状态相似性（Raw/Posterior 欧氏距离）与未来条件分布相似性（Mixture $W_1$）不一致及工况捷径塌缩 | Phase A 证实 Post-Euc/Hel 与 Mix-$W_1$ 相关性仅 `0.07–0.58`；Phase C 证实 `M5_selective_within` 在严格 `history_only` 下较 `M2` 达 Holm 显著（`p_holm=0.0293`）且方差降 2.7×–7×；Phase D 证实 $N=2048$ / $H=96$ 可达 `0.787` | 扩至 $S=20$ Seeds 夯实 `M5 vs M1` 的 Holm 功效；引入尺度-形状解耦机制解决 `garch` 跨工况尺度丢失 |
-| **方向 2：时间结构感知的互补评分与局部条件分布估计** | 单轨迹监督下的时间依赖识别难题与有限样本局部条件分布估计偏差 | Phase B 揭示联合 OT（擅长捕捉时间/跨变量耦合：`0.91–0.99`）与核/Energy 评分（擅长重尾抗噪：`0.898`）的统计互补性；Phase E 验证了非泄漏局部条件分布检索在耦合机制下的 2× Top-10 增益与 Variogram/CRPS 改善 | 从多轨迹 MC 监督过渡至**单轨迹监督**下的时间结构互补评分（Variogram + Energy + 频域/多尺度残差），并在真实多变量时序上验证局部条件分布估计 |
-| **方向 3：有限样本误差与预测风险控制** | 建立学习到的条件分布距离、局部估计误差与最终预测风险之间的定量联系 | Phase B/D 与 `finite_sample_ranking_bound.md` 完成严格三项三角分解、有限 $N$ 泛化风险分离、等预算 OT 偏置-方差权衡及同工况 Sub-Gaussian 排序尾界（99.90% 经验符合率） | 建立从嵌入距离误差 $|d_Z - d_H|$ → 核/KNN 局部条件分布估计误差 $W_1(\\hat{{P}}_K, P_H)$ → 最终概率评分风险（Energy Score / CRPS / Variogram）的正式理论桥接与实证风险校准 |
 """
     out_path = rep_root / "V2_2_1_Final_Experiment_Report.md"
     out_path.write_text(md.strip() + "\n", encoding="utf-8")
