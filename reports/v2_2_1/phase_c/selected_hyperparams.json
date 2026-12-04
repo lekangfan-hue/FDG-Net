@@ -1,0 +1,18 @@
+{
+  "gaussian_var": {
+    "lambda_cross": 0.1,
+    "selective_tau": 0.9
+  },
+  "gaussian_coupling": {
+    "lambda_cross": 0.1,
+    "selective_tau": 0.7
+  },
+  "regime_switching_var": {
+    "lambda_cross": 0.1,
+    "selective_tau": 0.9
+  },
+  "garch": {
+    "lambda_cross": 1.0,
+    "selective_tau": 0.9
+  }
+}

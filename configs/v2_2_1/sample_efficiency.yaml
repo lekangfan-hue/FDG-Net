@@ -1,0 +1,63 @@
+# Phase D: Finite-Sample Efficiency (N, M, H, R) & Fixed History Identifiability
+# Rule #8: STRICTLY uses the EXACT SAME distance backend (debiased_sinkhorn) across ALL N, M, H, R sweeps!
+project:
+  device: cuda
+
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+seeds: [42, 102, 202]
+dependency_mode: joint
+input_mode: history_only
+distance_backend: debiased_sinkhorn
+sinkhorn_reg: 0.05
+
+# Single-factor sweeps around baseline (N=256, M=64, H=48, R=10) + representative 2-factor (N x M)
+base:
+  N: 256
+  M: 64
+  H: 48
+  R: 10
+anchors_per_group: 16
+n_val_groups: 6
+n_test_groups: 8
+mc_test_ref: 256
+
+sweeps:
+  N_values: [128, 256, 512, 1024, 2048]
+  M_values: [64, 128, 256, 512, 1024]
+  H_values: [12, 24, 48, 96]
+  R_values: [1, 2, 5, 10, 20, 40]
+
+# Key 2-factor representative grid (N x M)
+two_factor_nm:
+  - [128, 64]
+  - [128, 256]
+  - [512, 64]
+  - [512, 256]
+
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 4
+  patch_stride: 2
+  dropout: 0.1
+
+training:
+  groups_per_batch: 4
+  epochs: 30
+  lr: 1.0e-3
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 7
+
+loss:
+  lambda_token: 1.0
+  lambda_rank: 1.0
+  margin: 0.15
+  min_gap: 0.05
+  triplets_per_batch: 256
+  softplus_scale: 4.0
+  normalize_scales: true

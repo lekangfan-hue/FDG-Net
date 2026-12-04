@@ -1,0 +1,29 @@
+# Phase B: Finite-Sample Distance Reliability & Fair-Budget MC Ensemble Audit
+seed: 42
+dependency_mode: joint
+top_k: 5
+
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+  - student_t_var
+  - mixture_var
+  - garch
+  - regime_switching_var
+  - moment_matched_bimodal
+
+mc_sample_sizes: [64, 128, 256, 512, 1024]
+exact_w1_max_m: 512
+n_repetitions: 12
+sinkhorn_reg: 0.05
+sliced_w1_projections: 128
+
+# Fair-budget MC Ensemble experiment (exact integer B/R for all R in {1, 2, 5, 10, 20, 40}!)
+fair_budget_total_B: 640
+fair_budget_R_values: [1, 2, 5, 10, 20, 40]
+fair_budget_mechanisms: [gaussian_var, gaussian_coupling, student_t_var, garch]
+fair_budget_trials: 10
+
+# Separately labeled Budget-Expansion experiment (fixed batch M_0=64, total budget = R * 64)
+expansion_batch_M0: 64
+expansion_R_values: [1, 2, 5, 10, 20, 40]

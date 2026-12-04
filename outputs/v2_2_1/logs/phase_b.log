@@ -1,0 +1,13 @@
+[Phase B] Multi-metric M-sweep & Fair-Budget MC Ensemble on cuda...
+  [Part 1 | gaussian_var] done (15.7s)
+  [Part 1 | gaussian_coupling] done (31.2s)
+  [Part 1 | student_t_var] done (47.1s)
+  [Part 1 | mixture_var] done (65.6s)
+  [Part 1 | garch] done (83.5s)
+  [Part 1 | regime_switching_var] done (100.3s)
+  [Part 1 | moment_matched_bimodal] done (117.8s)
+  [Part 2 | Fair Budget gaussian_var] done (140.8s)
+  [Part 2 | Fair Budget gaussian_coupling] done (164.0s)
+  [Part 2 | Fair Budget student_t_var] done (190.8s)
+  [Part 2 | Fair Budget garch] done (237.2s)
+[Phase B] Complete in 237.2s! Saved in /home/xyl001/zjy_work/FDG-Net/reports/v2_2_1/phase_b

@@ -1,0 +1,20 @@
+# Phase A: True Oracle Posterior-Mixture W1 Reference & Self-Convergence Verification
+seed: 42
+dependency_mode: joint
+n_anchors_per_state: 6  # 18 fixed within-condition anchors => 153 anchor pairs per mechanism
+top_k: 5
+
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+  - student_t_var
+  - mixture_var
+  - garch
+  - regime_switching_var
+  - moment_matched_bimodal
+
+m_ref_levels: [512, 1024, 2048, 4096]
+exact_max_m: 512
+sinkhorn_reg: 0.05
+convergence_spearman_threshold: 0.92
+convergence_rel_err_threshold: 0.08

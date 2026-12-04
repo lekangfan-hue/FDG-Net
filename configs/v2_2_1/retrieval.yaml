@@ -1,0 +1,45 @@
+# Phase E: Non-Leakage Future Conditional Distribution Retrieval (K in {5, 10, 20})
+project:
+  device: cuda
+
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+  - garch
+seeds: [42, 102, 202]
+dependency_mode: joint
+input_mode: history_only
+k_values: [5, 10, 20]
+weighting: distance
+
+# Matches Phase C confirmatory dataset so trained M1, M2, M5 checkpoints are directly reused!
+dataset:
+  history_length: 48
+  prediction_length: 24
+  n_train_groups: 20
+  n_val_groups: 6
+  n_test_groups: 8
+  anchors_per_group: 12
+  mc_per_rep: 64
+  n_reps: 10
+  mc_test_ref: 256
+  distance_backend: debiased_sinkhorn
+  sinkhorn_reg: 0.05
+
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 8
+  patch_stride: 4
+  dropout: 0.1
+
+training:
+  batch_size: 64
+  epochs: 35
+  lr: 1.0e-3
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 7
+  ssl_temperature: 0.2

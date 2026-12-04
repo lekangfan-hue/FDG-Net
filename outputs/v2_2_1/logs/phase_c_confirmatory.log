@@ -1,0 +1,17 @@
+[Phase C | CONFIRMATORY] Running 10 Independent Paired Seeds across M1-M5...
+  [gaussian_var | M1_global_hard] Within-C rho = 0.3662 ± 0.1131 [0.296, 0.431] | Kendall=0.253 | PwAcc=0.635 | LW1@3=1.1616
+  [gaussian_var | M2_within_hard] Within-C rho = 0.2801 ± 0.0915 [0.225, 0.331] | Kendall=0.192 | PwAcc=0.602 | LW1@3=1.1626
+  [gaussian_var | M3_cross_hard] Within-C rho = 0.4152 ± 0.0680 [0.374, 0.452] | Kendall=0.289 | PwAcc=0.650 | LW1@3=1.1598
+  [gaussian_var | M4_hybrid] Within-C rho = 0.3269 ± 0.1073 [0.261, 0.389] | Kendall=0.225 | PwAcc=0.616 | LW1@3=1.1619
+  [gaussian_var | M5_selective_within] Within-C rho = 0.4314 ± 0.0417 [0.406, 0.454] | Kendall=0.297 | PwAcc=0.659 | LW1@3=1.1599
+  [gaussian_coupling | M1_global_hard] Within-C rho = 0.5605 ± 0.2516 [0.393, 0.663] | Kendall=0.403 | PwAcc=0.702 | LW1@3=1.1509
+  [gaussian_coupling | M2_within_hard] Within-C rho = 0.6243 ± 0.0755 [0.579, 0.666] | Kendall=0.447 | PwAcc=0.729 | LW1@3=1.1476
+  [gaussian_coupling | M3_cross_hard] Within-C rho = 0.6229 ± 0.0742 [0.578, 0.666] | Kendall=0.443 | PwAcc=0.728 | LW1@3=1.1455
+  [gaussian_coupling | M4_hybrid] Within-C rho = 0.6426 ± 0.0609 [0.604, 0.675] | Kendall=0.462 | PwAcc=0.733 | LW1@3=1.1454
+  [gaussian_coupling | M5_selective_within] Within-C rho = 0.6819 ± 0.0359 [0.661, 0.702] | Kendall=0.495 | PwAcc=0.753 | LW1@3=1.1449
+  [garch | M1_global_hard] Within-C rho = 0.2285 ± 0.0973 [0.168, 0.283] | Kendall=0.154 | PwAcc=0.560 | LW1@3=1.1596
+  [garch | M2_within_hard] Within-C rho = 0.2239 ± 0.0965 [0.170, 0.283] | Kendall=0.151 | PwAcc=0.560 | LW1@3=1.1594
+  [garch | M3_cross_hard] Within-C rho = 0.2650 ± 0.0995 [0.206, 0.324] | Kendall=0.178 | PwAcc=0.575 | LW1@3=1.1586
+  [garch | M4_hybrid] Within-C rho = 0.2419 ± 0.1745 [0.139, 0.347] | Kendall=0.165 | PwAcc=0.583 | LW1@3=1.1593
+  [garch | M5_selective_within] Within-C rho = 0.2915 ± 0.0828 [0.243, 0.340] | Kendall=0.197 | PwAcc=0.583 | LW1@3=1.1576
+[Phase C | CONFIRMATORY] Complete in 317.4s! Reports saved in /home/xyl001/zjy_work/FDG-Net/reports/v2_2_1/phase_c
