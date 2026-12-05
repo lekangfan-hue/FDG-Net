@@ -1,2 +1,5 @@
 runs/
 smoke/
+!budget_allocation/shards/**/*.npz
+!confirmatory/shards/**/*.npz
+!retrieval_diagnosis/evidence/*.npz
