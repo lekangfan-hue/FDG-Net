@@ -1,0 +1,166 @@
+{
+  "git_commit": "54418a92be7acdaf9d392f7731b0d00cc8cbce38",
+  "git_branch": "paper-mc-pos",
+  "source_fingerprint": "afa26b3bb77c92f4fba4",
+  "config": {
+    "method": {
+      "task_mode": "condition_aware",
+      "mechanisms": [
+        "gaussian_var",
+        "gaussian_coupling",
+        "student_t_var",
+        "garch"
+      ],
+      "dataset": {
+        "history_length": 48,
+        "prediction_length": 24,
+        "train_groups": 8,
+        "validation_groups": 3,
+        "test_groups": 4,
+        "anchors_per_group": 9,
+        "descriptor_draws": 64,
+        "validation_draws": 320
+      },
+      "model": {
+        "hidden_dim": 128,
+        "num_heads": 4,
+        "num_layers": 2,
+        "patch_size": 4,
+        "patch_stride": 2,
+        "dropout": 0.1
+      },
+      "training": {
+        "epochs": 12,
+        "groups_per_batch": 4,
+        "triplets_per_batch": 192,
+        "lr": 0.001,
+        "min_lr": 1e-05,
+        "weight_decay": 0.0001,
+        "grad_clip": 1.0
+      },
+      "reference": {
+        "draws": 4096,
+        "min_rho": 0.95,
+        "max_relative_error": 0.05
+      },
+      "ordinal": {
+        "tau_grid": [
+          0.6,
+          1.2,
+          3.4
+        ],
+        "smoothing_grid": [
+          0.05,
+          0.1,
+          0.2
+        ],
+        "gamma": 0.5,
+        "delta": 0.2,
+        "pilot_seeds": [
+          11001,
+          11002
+        ],
+        "pilot_train_seed": 21001
+      }
+    },
+    "budget": {
+      "data_seeds": [
+        11101,
+        11102
+      ],
+      "train_seeds": [
+        21101
+      ],
+      "same_m_reference_repeats": 128,
+      "minimum_validation_gain": 0.01,
+      "default": [
+        16,
+        40
+      ],
+      "axes": {
+        "fixed_B640": [
+          [
+            4,
+            160
+          ],
+          [
+            8,
+            80
+          ],
+          [
+            16,
+            40
+          ],
+          [
+            32,
+            20
+          ]
+        ],
+        "fixed_M40": [
+          [
+            4,
+            40
+          ],
+          [
+            8,
+            40
+          ],
+          [
+            16,
+            40
+          ],
+          [
+            32,
+            40
+          ],
+          [
+            64,
+            40
+          ]
+        ],
+        "fixed_R16": [
+          [
+            16,
+            20
+          ],
+          [
+            16,
+            40
+          ],
+          [
+            16,
+            80
+          ],
+          [
+            16,
+            160
+          ]
+        ]
+      }
+    }
+  },
+  "start_utc": "2026-12-05T14:01:48.318770+00:00",
+  "end_utc": "2026-12-05T14:04:16.212181+00:00",
+  "duration_seconds": 147.88944540708326,
+  "environment": {
+    "python": "3.10.14",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126",
+    "platform": "Linux-6.8.0-60-generic-x86_64-with-glibc2.39",
+    "device": "cuda:1",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_peak_allocated_bytes": 1026055680,
+    "visible_devices": null
+  },
+  "runs": 176,
+  "panel_count": 8,
+  "reference_panels_passed": 8,
+  "selection": {
+    "R": 16,
+    "M": 40,
+    "B": 640,
+    "rule": "frozen fallback",
+    "best_validation_margin_vs_any_alternative": 0.01668738746463172
+  },
+  "status": "completed"
+}

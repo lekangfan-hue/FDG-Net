@@ -1,0 +1,10 @@
+{
+  "fingerprint": "afa26b3bb77c92f4fba4",
+  "parameters": {
+    "tau": 0.6,
+    "epsilon": 0.2,
+    "gamma": 0.5,
+    "delta": 0.2
+  },
+  "test_split_created": false
+}

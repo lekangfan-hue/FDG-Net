@@ -1,0 +1,16 @@
+[retrieval] historical_e5 gaussian_var/condition_aware/651
+[retrieval] historical_e5 gaussian_var/history_only/651
+[retrieval] mc_pos_confirmation gaussian_var/condition_aware/11201
+[retrieval] mc_pos_confirmation gaussian_var/condition_aware/11202
+[retrieval] historical_e5 gaussian_coupling/condition_aware/651
+[retrieval] historical_e5 gaussian_coupling/history_only/651
+[retrieval] mc_pos_confirmation gaussian_coupling/condition_aware/11201
+[retrieval] mc_pos_confirmation gaussian_coupling/condition_aware/11202
+[retrieval] historical_e5 student_t_var/condition_aware/651
+[retrieval] historical_e5 student_t_var/history_only/651
+[retrieval] mc_pos_confirmation student_t_var/condition_aware/11201
+[retrieval] mc_pos_confirmation student_t_var/condition_aware/11202
+[retrieval] historical_e5 garch/condition_aware/651
+[retrieval] historical_e5 garch/history_only/651
+[retrieval] mc_pos_confirmation garch/condition_aware/11201
+[retrieval] mc_pos_confirmation garch/condition_aware/11202

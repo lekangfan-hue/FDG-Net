@@ -1,0 +1,9 @@
+data_seeds: [11101, 11102]
+train_seeds: [21101]
+same_m_reference_repeats: 128
+minimum_validation_gain: 0.01
+default: [16, 40]
+axes:
+  fixed_B640: [[4, 160], [8, 80], [16, 40], [32, 20]]
+  fixed_M40: [[4, 40], [8, 40], [16, 40], [32, 40], [64, 40]]
+  fixed_R16: [[16, 20], [16, 40], [16, 80], [16, 160]]

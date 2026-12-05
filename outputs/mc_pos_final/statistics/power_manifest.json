@@ -1,0 +1,84 @@
+{
+  "git_commit": "54418a92be7acdaf9d392f7731b0d00cc8cbce38",
+  "git_branch": "paper-mc-pos",
+  "source_fingerprint": "4399aeadc11b65c998a7",
+  "config": {
+    "task_mode": "condition_aware",
+    "mechanisms": [
+      "gaussian_var",
+      "gaussian_coupling",
+      "student_t_var",
+      "garch"
+    ],
+    "dataset": {
+      "history_length": 48,
+      "prediction_length": 24,
+      "train_groups": 8,
+      "validation_groups": 3,
+      "test_groups": 4,
+      "anchors_per_group": 9,
+      "descriptor_draws": 64,
+      "validation_draws": 320
+    },
+    "model": {
+      "hidden_dim": 128,
+      "num_heads": 4,
+      "num_layers": 2,
+      "patch_size": 4,
+      "patch_stride": 2,
+      "dropout": 0.1
+    },
+    "training": {
+      "epochs": 12,
+      "groups_per_batch": 4,
+      "triplets_per_batch": 192,
+      "lr": 0.001,
+      "min_lr": 1e-05,
+      "weight_decay": 0.0001,
+      "grad_clip": 1.0
+    },
+    "reference": {
+      "draws": 4096,
+      "min_rho": 0.95,
+      "max_relative_error": 0.05
+    },
+    "ordinal": {
+      "tau_grid": [
+        0.6,
+        1.2,
+        3.4
+      ],
+      "smoothing_grid": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "gamma": 0.5,
+      "delta": 0.2,
+      "pilot_seeds": [
+        11001,
+        11002
+      ],
+      "pilot_train_seed": 21001
+    }
+  },
+  "start_utc": "2026-12-05T14:03:31.118978+00:00",
+  "end_utc": "2026-12-05T14:03:31.158264+00:00",
+  "duration_seconds": 0.036016574944369495,
+  "environment": {
+    "python": "3.10.14",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126",
+    "platform": "Linux-6.8.0-60-generic-x86_64-with-glibc2.39",
+    "device": "cpu",
+    "gpu": null,
+    "cuda_peak_allocated_bytes": null,
+    "visible_devices": null
+  },
+  "historical_cluster_sd": 0.007881877141851196,
+  "historical_data_seeds": 5,
+  "planned_seeds": 20,
+  "minimum_initial_seeds": 10,
+  "assumptions": "Normal paired cluster effects; scenarios do not give exact-test power",
+  "status": "completed"
+}

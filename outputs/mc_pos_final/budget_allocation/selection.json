@@ -1,0 +1,16 @@
+{
+  "allocation": {
+    "R": 16,
+    "M": 40,
+    "B": 640,
+    "rule": "frozen fallback",
+    "best_validation_margin_vs_any_alternative": 0.01668738746463172
+  },
+  "parameters": {
+    "tau": 0.6,
+    "epsilon": 0.2,
+    "gamma": 0.5,
+    "delta": 0.2
+  },
+  "source": "validation_only"
+}

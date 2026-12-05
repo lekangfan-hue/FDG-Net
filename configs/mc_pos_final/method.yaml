@@ -1,0 +1,37 @@
+task_mode: condition_aware
+mechanisms: [gaussian_var, gaussian_coupling, student_t_var, garch]
+dataset:
+  history_length: 48
+  prediction_length: 24
+  train_groups: 8
+  validation_groups: 3
+  test_groups: 4
+  anchors_per_group: 9
+  descriptor_draws: 64
+  validation_draws: 320
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 4
+  patch_stride: 2
+  dropout: 0.1
+training:
+  epochs: 12
+  groups_per_batch: 4
+  triplets_per_batch: 192
+  lr: 0.001
+  min_lr: 0.00001
+  weight_decay: 0.0001
+  grad_clip: 1.0
+reference:
+  draws: 4096
+  min_rho: 0.95
+  max_relative_error: 0.05
+ordinal:
+  tau_grid: [0.6, 1.2, 3.4]
+  smoothing_grid: [0.05, 0.10, 0.20]
+  gamma: 0.5
+  delta: 0.20
+  pilot_seeds: [11001, 11002]
+  pilot_train_seed: 21001

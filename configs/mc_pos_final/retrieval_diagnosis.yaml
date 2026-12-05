@@ -1,0 +1,12 @@
+historical_data_seed: 651
+historical_train_seed: 4501
+current_data_seeds: [11201, 11202]
+current_train_seed: 21201
+historical_modes: [condition_aware, history_only]
+current_methods: [hard, majority, smoothing, mc_pos, ucogl, fdar]
+K: [3, 5, 10]
+cross_energy_draws: 256
+w1_draws: 64
+metric_comparison_library_size: 48
+metric_comparison_query_size: 24
+sample_seed: 41001

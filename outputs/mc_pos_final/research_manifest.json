@@ -1,0 +1,56 @@
+{
+  "git_commit": "54418a92be7acdaf9d392f7731b0d00cc8cbce38",
+  "branch": "paper-mc-pos",
+  "recorded_utc": "2026-12-05T14:19:19.063924+00:00",
+  "conclusion": "B",
+  "completed": [
+    "historical_audit",
+    "methods",
+    "budget",
+    "confirmation",
+    "retrieval",
+    "theory"
+  ],
+  "confirmation_status": "complete",
+  "budget_training_runs": 176,
+  "confirmation_training_runs": 2160,
+  "shared_data_seeds": 20,
+  "retrieval_records": {
+    "retrieval_geometry_diagnosis": 240,
+    "neighborhood_analysis": 240,
+    "retrieval_metric_comparison": 240,
+    "embedding_diagnostics": 80
+  },
+  "resources": {
+    "budget_stage_seconds": 147.88944540708326,
+    "confirmatory_model_training_seconds": 552.5182766054058,
+    "confirmatory_sum_logged_panel_seconds": 758.6,
+    "retrieval_stage_seconds": 40.6023434959352,
+    "confirmatory_cuda_peak_allocated_bytes": 1026019328,
+    "confirmatory_gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "source_sha256": {
+    "configs/mc_pos_final/budget_allocation.yaml": "a51046c0f0e584582fd5a304c8d54a1f5738b211e72e5e78e59f8b7570e8cb74",
+    "configs/mc_pos_final/confirmatory.yaml": "67548f5dfe79cb9f1dc21b496147b1214f211160bcb3f32208b219f4f0355461",
+    "configs/mc_pos_final/method.yaml": "782260c61dc45aecdc85c51b16d3b0c613c10074fa004c7cd10ac64893d1b65a",
+    "configs/mc_pos_final/retrieval_diagnosis.yaml": "8d098649fcb55bda52e9c833fd79d3483394746edda9a29212504d4ad781782e",
+    "experiments/mc_pos_final/common.py": "4fbf51e0d7a0c4e37dbaf5a958d5a98e07904688932ee419a2ea310c51148f1f",
+    "experiments/mc_pos_final/finalize.py": "2ff854836c128ff60b92584b0e6bd8e356ff1e1e98abb3ceb158f5465dbebc61",
+    "experiments/mc_pos_final/run_all.py": "bb21d91dc7379531799b28dc58fe8504f8caba99cd3734a951d0aa3a99041e41",
+    "experiments/mc_pos_final/run_budget_allocation.py": "2bd4dc5ea475e4f3e160f3e83c695642b12020b5d763183bd31278f7f6c34c68",
+    "experiments/mc_pos_final/run_confirmatory.py": "7b8b16b271e4c8ec772694095f1dfff5b84168bb99b3bc1e76f243d75cd58581",
+    "experiments/mc_pos_final/run_power_analysis.py": "99a548dea181d6582df25a5cd9eca9c7d29c2641e6113deeb72c0428caba101e",
+    "experiments/mc_pos_final/run_retrieval_diagnosis.py": "e21133a548cc8bb260ca6898c0f6e4b03333133aa606897f14496d37ec3b1b7b",
+    "experiments/mc_pos_final/stats.py": "6a34fb8c8ce8a6955148e39eee449ceeb6180606eadf7a7832326dd268ba6a3b",
+    "fdgnet/mc_pos/__init__.py": "d19095fa6a33a8036e43882878340b085ed9f84bca33e9b65ceed9002c05284a",
+    "fdgnet/mc_pos/calibration.py": "4d5058807d2484033385f9ace284ac0e0872637a397a6ab76907417e220645ec",
+    "fdgnet/mc_pos/distances.py": "8e79ed64add04c47b3946c7ba71d4fb16dc31584418cdb6c241b952b3f951fe6",
+    "fdgnet/mc_pos/evaluation.py": "919c4b7c9f611c534dbd879cee27cfca8dc4c75c8f6ef393787bbff75a0e0f30",
+    "fdgnet/mc_pos/losses.py": "37b8c1946e4313c68f2d15867e6df791c801d6d18bab3419d5b9142f8e63ec99",
+    "fdgnet/mc_pos/mc_sampling.py": "1596dcde5fc1a90107a78ba058609dde856509aa55115aac188063fb72449c23",
+    "fdgnet/mc_pos/soft_ordinal.py": "367b99e655c29b693cccc4ebd1956f28bb0e709ecd2945a0d60599316c115606",
+    "fdgnet/mc_pos/trainer.py": "9b87b5d6d2eacf8b831b8644e7ee84143a50f36e875d7ab85cab60523418a475",
+    "tests/mc_pos/test_mc_pos.py": "9baccf878467fb494554d0e9b93571d5bbf22a6a57a17578e3b19f52a60d9913"
+  },
+  "history_protected": true
+}

@@ -1,0 +1,8 @@
+[budget] gaussian_var/11101, 22 runs, 12.6s
+[budget] gaussian_var/11102, 22 runs, 12.4s
+[budget] gaussian_coupling/11101, 22 runs, 12.8s
+[budget] gaussian_coupling/11102, 22 runs, 13.0s
+[budget] student_t_var/11101, 22 runs, 16.0s
+[budget] student_t_var/11102, 22 runs, 16.3s
+[budget] garch/11101, 22 runs, 15.1s
+[budget] garch/11102, 22 runs, 14.6s

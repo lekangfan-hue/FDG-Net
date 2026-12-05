@@ -1,0 +1,8 @@
+data_seeds: [11201, 11202, 11203, 11204, 11205, 11206, 11207, 11208, 11209, 11210, 11211, 11212, 11213, 11214, 11215, 11216, 11217, 11218, 11219, 11220]
+train_seeds: [21201, 21202, 21203]
+methods: [m1, m2, hard, majority, smoothing, gap, mc_pos, ucogl, fdar]
+primary_metric: within_spearman
+alpha: 0.05
+bootstrap_replicates: 5000
+bootstrap_seed: 31001
+minimum_new_seeds: 10
