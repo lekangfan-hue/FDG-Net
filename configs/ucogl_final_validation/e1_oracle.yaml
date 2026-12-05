@@ -1,0 +1,33 @@
+# E1: Oracle Identifiability & Strict Final-Budget Convergence Verification
+project:
+  device: cuda
+
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+  - student_t_var
+  - mixture_var
+  - garch
+  - regime_switching_var
+
+task_modes:
+  - history_only
+  - condition_aware
+
+primary_metric: trajectory_energy
+control_metrics:
+  - exact_w1_lsa
+  - debiased_sinkhorn
+  - sliced_w1
+  - rbf_mmd
+
+traj_alphas: [1.0, 0.5, 0.25]
+history_length: 48
+prediction_length: 24
+n_anchors: 18
+m_ref_levels: [512, 1024, 2048, 4096]
+exact_w1_max_m: 512
+convergence_spearman_min: 0.95
+convergence_rel_err_max: 0.05
+top_k: 5
+seed: 701

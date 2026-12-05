@@ -1,0 +1,11 @@
+# Independent revalidation after the v1 stream-offset audit. Frozen before these seeds are evaluated.
+mechanisms: [gaussian_var, gaussian_coupling, student_t_var, garch]
+task_mode: condition_aware
+data_seeds: [601, 602, 603, 604, 605]
+train_seeds: [4001, 4002, 4003, 4004, 4005]
+methods: [M1_global_hard, M2_within_hard, A1_hard_bce, A1_repeat_hard_bce, A2_soft_bce, A3_weighted_hard, A4_weighted_soft_emp, A5_selective_thresh, UCOGL, M2_within_hard_ensemble]
+dataset:
+  rng_scheme: partitioned_v2
+loss:
+  normalize_scales: false
+  normalize_rank_weights: false

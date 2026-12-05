@@ -1,0 +1,5 @@
+data_seeds: [701, 702, 703, 704, 705]
+train_seeds: [4701, 4702, 4703]
+training_A: [6, 12, 24]
+evaluation_A: 12
+reference_scale_training_A: 12

@@ -1,0 +1,9 @@
+# Separate downstream data and training seeds, frozen before running this suite.
+data_seeds: [651, 652, 653, 654, 655]
+train_seeds: [4501, 4502, 4503]
+reuse_e3_embeddings: false
+dataset:
+  rng_scheme: partitioned_v2
+loss:
+  normalize_scales: false
+  normalize_rank_weights: false

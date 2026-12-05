@@ -1,0 +1,77 @@
+{
+  "experiment": "E1_Oracle_Identifiability_and_Metric_Freeze",
+  "status": "completed",
+  "base_git_commit": "0f24f0aa0923085d70fbb80ab1aa97dd20896436",
+  "configuration_sha256": "62b91317f889d915c52fe76254997f8af45b7420026a09ec8d2d059cea996d22",
+  "configuration": {
+    "project": {
+      "device": "cuda"
+    },
+    "mechanisms": [
+      "gaussian_var",
+      "gaussian_coupling",
+      "student_t_var",
+      "mixture_var",
+      "garch",
+      "regime_switching_var"
+    ],
+    "task_modes": [
+      "history_only",
+      "condition_aware"
+    ],
+    "primary_metric": "trajectory_energy",
+    "control_metrics": [
+      "exact_w1_lsa",
+      "debiased_sinkhorn",
+      "sliced_w1",
+      "rbf_mmd"
+    ],
+    "traj_alphas": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "history_length": 48,
+    "prediction_length": 24,
+    "n_anchors": 18,
+    "m_ref_levels": [
+      512,
+      1024,
+      2048,
+      4096
+    ],
+    "exact_w1_max_m": 512,
+    "convergence_spearman_min": 0.95,
+    "convergence_rel_err_max": 0.05,
+    "top_k": 5,
+    "seed": 701
+  },
+  "environment": {
+    "python": "3.10.14",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126",
+    "device": "NVIDIA GeForce RTX 4090"
+  },
+  "start_utc": "2026-12-04T15:46:56.747769+00:00",
+  "end_utc": "2026-12-04T15:48:24.150627+00:00",
+  "duration_sec": 87.4,
+  "primary_metric_frozen": "trajectory_energy",
+  "traj_alphas": [
+    1.0,
+    0.5,
+    0.25
+  ],
+  "convergence_gate": {
+    "strict_final_budget_only": true,
+    "final_m_ref": 4096,
+    "self_spearman_min": 0.95,
+    "self_rel_err_max": 0.05
+  },
+  "converged_cells": "10/12",
+  "outputs": [
+    "e1_oracle_summary.csv",
+    "e1_oracle_convergence.csv",
+    "e1_cross_metric_validation.csv",
+    "e1_oracle_distance_matrices.npz"
+  ]
+}

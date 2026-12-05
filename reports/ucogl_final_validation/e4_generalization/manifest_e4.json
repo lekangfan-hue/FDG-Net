@@ -1,0 +1,22 @@
+{
+  "experiment": "E4_Finite_Sample_Generalization_G_A_H_M_R",
+  "start_utc": "2026-12-04T14:03:44.934182+00:00",
+  "end_utc": "2026-12-04T14:30:32.516746+00:00",
+  "duration_sec": 1607.58,
+  "frozen_patch_size": 4,
+  "frozen_patch_stride": 2,
+  "data_seeds": [
+    401,
+    402,
+    403
+  ],
+  "train_seeds": [
+    2001,
+    2002,
+    2003
+  ],
+  "outputs": [
+    "e4_generalization_raw.csv",
+    "e4_generalization_summary.csv"
+  ]
+}

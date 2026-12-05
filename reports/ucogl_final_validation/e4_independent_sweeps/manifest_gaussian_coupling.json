@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "mechanism": "gaussian_coupling",
+  "runs": 225,
+  "config": {
+    "contrasts": {
+      "sweep_G": {
+        "G": 8
+      },
+      "sweep_H": {
+        "H": 24
+      },
+      "sweep_M": {
+        "M": 64
+      },
+      "sweep_R_expand": {
+        "R": 32
+      },
+      "sweep_RM_fixed_B": {
+        "R": 32,
+        "M": 20
+      }
+    }
+  },
+  "seeds": {
+    "data_seeds": [
+      701,
+      702,
+      703,
+      704,
+      705
+    ],
+    "train_seeds": [
+      4701,
+      4702,
+      4703
+    ],
+    "training_A": [
+      6,
+      12,
+      24
+    ],
+    "evaluation_A": 12,
+    "reference_scale_training_A": 12
+  },
+  "source_fingerprint": "bc14512c81228c7b361320bf283e871c92e049c758106cbc27b435cffc06d111",
+  "start_utc": "2026-12-04T15:44:36.038257+00:00",
+  "end_utc": "2026-12-04T15:50:48.182638+00:00",
+  "run_directory": "outputs/ucogl_final_validation/runs/e4_independent_sweeps/bc14512c81228c7b/gaussian_coupling",
+  "base_git_commit": "0f24f0aa0923085d70fbb80ab1aa97dd20896436",
+  "environment": {
+    "python": "3.10.14",
+    "torch": "2.7.1+cu126",
+    "device": "NVIDIA GeForce RTX 4090"
+  }
+}

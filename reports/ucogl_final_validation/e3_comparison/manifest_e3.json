@@ -1,0 +1,52 @@
+{
+  "experiment": "E3_UCOGL_8Method_Orthogonal_Confirmatory",
+  "start_utc": "2026-12-04T09:45:45.810856+00:00",
+  "end_utc": "2026-12-04T10:26:55.430472+00:00",
+  "duration_sec": 2469.62,
+  "primary_metric": "trajectory_energy",
+  "primary_task_mode": "condition_aware",
+  "secondary_task_mode": "history_only",
+  "selected_hyperparams_val_only": {
+    "tau_temp": 0.05,
+    "gamma": 0.5,
+    "delta": 0.2,
+    "selective_tau": 0.75,
+    "pilot_data_seed": 11,
+    "pilot_train_seeds": [
+      301,
+      302,
+      303
+    ],
+    "val_scores": {
+      "tau_temp": 0.6477874108234726,
+      "ucogl": 0.5952661197312538,
+      "a5": 0.6291767272572681
+    }
+  },
+  "confirmatory_data_seeds": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "confirmatory_train_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005
+  ],
+  "total_mc_budget_equal": 640,
+  "outputs": [
+    "e3_selected_hyperparams_val_only.json",
+    "e3_val_hp_search.csv",
+    "e3_confirmatory_raw.csv",
+    "e3_confirmatory_summary.csv",
+    "e3_hierarchical_paired_tests.csv",
+    "e3_pooled_vs_ensemble_ablation.csv",
+    "e3_history_only_raw.csv",
+    "e3_history_only_summary.csv",
+    "e3_history_only_paired_tests.csv"
+  ]
+}

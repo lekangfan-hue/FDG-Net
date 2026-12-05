@@ -1,0 +1,14 @@
+# Further independent check of the four primary contrasts at identical realized optimizer budgets.
+mechanisms: [gaussian_var, gaussian_coupling, student_t_var, garch]
+task_mode: condition_aware
+data_seeds: [751, 752, 753, 754, 755]
+train_seeds: [5101, 5102, 5103]
+methods: [M1_global_hard, M2_within_hard, A2_soft_bce, A3_weighted_hard, UCOGL]
+dataset:
+  rng_scheme: partitioned_v2
+training:
+  epochs: 35
+  early_stopping_patience: 36
+loss:
+  normalize_scales: false
+  normalize_rank_weights: false

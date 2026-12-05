@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "source_fingerprint": "e675b1d81e4527703e99eb84fe6b33a746a03d640e0255ff49aacec3723d4a5f",
+  "M_per_stream": 4096,
+  "start_utc": "2026-12-04T15:46:08.907888+00:00",
+  "end_utc": "2026-12-04T15:46:36.886269+00:00",
+  "base_git_commit": "0f24f0aa0923085d70fbb80ab1aa97dd20896436",
+  "mechanism": "garch",
+  "data_panels": 5,
+  "rows": 250,
+  "device": "NVIDIA GeForce RTX 4090",
+  "archives": "outputs/ucogl_final_validation/runs/e3_reference_sensitivity/e675b1d81e452770/garch"
+}

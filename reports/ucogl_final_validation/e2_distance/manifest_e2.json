@@ -1,0 +1,15 @@
+{
+  "experiment": "E2_Finite_Sample_Distance_Reliability",
+  "start_utc": "2026-12-04T09:43:54.614575+00:00",
+  "end_utc": "2026-12-04T09:44:32.975883+00:00",
+  "duration_sec": 38.36,
+  "fixed_total_budget_B": 640,
+  "fixed_batch_M0": 40,
+  "n_eval_trials": 4,
+  "outputs": [
+    "e2_budget_comparison.csv",
+    "e2_metric_reliability.csv",
+    "e2_theorem2_summary.csv",
+    "e2_theorem2_snr_bins.csv"
+  ]
+}

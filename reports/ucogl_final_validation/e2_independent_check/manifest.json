@@ -1,0 +1,41 @@
+{
+  "status": "completed",
+  "config": {
+    "seed": 703,
+    "calibration_repeats": 64,
+    "evaluation_blocks": 12,
+    "block_sizes": [
+      1,
+      4,
+      16
+    ],
+    "batch_size": 40,
+    "hoeffding_delta": 0.2,
+    "metric_trials": 4,
+    "metric_budgets": [
+      40,
+      160,
+      640
+    ],
+    "reference_budget": {
+      "exact_w1_lsa": 512,
+      "debiased_sinkhorn": 2048,
+      "sliced_w1": 2048,
+      "rbf_mmd": 2048
+    }
+  },
+  "outputs": [
+    "matched_metric_raw.csv",
+    "matched_metric_summary.csv",
+    "held_out_ordinal_raw.csv"
+  ],
+  "start_utc": "2026-12-04T15:26:47.296174+00:00",
+  "end_utc": "2026-12-04T15:27:59.582316+00:00",
+  "elapsed_seconds": 72.28614321106579,
+  "base_git_commit": "0f24f0aa0923085d70fbb80ab1aa97dd20896436",
+  "environment": {
+    "python": "3.10.14",
+    "torch": "2.7.1+cu126",
+    "device": "cuda"
+  }
+}

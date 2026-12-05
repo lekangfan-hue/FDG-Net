@@ -1,0 +1,74 @@
+# E3: UCOGL 8-Method Fair Orthogonal Comparison & Hierarchical Confirmatory Study
+# Completely isolates Pilot HP Search Seed (11) from Confirmatory Data Seeds (201..205) & Train Seeds (1001..1005)!
+project:
+  device: cuda
+
+primary_metric: trajectory_energy
+traj_alphas: [1.0, 0.5, 0.25]
+
+# Primary confirmatory mechanisms (all verified CONVERGED in E1!)
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+  - student_t_var
+  - garch
+
+# Strictly aligned task modes:
+#   - condition_aware: P(Y|X, C) with observable continuous C_i (never discrete group ID!)
+#   - history_only   : Oracle itself has P(Y|X, C) == P(Y|X), C=0 everywhere
+primary_task_mode: condition_aware
+secondary_task_mode: history_only
+
+# Completely disjoint seeds (Pilot HP search NEVER touches confirmatory data or train seeds!)
+pilot_data_seed: 11
+pilot_train_seeds: [301, 302, 303]
+
+# Confirmatory: 5 Independent Data Generation Seeds x 5 Independent Training Seeds = 25 runs per cell
+confirmatory_data_seeds: [201, 202, 203, 204, 205]
+confirmatory_train_seeds: [1001, 1002, 1003, 1004, 1005]
+
+# Identical total MC budget B = R * M = 16 * 40 = 640 across ALL 8 methods!
+# M1/M2/A1 use TRUE Pooled 1 x 640; A2..A5/UCOGL use R=16 x M=40 = 640.
+dataset:
+  history_length: 48
+  prediction_length: 24
+  n_train_groups: 16
+  n_val_groups: 6
+  n_test_groups: 8
+  anchors_per_group: 12
+  n_reps: 16
+  mc_per_rep: 40
+  mc_test_ref: 512
+
+# Validation-only hyperparameter grids on isolated Pilot data_seed=11
+hp_grid:
+  tau_temp: [0.05, 0.15, 0.30]
+  gamma: [0.5, 1.0, 2.0]
+  delta: [0.10, 0.20]
+  selective_tau: [0.75, 0.85, 0.90]
+
+# Unchanged V1/V2.2 DGCE architecture with STRICTLY FROZEN tokenization across all experiments
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 4
+  patch_stride: 2
+  dropout: 0.1
+
+training:
+  groups_per_batch: 4
+  epochs: 35
+  lr: 1.0e-3
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 8
+
+loss:
+  lambda_token: 1.0
+  lambda_rank: 1.0
+  hinge_margin: 0.15
+  hinge_min_gap: 0.0
+  triplets_per_batch: 256
+  normalize_scales: true

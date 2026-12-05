@@ -1,0 +1,7 @@
+# One paired contrast per axis. The reference setting is shared with the fixed-A study.
+contrasts:
+  sweep_G: {G: 8}
+  sweep_H: {H: 24}
+  sweep_M: {M: 64}
+  sweep_R_expand: {R: 32}
+  sweep_RM_fixed_B: {R: 32, M: 20}

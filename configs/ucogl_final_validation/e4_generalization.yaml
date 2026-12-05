@@ -1,0 +1,66 @@
+# E4: Finite-Sample Generalization (G, A, H with FIXED tokenization, M, R fixed-B & expand-B)
+# Uses brand-new independent Data Seeds (401..403) and Training Seeds (2001..2003)!
+project:
+  device: cuda
+
+primary_metric: trajectory_energy
+traj_alphas: [1.0, 0.5, 0.25]
+task_mode: condition_aware
+
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+
+data_seeds: [401, 402, 403]
+train_seeds: [2001, 2002, 2003]
+
+base:
+  G: 16
+  A: 12
+  H: 48
+  M: 40
+  R: 16
+  n_val_groups: 6
+  n_test_groups: 8
+  mc_test_ref: 512
+
+sweeps:
+  G_values: [4, 8, 16, 32]
+  A_values: [6, 12, 24]
+  H_values: [12, 24, 48, 96]
+  # Fixed batch M0=40 expanding R (total budget B = 40*R)
+  R_expand_values: [2, 4, 8, 16, 32]
+  # Fixed total budget B=640 trading off (R, M) = (4,160), (8,80), (16,40), (32,20)
+  RM_fixed_B_pairs:
+    - [4, 160]
+    - [8, 80]
+    - [16, 40]
+    - [32, 20]
+  # Fixed R=16 varying single-batch M
+  M_values: [16, 32, 64, 128]
+
+# STRICTLY FROZEN patch_size=4, patch_stride=2 across ALL H in {12, 24, 48, 96}!
+model:
+  hidden_dim: 128
+  num_heads: 4
+  num_layers: 2
+  patch_size: 4
+  patch_stride: 2
+  dropout: 0.1
+
+training:
+  groups_per_batch: 4
+  epochs: 30
+  lr: 1.0e-3
+  min_lr: 1.0e-5
+  weight_decay: 1.0e-4
+  grad_clip: 1.0
+  early_stopping_patience: 7
+
+loss:
+  lambda_token: 1.0
+  lambda_rank: 1.0
+  hinge_margin: 0.15
+  hinge_min_gap: 0.0
+  triplets_per_batch: 256
+  normalize_scales: true

@@ -1,0 +1,25 @@
+mechanism,control_metric,provenance,final_m_ref,status,self_spearman,self_rel_err,spearman_vs_trajectory_energy
+gaussian_var,exact_w1_lsa,Exact Empirical 1-Wasserstein via Linear Sum Assignment (strict metric on empirical clouds),512,CONVERGED,0.971171243617064,0.0041946476559916995,-0.05898435929395682
+gaussian_var,debiased_sinkhorn,Debiased Sinkhorn Divergence S_eps (entropic OT divergence; NOT exact W1),2048,CONVERGED,0.9903099995979252,0.0018919145303089601,-0.08352096819589079
+gaussian_var,sliced_w1,Sliced 1-Wasserstein across fixed random unit projections (metric on projected marginals),2048,CONVERGED,0.9981337032420622,0.018358450918537345,0.8975781700239904
+gaussian_var,rbf_mmd,RBF Kernel Maximum Mean Discrepancy (RKHS distance; NOT W1),2048,CONVERGED,0.9986564003591867,0.016069177723294133,0.9022455872301073
+gaussian_coupling,exact_w1_lsa,Exact Empirical 1-Wasserstein via Linear Sum Assignment (strict metric on empirical clouds),512,CONVERGED,0.9613271145778884,0.004563529920187313,0.562666693471647
+gaussian_coupling,debiased_sinkhorn,Debiased Sinkhorn Divergence S_eps (entropic OT divergence; NOT exact W1),2048,CONVERGED,0.9935031428839478,0.001700233409854355,0.5848310616112473
+gaussian_coupling,sliced_w1,Sliced 1-Wasserstein across fixed random unit projections (metric on projected marginals),2048,CONVERGED,0.994571991476016,0.023282351509562288,0.9791993352364868
+gaussian_coupling,rbf_mmd,RBF Kernel Maximum Mean Discrepancy (RKHS distance; NOT W1),2048,CONVERGED,0.9936472196534114,0.025577529206850795,0.9967733504885207
+student_t_var,exact_w1_lsa,Exact Empirical 1-Wasserstein via Linear Sum Assignment (strict metric on empirical clouds),512,REFERENCE_UNRESOLVED,0.6538170292040261,0.004280476138906855,0.8871074745687748
+student_t_var,debiased_sinkhorn,Debiased Sinkhorn Divergence S_eps (entropic OT divergence; NOT exact W1),2048,REFERENCE_UNRESOLVED,0.9013007116722287,0.002448874629528266,0.9563045313819306
+student_t_var,sliced_w1,Sliced 1-Wasserstein across fixed random unit projections (metric on projected marginals),2048,CONVERGED,0.9922868668998699,0.025898113898153177,0.9816754452977362
+student_t_var,rbf_mmd,RBF Kernel Maximum Mean Discrepancy (RKHS distance; NOT W1),2048,CONVERGED,0.9947495744709366,0.023878843990908054,0.9984553630064464
+mixture_var,exact_w1_lsa,Exact Empirical 1-Wasserstein via Linear Sum Assignment (strict metric on empirical clouds),512,CONVERGED,0.9622384839103104,0.008285207569197397,0.9523809523809523
+mixture_var,debiased_sinkhorn,Debiased Sinkhorn Divergence S_eps (entropic OT divergence; NOT exact W1),2048,CONVERGED,0.9501527883880824,0.006338963691620235,0.954297508477075
+mixture_var,sliced_w1,Sliced 1-Wasserstein across fixed random unit projections (metric on projected marginals),2048,CONVERGED,0.9512048838674225,0.04164951606145206,0.9540093549381474
+mixture_var,rbf_mmd,RBF Kernel Maximum Mean Discrepancy (RKHS distance; NOT W1),2048,CONVERGED,0.9511983590466435,0.04766344954215154,0.9500190491878763
+garch,exact_w1_lsa,Exact Empirical 1-Wasserstein via Linear Sum Assignment (strict metric on empirical clouds),512,CONVERGED,0.957323120635814,0.010470745544221238,0.38037942449707157
+garch,debiased_sinkhorn,Debiased Sinkhorn Divergence S_eps (entropic OT divergence; NOT exact W1),2048,CONVERGED,0.9929938482570061,0.004208081165353896,0.3710278369721094
+garch,sliced_w1,Sliced 1-Wasserstein across fixed random unit projections (metric on projected marginals),2048,CONVERGED,0.9928799270904533,0.02648587690315686,0.9558186911128087
+garch,rbf_mmd,RBF Kernel Maximum Mean Discrepancy (RKHS distance; NOT W1),2048,CONVERGED,0.990889657298326,0.029387592857805584,0.9637965233940465
+regime_switching_var,exact_w1_lsa,Exact Empirical 1-Wasserstein via Linear Sum Assignment (strict metric on empirical clouds),512,CONVERGED,0.9832200822912897,0.005532583515449288,-0.4318148311956361
+regime_switching_var,debiased_sinkhorn,Debiased Sinkhorn Divergence S_eps (entropic OT divergence; NOT exact W1),2048,CONVERGED,0.9912950826263519,0.003896699675888722,-0.45162371168563115
+regime_switching_var,sliced_w1,Sliced 1-Wasserstein across fixed random unit projections (metric on projected marginals),2048,CONVERGED,0.9951516491764169,0.034351955456466,0.9568774878372401
+regime_switching_var,rbf_mmd,RBF Kernel Maximum Mean Discrepancy (RKHS distance; NOT W1),2048,CONVERGED,0.996009408548108,0.03797540858817268,0.9491710559822014

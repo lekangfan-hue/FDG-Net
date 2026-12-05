@@ -1,0 +1,33 @@
+# E2: Finite-Sample Distance Reliability under Total Budget B = R * M
+project:
+  device: cuda
+
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+  - student_t_var
+  - mixture_var
+  - garch
+  - regime_switching_var
+
+task_mode: condition_aware
+metrics:
+  - trajectory_energy
+  - exact_w1_lsa
+  - debiased_sinkhorn
+  - sliced_w1
+  - rbf_mmd
+
+traj_alphas: [1.0, 0.5, 0.25]
+history_length: 48
+prediction_length: 24
+n_anchors: 18
+exact_w1_max_m: 256
+# Fair total budget B = 640 comparison across R in {1, 2, 4, 8, 16, 32} (M = B / R)
+fixed_total_budget_B: 640
+r_values_fixed_B: [1, 2, 4, 8, 16, 32]
+# Budget expansion with fixed batch M_0 = 40 across R in {1, 2, 4, 8, 16, 32}
+fixed_batch_M0: 40
+r_values_expand: [1, 2, 4, 8, 16, 32]
+n_eval_trials: 4
+seed: 702

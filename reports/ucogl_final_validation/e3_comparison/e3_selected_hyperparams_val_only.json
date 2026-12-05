@@ -1,0 +1,17 @@
+{
+  "tau_temp": 0.05,
+  "gamma": 0.5,
+  "delta": 0.2,
+  "selective_tau": 0.75,
+  "pilot_data_seed": 11,
+  "pilot_train_seeds": [
+    301,
+    302,
+    303
+  ],
+  "val_scores": {
+    "tau_temp": 0.6477874108234726,
+    "ucogl": 0.5952661197312538,
+    "a5": 0.6291767272572681
+  }
+}

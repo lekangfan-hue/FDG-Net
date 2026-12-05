@@ -1,0 +1,13 @@
+seed: 703
+calibration_repeats: 64
+evaluation_blocks: 12
+block_sizes: [1, 4, 16]
+batch_size: 40
+hoeffding_delta: 0.20
+metric_trials: 4
+metric_budgets: [40, 160, 640]
+reference_budget:
+  exact_w1_lsa: 512
+  debiased_sinkhorn: 2048
+  sliced_w1: 2048
+  rbf_mmd: 2048

@@ -1,0 +1,25 @@
+{
+  "experiment": "E1_Oracle_Identifiability_and_Metric_Freeze",
+  "start_utc": "2026-12-04T09:42:47.134365+00:00",
+  "end_utc": "2026-12-04T09:43:53.417856+00:00",
+  "duration_sec": 66.28,
+  "primary_metric_frozen": "trajectory_energy",
+  "traj_alphas": [
+    1.0,
+    0.5,
+    0.25
+  ],
+  "convergence_gate": {
+    "strict_final_budget_only": true,
+    "final_m_ref": 4096,
+    "self_spearman_min": 0.95,
+    "self_rel_err_max": 0.05
+  },
+  "converged_cells": "10/12",
+  "outputs": [
+    "e1_oracle_summary.csv",
+    "e1_oracle_convergence.csv",
+    "e1_cross_metric_validation.csv",
+    "e1_oracle_distance_matrices.npz"
+  ]
+}

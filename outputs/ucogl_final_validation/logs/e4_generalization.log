@@ -1,0 +1,4 @@
+[E4 | Finite-Sample Generalization] Fixed patch_size=4, data_seeds=[401, 402, 403], train_seeds=[2001, 2002, 2003], 20 unique (G,A,H,R,M) configs...
+  [E4 | gaussian_var] complete (796.4s)
+  [E4 | gaussian_coupling] complete (1588.2s)
+[E4] Complete in 1607.6s! Saved to /home/xyl001/zjy_work/FDG-Net/reports/ucogl_final_validation/e4_generalization

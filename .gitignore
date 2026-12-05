@@ -15,6 +15,8 @@ outputs/cache_v2_1/
 outputs/cache_v2_2/
 outputs/cache_v2_2_1/
 checkpoints/v2_2_1/
+outputs/ucogl_final_validation/cache/
+outputs/ucogl_final_validation/runs/
 outputs/checkpoints/
 outputs/metrics/*/*/
 outputs/v2_history_conditioned/smoke/
@@ -31,4 +33,6 @@ outputs/v2_2/phase_4/baselines/
 **/*.pth
 **/*.npz
 !reports/v2_2_1/phase_a/oracle_distance_matrix.npz
+!reports/ucogl_final_validation/e1_oracle/e1_oracle_distance_matrices.npz
+!reports/ucogl_final_validation/e1_reproduction/e1_oracle_distance_matrices.npz
 **/*.npy

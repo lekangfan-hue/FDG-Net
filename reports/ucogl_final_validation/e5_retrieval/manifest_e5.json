@@ -1,0 +1,45 @@
+{
+  "experiment": "E5_Leak_Free_Distribution_Retrieval_and_Forecasting",
+  "start_utc": "2026-12-04T15:22:12.186649+00:00",
+  "end_utc": "2026-12-04T15:31:37.595088+00:00",
+  "duration_sec": 565.41,
+  "task_modes": [
+    "condition_aware",
+    "history_only"
+  ],
+  "k_values": [
+    5,
+    10,
+    20
+  ],
+  "data_seeds": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "train_seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "git_commit": "0f24f0aa0923085d70fbb80ab1aa97dd20896436",
+  "source_fingerprint": "b30f9936af06c07a4ac886b5f78058b42da65638c0c53134aeeb8c3d5ea3e41d",
+  "worktree_contains_uncommitted_sources": true,
+  "environment": {
+    "python": "3.10.14",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126",
+    "device": "cuda"
+  },
+  "cross_reference_m_per_stream": 256,
+  "local_w1_equal_cloud_m": 64,
+  "raw_input_shards": "outputs/ucogl_final_validation/runs/e5/b30f9936af06c07a",
+  "status": "completed",
+  "outputs": [
+    "e5_retrieval_raw.csv",
+    "e5_retrieval_summary.csv",
+    "e5_retrieval_paired_tests.csv"
+  ]
+}

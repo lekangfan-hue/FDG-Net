@@ -1,0 +1,6 @@
+[E2 independent] gaussian_var complete (10.5s)
+[E2 independent] gaussian_coupling complete (20.8s)
+[E2 independent] student_t_var complete (32.9s)
+[E2 independent] mixture_var: ordinal audit excluded by reference gate
+[E2 independent] garch complete (58.2s)
+[E2 independent] regime_switching_var complete (71.9s)

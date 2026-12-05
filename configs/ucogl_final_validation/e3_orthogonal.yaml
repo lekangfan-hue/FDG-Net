@@ -1,0 +1,9 @@
+# Supplemental contrasts frozen before evaluation on these independent seeds.
+mechanisms: [gaussian_var, gaussian_coupling, student_t_var, garch]
+task_mode: condition_aware
+data_seeds: [501, 502, 503, 504, 505]
+train_seeds: [3001, 3002, 3003]
+methods: [A1_repeat_hard_bce, A2_soft_bce, A3_weighted_hard, A4_weighted_soft_emp, A5_selective_thresh, UCOGL]
+loss:
+  normalize_scales: false
+  normalize_rank_weights: false

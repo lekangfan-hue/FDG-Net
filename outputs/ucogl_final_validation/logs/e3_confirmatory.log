@@ -1,0 +1,11 @@
+[E3 | CONFIRMATORY] 8 Orthogonal Methods x 5 Data Seeds x 5 Train Seeds (Equal MC Budget B=640, mode='condition_aware')...
+  [E3 condition_aware | gaussian_var      ] Within-C rho: M1_glo=0.725, M2_wit=0.736, A1_har=0.745, A2_sof=0.752, A3_wei=0.704, A4_wei=0.737, A5_sel=0.742, UCOGL=0.731 (692.3s)
+  [E3 condition_aware | gaussian_coupling ] Within-C rho: M1_glo=0.362, M2_wit=0.372, A1_har=0.443, A2_sof=0.485, A3_wei=0.409, A4_wei=0.460, A5_sel=0.432, UCOGL=0.412 (1104.8s)
+  [E3 condition_aware | student_t_var     ] Within-C rho: M1_glo=0.441, M2_wit=0.456, A1_har=0.483, A2_sof=0.463, A3_wei=0.441, A4_wei=0.459, A5_sel=0.459, UCOGL=0.433 (1429.1s)
+  [E3 condition_aware | garch             ] Within-C rho: M1_glo=0.366, M2_wit=0.369, A1_har=0.375, A2_sof=0.369, A3_wei=0.340, A4_wei=0.369, A5_sel=0.354, UCOGL=0.340 (1772.2s)
+[E3 | SECONDARY MODE 'history_only'] Verifying core methods on zero-hidden-C history_only datasets...
+  [E3 history_only    | gaussian_var      ] Within-C rho: M1_glo=0.759, M2_wit=0.753, A1_har=0.758, A2_sof=0.751, A3_wei=0.750, UCOGL=0.722 (1940.5s)
+  [E3 history_only    | gaussian_coupling ] Within-C rho: M1_glo=0.389, M2_wit=0.405, A1_har=0.476, A2_sof=0.557, A3_wei=0.439, UCOGL=0.462 (2095.7s)
+  [E3 history_only    | student_t_var     ] Within-C rho: M1_glo=0.514, M2_wit=0.497, A1_har=0.524, A2_sof=0.627, A3_wei=0.463, UCOGL=0.470 (2245.9s)
+  [E3 history_only    | garch             ] Within-C rho: M1_glo=0.388, M2_wit=0.343, A1_har=0.368, A2_sof=0.426, A3_wei=0.305, UCOGL=0.272 (2428.5s)
+[E3] Complete in 2469.6s! Saved to /home/xyl001/zjy_work/FDG-Net/reports/ucogl_final_validation/e3_comparison

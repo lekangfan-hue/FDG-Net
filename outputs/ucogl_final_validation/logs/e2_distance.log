@@ -1,0 +1,8 @@
+[E2 | Distance Reliability] Comparing 5 metrics + Fixed-Budget B=640 (Pooled vs Ensemble) + Theorem 2 check...
+  [E2 | gaussian_var        ] done (4.0s)
+  [E2 | gaussian_coupling   ] done (7.5s)
+  [E2 | student_t_var       ] done (12.3s)
+  [E2 | mixture_var         ] done (19.4s)
+  [E2 | garch               ] done (30.4s)
+  [E2 | regime_switching_var] done (38.4s)
+[E2] Complete in 38.4s! Saved to /home/xyl001/zjy_work/FDG-Net/reports/ucogl_final_validation/e2_distance

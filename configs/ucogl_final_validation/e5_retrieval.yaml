@@ -1,0 +1,35 @@
+# E5: Leak-Free Future Conditional Distribution Retrieval & Probabilistic Forecasting
+# Properly matched task modes (condition_aware with observable C_i AND history_only with P(Y|X,C)=P(Y|X))
+project:
+  device: cuda
+
+primary_metric: trajectory_energy
+traj_alphas: [1.0, 0.5, 0.25]
+
+mechanisms:
+  - gaussian_var
+  - gaussian_coupling
+  - student_t_var
+  - garch
+
+task_modes:
+  - condition_aware
+  - history_only
+
+data_seeds: [201, 202, 203, 204, 205]
+train_seeds: [1001, 1002, 1003]
+k_values: [5, 10, 20]
+weighting: distance
+cross_reference_m: 256
+
+dataset:
+  history_length: 48
+  prediction_length: 24
+  n_train_groups: 16
+  n_val_groups: 6
+  n_test_groups: 8
+  anchors_per_group: 12
+  n_reps: 16
+  mc_per_rep: 40
+  mc_test_ref: 512
+

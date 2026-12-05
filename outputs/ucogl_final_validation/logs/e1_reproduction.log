@@ -1,0 +1,14 @@
+[E1 | Oracle Validation] Primary candidate='trajectory_energy', M_ref=[512, 1024, 2048, 4096], strict final-budget gate...
+  [history_only    | gaussian_var        ] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9994, rel_err=0.0070, ratio=1.69)
+  [history_only    | gaussian_coupling   ] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9980, rel_err=0.0102, ratio=1.22)
+  [history_only    | student_t_var       ] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9989, rel_err=0.0116, ratio=0.95)
+  [history_only    | mixture_var         ] trajectory_energy: REFERENCE_UNRESOLVED (M=4096, self_rho=0.9273, rel_err=0.0325, ratio=10.93)
+  [history_only    | garch               ] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9979, rel_err=0.0182, ratio=1.02)
+  [history_only    | regime_switching_var] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9988, rel_err=0.0128, ratio=1.35)
+  [condition_aware | gaussian_var        ] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9992, rel_err=0.0077, ratio=1.69)
+  [condition_aware | gaussian_coupling   ] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9976, rel_err=0.0113, ratio=1.13)
+  [condition_aware | student_t_var       ] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9967, rel_err=0.0181, ratio=1.01)
+  [condition_aware | mixture_var         ] trajectory_energy: REFERENCE_UNRESOLVED (M=4096, self_rho=0.9439, rel_err=0.0346, ratio=10.18)
+  [condition_aware | garch               ] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9937, rel_err=0.0216, ratio=1.01)
+  [condition_aware | regime_switching_var] trajectory_energy: CONVERGED            (M=4096, self_rho=0.9964, rel_err=0.0183, ratio=1.55)
+[E1] Complete in 87.4s! Converged: 10/12. Saved to reports/ucogl_final_validation/e1_reproduction

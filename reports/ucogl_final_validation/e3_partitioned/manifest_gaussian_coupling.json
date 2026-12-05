@@ -1,0 +1,64 @@
+{
+  "status": "completed",
+  "mechanism": "gaussian_coupling",
+  "config": {
+    "mechanisms": [
+      "gaussian_var",
+      "gaussian_coupling",
+      "student_t_var",
+      "garch"
+    ],
+    "task_mode": "condition_aware",
+    "data_seeds": [
+      601,
+      602,
+      603,
+      604,
+      605
+    ],
+    "train_seeds": [
+      4001,
+      4002,
+      4003,
+      4004,
+      4005
+    ],
+    "methods": [
+      "M1_global_hard",
+      "M2_within_hard",
+      "A1_hard_bce",
+      "A1_repeat_hard_bce",
+      "A2_soft_bce",
+      "A3_weighted_hard",
+      "A4_weighted_soft_emp",
+      "A5_selective_thresh",
+      "UCOGL",
+      "M2_within_hard_ensemble"
+    ],
+    "dataset": {
+      "rng_scheme": "partitioned_v2"
+    },
+    "loss": {
+      "normalize_scales": false,
+      "normalize_rank_weights": false
+    }
+  },
+  "validation_only_hyperparameters": {
+    "tau_temp": 0.05,
+    "gamma": 0.5,
+    "delta": 0.2,
+    "selective_tau": 0.75
+  },
+  "source_fingerprint": "e675b1d81e4527703e99eb84fe6b33a746a03d640e0255ff49aacec3723d4a5f",
+  "base_git_commit": "0f24f0aa0923085d70fbb80ab1aa97dd20896436",
+  "start_utc": "2026-12-04T15:31:13.023029+00:00",
+  "end_utc": "2026-12-04T15:38:43.920228+00:00",
+  "environment": {
+    "python": "3.10.14",
+    "torch": "2.7.1+cu126",
+    "gpu": "NVIDIA GeForce RTX 4090"
+  },
+  "runs": 250,
+  "output": "gaussian_coupling.csv",
+  "run_directory": "outputs/ucogl_final_validation/runs/e3_partitioned/e675b1d81e452770"
+}

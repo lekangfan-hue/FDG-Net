@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "config": {
+    "data_seeds": [
+      701,
+      702,
+      703,
+      704,
+      705
+    ],
+    "train_seeds": [
+      4701,
+      4702,
+      4703
+    ],
+    "training_A": [
+      6,
+      12,
+      24
+    ],
+    "evaluation_A": 12,
+    "reference_scale_training_A": 12
+  },
+  "runs": 270,
+  "source_fingerprint": "20acb4453df96a6da1fa338a8994b9ec02908f90c20cb1df854ef6256c31ab0b",
+  "base_git_commit": "0f24f0aa0923085d70fbb80ab1aa97dd20896436",
+  "start_utc": "2026-12-04T15:33:38.998616+00:00",
+  "end_utc": "2026-12-04T15:44:18.368276+00:00",
+  "environment": {
+    "python": "3.10.14",
+    "torch": "2.7.1+cu126",
+    "device": "NVIDIA GeForce RTX 4090"
+  },
+  "output": "raw.csv",
+  "run_directory": "outputs/ucogl_final_validation/runs/e4_fixed_A/20acb4453df96a6d"
+}
