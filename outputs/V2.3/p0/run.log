@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/xyl001/anaconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/xyl001/anaconda3/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/run.py", line 225, in <module>
+    main()
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/run.py", line 217, in main
+    p0(cfg, stage, args.device)
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/run.py", line 117, in p0
+    train.append(capture(family, stage["dimension"], seed, cfg, allocations, device, dst/"calibration",
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/run.py", line 42, in capture
+    torch.cuda.reset_peak_memory_stats(device)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/cuda/memory.py", line 374, in reset_peak_memory_stats
+    return torch._C._cuda_resetPeakMemoryStats(device)
+RuntimeError: Invalid device argument 

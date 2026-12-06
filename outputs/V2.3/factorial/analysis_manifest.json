@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "panels": 400,
+  "distance_rows": 8000,
+  "gap_rows": 192000,
+  "complete_cells": 400,
+  "seeds_per_cell": 20,
+  "reference_passed": 400,
+  "archive_faults_saved": 0,
+  "design_sha256": "9e3e3b684afcd3f21fd241e7d2c7a73ab7219930f3a30827656fcac03918c3ea"
+}

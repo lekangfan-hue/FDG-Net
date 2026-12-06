@@ -1,0 +1,57 @@
+{
+  "mechanism": "student_t",
+  "dimension": 8,
+  "data_seed": 2041,
+  "start_utc": "2026-12-06T06:09:24.300283+00:00",
+  "elapsed_seconds": 1.9220189140178263,
+  "git_commit": "84bff203217982931cd9e6e6eb3a77bab989748f",
+  "design_sha256": "9e3e3b684afcd3f21fd241e7d2c7a73ab7219930f3a30827656fcac03918c3ea",
+  "fixture": {
+    "variant": "student_t",
+    "dependency_mode": "joint",
+    "history_length": 8,
+    "prediction_length": 8,
+    "num_variables": 8,
+    "condition_dim": 4,
+    "num_states": 3,
+    "base_phi": 0.5,
+    "condition_beta": 0.5,
+    "constant_time_position": 0.5,
+    "student_dfs": [
+      4.5,
+      8.0,
+      25.0
+    ],
+    "garch_alphas": [
+      0.02,
+      0.14,
+      0.24
+    ],
+    "garch_betas": [
+      0.08,
+      0.72,
+      0.72
+    ]
+  },
+  "reference_attempts": [
+    {
+      "method": "Independent unbiased squared Energy Monte Carlo",
+      "budget": 4096,
+      "spearman": 0.9983579638752054,
+      "relative_l1": 0.009252492654375758,
+      "passed": true,
+      "negative_stream_squares": 0,
+      "negative_reference_squares": 0,
+      "mean_half_difference": 0.0008263277693810155,
+      "max_half_difference": 0.0027810776855533154
+    }
+  ],
+  "analytic_crosscheck_mae": null,
+  "EM_above_tolerance": 20,
+  "device": "cuda:1",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "cuda_peak_allocated_bytes": 836900352,
+  "torch": "2.7.1+cu126",
+  "python": "3.10.14",
+  "numpy": "1.26.4"
+}

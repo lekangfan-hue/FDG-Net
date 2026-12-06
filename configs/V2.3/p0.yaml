@@ -1,0 +1,5 @@
+dimension: 4
+calibration_seeds: [2031, 2032]
+diagnostic_seeds: [2033, 2034, 2035]
+baseline: [128, 128]
+pairs: [[128, 128], [16, 128], [64, 128], [128, 8], [128, 32]]

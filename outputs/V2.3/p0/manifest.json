@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "panels": 15,
+  "calibration_panels": 10,
+  "started_utc": "2026-12-06T06:06:12.827732+00:00",
+  "elapsed_seconds": 31.79091750201769,
+  "design_sha256": "9e3e3b684afcd3f21fd241e7d2c7a73ab7219930f3a30827656fcac03918c3ea"
+}

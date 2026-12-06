@@ -1,0 +1,16 @@
+Validated 400 archives. Computing the per-seed tables.
+Estimating paired factorial effects, simple contrasts and method comparisons.
+/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/figures.py:22: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for tags, group in seeds.groupby(level=groups):
+/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/figures.py:22: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for tags, group in seeds.groupby(level=groups):
+/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/figures.py:22: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for tags, group in seeds.groupby(level=groups):
+/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/figures.py:22: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for tags, group in seeds.groupby(level=groups):
+/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/figures.py:22: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for tags, group in seeds.groupby(level=groups):
+/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/figures.py:22: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for tags, group in seeds.groupby(level=groups):
+/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/figures.py:22: FutureWarning: Creating a Groupby object with a length-1 list-like level parameter will yield indexes as tuples in a future version. To keep indexes as scalars, create Groupby objects with a scalar level parameter instead.
+  for tags, group in seeds.groupby(level=groups):

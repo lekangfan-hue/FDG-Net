@@ -1,0 +1,52 @@
+{
+  "mechanism": "gaussian_mixture",
+  "dimension": 16,
+  "data_seed": 2047,
+  "start_utc": "2026-12-06T06:11:50.573892+00:00",
+  "elapsed_seconds": 2.6671344729838893,
+  "git_commit": "84bff203217982931cd9e6e6eb3a77bab989748f",
+  "design_sha256": "9e3e3b684afcd3f21fd241e7d2c7a73ab7219930f3a30827656fcac03918c3ea",
+  "fixture": {
+    "variant": "three_mode_mixture",
+    "dependency_mode": "joint",
+    "history_length": 8,
+    "prediction_length": 8,
+    "num_variables": 16,
+    "condition_dim": 4,
+    "num_states": 3,
+    "condition_beta": 0.5,
+    "constant_time_position": 0.5,
+    "history_phis": [
+      0.15,
+      0.5,
+      0.82
+    ],
+    "future_cov_phi": 0.85,
+    "mode_separations": [
+      0.0,
+      0.72,
+      0.94
+    ]
+  },
+  "reference_attempts": [
+    {
+      "method": "Gaussian Laplace quadrature",
+      "budget": 128,
+      "spearman": 0.9999999999999998,
+      "relative_l1": 9.545110820101373e-15,
+      "passed": true,
+      "negative_stream_squares": 0,
+      "negative_reference_squares": 0,
+      "mean_half_difference": 1.7468665403086447e-15,
+      "max_half_difference": 7.119305145408816e-15
+    }
+  ],
+  "analytic_crosscheck_mae": null,
+  "EM_above_tolerance": 0,
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "cuda_peak_allocated_bytes": 916599296,
+  "torch": "2.7.1+cu126",
+  "python": "3.10.14",
+  "numpy": "1.26.4"
+}

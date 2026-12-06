@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "panels": 15,
+  "unique_history_future_roots": 3000,
+  "design_sha256": "9e3e3b684afcd3f21fd241e7d2c7a73ab7219930f3a30827656fcac03918c3ea",
+  "stage": "post-P0 / before factorial",
+  "validated": "fixed targets and context for all cells, separate roles, disjoint calibration and confirmation seeds, B vs R dimensions"
+}
