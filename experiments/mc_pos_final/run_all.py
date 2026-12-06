@@ -1,4 +1,4 @@
-"""Smoke-test and reproduce MC-POS phases in their prescribed order."""
+"""Run the formal MC-POS experiments in their prescribed order."""
 
 import argparse
 import subprocess
@@ -19,10 +19,9 @@ def main():
 
     subprocess.run([sys.executable, "-m", "pytest", "tests/mc_pos"], check=True, cwd=ROOT)
     device = ("--device", args.device)
+    phase_args = ("--smoke", *device) if args.smoke else device
     for phase in ("run_budget_allocation", "run_power_analysis", "run_confirmatory", "run_retrieval_diagnosis"):
-        run(phase, "--smoke", *device)
-        if not args.smoke:
-            run(phase, *device)
+        run(phase, *phase_args)
     if not args.smoke:
         run("finalize")
         subprocess.run([sys.executable, "-m", "pytest"], check=True, cwd=ROOT)

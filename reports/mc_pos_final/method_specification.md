@@ -39,10 +39,10 @@ S_r=\mathbf{1}[\hat\Delta_r>0]+\tfrac12\mathbf{1}[\hat\Delta_r=0],
 
 ## 复现入口
 
-在 paper-mc-pos 分支的仓库根目录使用当前 PyTorch 环境运行以下命令。输出按阶段存放于 outputs/mc_pos_final。训练按种子、方法保留最优验证检查点与逐轮日志。重复执行匹配的运行会复用成功完成的面板和检查点。
+在 paper-mc-pos 分支的仓库根目录使用当前 PyTorch 环境运行以下命令，直接执行正式实验。开始前冻结研究假设、主指标、对照、样本量与统计分析方案。探索性分析单独报告，确认性测试集只用于最终评价。输出按阶段存放于 outputs/mc_pos_final。训练按种子、方法保留最优验证检查点与逐轮日志。重复执行匹配的运行会复用成功完成的面板和检查点。
 
 ~~~bash
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 .venv/bin/python -m experiments.mc_pos_final.run_all --device cuda:1
 ~~~
 
-使用 --smoke 将结果写入独立的 smoke 子目录。历史 E5 的全局距离和表征诊断需要该研究的本地嵌入和 Oracle 缓存。新 MC-POS 面板使用本轮归档的嵌入。最终报告由已完成的 CSV 和参考归档生成。
+历史 E5 的全局距离和表征诊断需要该研究的本地嵌入和 Oracle 缓存。新 MC-POS 面板使用本轮归档的嵌入。最终报告由已完成的 CSV 和参考归档生成。
