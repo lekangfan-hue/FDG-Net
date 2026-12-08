@@ -1,0 +1,41 @@
+{
+  "baseline_commit": "109025e62c3b98587cece5816fe245f602d8bf8f",
+  "seed_count": 20,
+  "panels_per_stage": 400,
+  "formal_cells_per_stage": 8000,
+  "em_fits_per_setting": 307200,
+  "em_unconverged": {
+    "V2_3": 8970,
+    "cap300": 0,
+    "cap500": 0,
+    "prior0.1": 0,
+    "prior1": 0,
+    "prior10": 0
+  },
+  "independent_reference_roots": 30720,
+  "reference_terminal_gate_failures": 0,
+  "timing_configurations": 80,
+  "timed_method_and_candidate_cases": 1280,
+  "matched_all_methods": 51,
+  "saved_execution_failures": {
+    "em": 0,
+    "oracle": 0,
+    "budget": 0
+  },
+  "versions": {
+    "python": "3.10.14",
+    "numpy": "1.26.4",
+    "torch": "2.7.1+cu126"
+  },
+  "code_and_config_sha256": {
+    "robustness.yaml": "5572571797895f91a7f5f0cee1e49ed0a5530c758ca6fb91f18c7c79c7b76f70",
+    "__init__.py": "88e8477c1400a1fd8d6a4d0a6980b00db9c1cc885a36c5a6f38a02439b67c050",
+    "analysis.py": "adc0823c08bd8cde65e1ee9bbdb0b59eff17c2d809f3a43d9d4ae8fd839466c5",
+    "budget.py": "10e01a71261302122473460cf265d94d6205fcebe0ccd0c15fb78adde8af8fd8",
+    "common.py": "767748dbbfce2cb4b298ff246db489e31af4e10085120e704eea92a16f8bc3eb",
+    "em.py": "ee9c985b44ee9718fc107dac00d6b0c9813ba9997579b234a8aa6ea31ca5d6b5",
+    "oracle.py": "5fbf30d54b08770bd15e911ab17240f2682520d2ca4facd204ec837db0c1ac65",
+    "synthesis.py": "5c2bdcbc21cba79a44bf6e8575cdc6938cb68000a44b45acbe52aa91e32ed2d4",
+    "verify.py": "d073cf5c3293344adc02d0ad7f91a086af5c9c2fc26a168900d85b05039b2fbd"
+  }
+}

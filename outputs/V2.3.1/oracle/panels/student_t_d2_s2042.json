@@ -1,0 +1,54 @@
+{
+  "mechanism": "student_t",
+  "dimension": 2,
+  "data_seed": 2042,
+  "deterministic": false,
+  "attempts": [
+    {
+      "level": 4096,
+      "multiplier": 1,
+      "stream_relative_l1": 0.019403599789935704,
+      "stream_spearman": 0.9994526546250683,
+      "adjacent_relative_l1": 0.00809021466716839,
+      "adjacent_spearman": 0.9994526546250683,
+      "original_relative_l1": 0.00809021466716839,
+      "negative_stream_squares": 0,
+      "passed": true
+    },
+    {
+      "level": 8192,
+      "multiplier": 2,
+      "stream_relative_l1": 0.011383244969482429,
+      "stream_spearman": 0.9994526546250683,
+      "adjacent_relative_l1": 0.005231094371992779,
+      "adjacent_spearman": 0.9999999999999998,
+      "original_relative_l1": 0.0072742054148631765,
+      "negative_stream_squares": 0,
+      "passed": true
+    },
+    {
+      "level": 16384,
+      "multiplier": 4,
+      "stream_relative_l1": 0.0054958886139135224,
+      "stream_spearman": 0.9994526546250683,
+      "adjacent_relative_l1": 0.004562488544027572,
+      "adjacent_spearman": 0.9999999999999998,
+      "original_relative_l1": 0.00788707245656939,
+      "negative_stream_squares": 0,
+      "passed": true
+    },
+    {
+      "level": 32768,
+      "multiplier": 8,
+      "stream_relative_l1": 0.0047343821247796646,
+      "stream_spearman": 0.9994526546250683,
+      "adjacent_relative_l1": 0.004228031750710821,
+      "adjacent_spearman": 0.9994526546250683,
+      "original_relative_l1": 0.008447175583228083,
+      "negative_stream_squares": 0,
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 0.9573063999414444,
+  "device": "cuda:1"
+}

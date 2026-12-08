@@ -1,0 +1,6 @@
+{
+  "mechanism": "rs_var",
+  "dimension": 4,
+  "data_seed": 2049,
+  "device": "cuda:1"
+}

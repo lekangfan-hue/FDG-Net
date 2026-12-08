@@ -1,0 +1,28 @@
+{
+  "mechanism": "gaussian",
+  "dimension": 2,
+  "data_seed": 2050,
+  "deterministic": true,
+  "attempts": [
+    {
+      "level": 128,
+      "adjacent_relative_l1": 0.0,
+      "max_absolute_delta": 0.0,
+      "passed": true
+    },
+    {
+      "level": 256,
+      "adjacent_relative_l1": 3.706385151147473e-11,
+      "max_absolute_delta": 4.7945480918798467e-11,
+      "passed": true
+    },
+    {
+      "level": 512,
+      "adjacent_relative_l1": 2.4627323139920453e-10,
+      "max_absolute_delta": 2.2703919300148812e-10,
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 0.011650508968159556,
+  "device": "cuda:1"
+}

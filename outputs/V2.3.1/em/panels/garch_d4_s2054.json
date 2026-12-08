@@ -1,0 +1,78 @@
+{
+  "mechanism": "garch",
+  "dimension": 4,
+  "data_seed": 2054,
+  "variants": {
+    "cap300": {
+      "settings": {
+        "pseudocount": 0.5,
+        "max_iterations": 300,
+        "tolerance": 0.0001
+      },
+      "stored_distances": [
+        "baseline",
+        "baseline",
+        "baseline",
+        "baseline"
+      ],
+      "elapsed_seconds": 3.755302168428898e-05
+    },
+    "cap500": {
+      "settings": {
+        "pseudocount": 0.5,
+        "max_iterations": 500,
+        "tolerance": 0.0001
+      },
+      "stored_distances": [
+        "baseline",
+        "baseline",
+        "baseline",
+        "baseline"
+      ],
+      "elapsed_seconds": 2.1231011487543583e-05
+    },
+    "prior0.1": {
+      "settings": {
+        "pseudocount": 0.05,
+        "max_iterations": 5000,
+        "tolerance": 0.0001
+      },
+      "stored_distances": [
+        "m16_prior0.1_distance",
+        "m32_prior0.1_distance",
+        "m64_prior0.1_distance",
+        "m128_prior0.1_distance"
+      ],
+      "elapsed_seconds": 1.410905116936192
+    },
+    "prior1": {
+      "settings": {
+        "pseudocount": 0.5,
+        "max_iterations": 5000,
+        "tolerance": 0.0001
+      },
+      "stored_distances": [
+        "baseline",
+        "baseline",
+        "baseline",
+        "baseline"
+      ],
+      "elapsed_seconds": 4.191300831735134e-05
+    },
+    "prior10": {
+      "settings": {
+        "pseudocount": 5.0,
+        "max_iterations": 5000,
+        "tolerance": 0.0001
+      },
+      "stored_distances": [
+        "m16_prior10_distance",
+        "m32_prior10_distance",
+        "m64_prior10_distance",
+        "m128_prior10_distance"
+      ],
+      "elapsed_seconds": 1.3459796890383586
+    }
+  },
+  "elapsed_seconds": 4.549143944052048
+}

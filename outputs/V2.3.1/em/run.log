@@ -1,0 +1,35 @@
+em/0 #1 garch_d16_s2036
+em/0 #2 garch_d16_s2037
+em/0 #3 garch_d16_s2038
+em/0 #4 garch_d16_s2039
+em/0 #5 garch_d16_s2040
+em/0 #6 garch_d16_s2041
+em/0 #7 garch_d16_s2042
+em/0 #8 garch_d16_s2043
+em/0 #9 garch_d16_s2044
+em/0 #10 garch_d16_s2045
+em/0 #11 garch_d16_s2046
+em/0 #12 garch_d16_s2047
+em/0 #13 garch_d16_s2048
+em/0 #14 garch_d16_s2049
+em/0 #15 garch_d16_s2050
+Traceback (most recent call last):
+  File "/home/xyl001/anaconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/xyl001/anaconda3/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_1_robustness/em.py", line 92, in <module>
+    run_entry("em", capture)
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_1_robustness/common.py", line 84, in run_entry
+    stage_run(stage, capture, args.worker, args.workers, args.device)
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_1_robustness/common.py", line 61, in stage_run
+    capture(path, device)
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_1_robustness/em.py", line 52, in capture
+    likelihood = historical_likelihoods(bank, max(OLD_CONFIG["M"]), OLD_CONFIG["B"])
+  File "/home/xyl001/zjy_work/FDG-Net/experiments/v2_3_finite_sample_geometry/estimation.py", line 26, in historical_likelihoods
+    lo = np.asarray(oracle.log_likelihood_history(histories[target], k))
+  File "/home/xyl001/zjy_work/FDG-Net/fdgnet/v2_2/oracle/garch_posterior.py", line 270, in log_likelihood_history
+    return self.marginal_log_likelihood_stationary(histories, state, return_terminal_weights=False)
+  File "/home/xyl001/zjy_work/FDG-Net/fdgnet/v2_2/oracle/garch_posterior.py", line 186, in marginal_log_likelihood_stationary
+    log_w += -0.5 * (np.log(2.0 * np.pi * sig2) + et_sq / sig2) + log_jac
+KeyboardInterrupt

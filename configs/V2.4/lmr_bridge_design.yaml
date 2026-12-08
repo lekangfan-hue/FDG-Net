@@ -1,0 +1,40 @@
+status: design_only
+mechanisms: [gaussian, garch, rs_var]
+dimensions: [4]
+contexts: 8
+future_horizon: 8
+L: [8, 16, 32, 64]
+M: [16, 32, 64, 128]
+R: [8, 16, 32, 64, 128]
+maximum_history: 64
+independent_history_repeats: 24
+purpose:
+  controlled: fixed_full_history_oracle
+  conditional: L_specific_suffix_oracle
+streams:
+  anchor: history_stream
+  auxiliary: auxiliary_history_stream
+  estimated_future: future_stream
+  reference: reference_stream
+  normalization: normalization_stream
+pilot:
+  seeds: [2060, 2061, 2062, 2063, 2064, 2065, 2066, 2067, 2068, 2069]
+  phase: one_factor
+  log_reference_precision_runtime_memory: true
+  garch_suffix_requires_validated_boundary_filter: true
+  report_seed_pairing_and_overlap: true
+formal:
+  seeds: [2070, 2071, 2072, 2073, 2074, 2075, 2076, 2077, 2078, 2079, 2080, 2081, 2082, 2083, 2084, 2085, 2086, 2087, 2088, 2089]
+  minimum_independent_seeds: 20
+  scale_decision_after_pilot: true
+stages:
+  one_factor:
+    L: {M: 64, R: 128}
+    M: {L: 16, R: 128}
+    R: {L: 16, M: 64}
+  two_factor:
+    LxM: {R: 128}
+    LxR: {M: 64}
+    MxR_stress: {L: [8, 64], M: [16, 128], R: [8, 128]}
+  full_factorial:
+    enabled: false

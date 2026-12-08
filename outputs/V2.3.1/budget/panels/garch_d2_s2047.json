@@ -1,0 +1,6 @@
+{
+  "mechanism": "garch",
+  "dimension": 2,
+  "data_seed": 2047,
+  "device": "cuda:1"
+}
