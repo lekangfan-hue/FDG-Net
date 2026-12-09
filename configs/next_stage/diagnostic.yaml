@@ -1,0 +1,16 @@
+baseline: 54418a92be7acdaf9d392f7731b0d00cc8cbce38
+mechanisms_by_seed: [gaussian_var, gaussian_coupling, student_t_var, garch]
+task_modes: [condition_aware, history_only]
+pilot_seeds: [2201,2202,2203,2204,2205,2206,2207,2208,2209,2210]
+formal_seeds: [2301,2302,2303,2304,2305,2306,2307,2308,2309,2310,2311,2312,2313,2314,2315,2316,2317,2318,2319,2320]
+pilot_train_seeds: [6101,6102]
+formal_train_seeds: [6201,6202,6203]
+permutation_seeds: [6301,6302,6303,6304,6305]
+epochs: 35
+primary_comparison: [A3,A1]
+primary_metrics: [within_c_spearman, within_c_local_dist@3]
+permutation_min_stratum: 8
+retrieval_k: [3,5,10]
+cross_reference_m: 256
+cross_reference_streams: [40,41]
+do_not_repartition: true
