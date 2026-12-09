@@ -1,0 +1,512 @@
+{
+  "dataset": {
+    "v": "ucogl_ds_v2",
+    "mechanism": "gaussian_coupling",
+    "task_mode": "condition_aware",
+    "metric": "trajectory_energy",
+    "traj_alphas": [
+      1.0,
+      0.5,
+      0.25
+    ],
+    "history_length": 48,
+    "prediction_length": 24,
+    "n_train_groups": 16,
+    "n_val_groups": 6,
+    "n_test_groups": 8,
+    "anchors_per_group": 12,
+    "n_reps": 16,
+    "mc_per_rep": 40,
+    "mc_test_ref": 512,
+    "data_seed": 2318,
+    "within_condition_pairs_only": false
+  },
+  "dataset_hash": "a6a5104c203bd194",
+  "split_sizes": {
+    "train": 192,
+    "validation": 72,
+    "test": 96
+  },
+  "permutation_diagnostics": [
+    {
+      "permutation": 6301,
+      "group": 0,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 1,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 2,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 3,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 4,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 5,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 6,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 7,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 8,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 9,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 10,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 11,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 12,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 13,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 14,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6301,
+      "group": 15,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 0,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 1,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 2,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 3,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 4,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 5,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 6,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 7,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 8,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 9,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 10,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 11,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 12,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 13,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 14,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6302,
+      "group": 15,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 0,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 1,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 2,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 3,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 4,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 5,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 6,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 7,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 8,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 9,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 10,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 11,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 12,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 13,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 14,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6303,
+      "group": 15,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 0,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 1,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 2,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 3,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 4,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 5,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 6,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 7,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 8,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 9,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 10,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 11,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 12,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 13,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 14,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6304,
+      "group": 15,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 0,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 1,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 2,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 3,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 4,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 5,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 6,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 7,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 8,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 9,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 10,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 11,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 12,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 13,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 14,
+      "fallback": false,
+      "count": 660
+    },
+    {
+      "permutation": 6305,
+      "group": 15,
+      "fallback": false,
+      "count": 660
+    }
+  ]
+}

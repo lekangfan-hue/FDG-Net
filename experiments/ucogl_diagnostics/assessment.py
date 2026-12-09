@@ -33,12 +33,10 @@ def write(path, text):
     path.write_text(text.strip()+"\n")
 
 
-def main():
+def d1_evidence():
     a=json.loads((D1/"formal/manifest.json").read_text())
-    b=json.loads((D2/"manifest.json").read_text())
-    assert a["completed"] and b["completed"]
+    assert a["completed"]
     d1=pd.read_csv(D1_REPORT/"D1_STATISTICAL_TESTS.csv")
-    d2=pd.read_csv(D2_REPORT/"D2_PAIRED_TESTS.csv")
     strengths=pd.read_csv(D1_REPORT/"D1_SUPERVISION_STRENGTH.csv")
     s=strengths.groupby("method")[["active_fraction","mean_weight","ess","grad_norm","loss","validation_loss"]].mean()
     comparisons=[("A3","A1"),("A3","A4"),("A3","A5"),("A3","A2"),("A2","A0"),("A3","A0")]
@@ -53,7 +51,7 @@ def main():
 
 D1 Pilot 完成 10 个独立数据种子和每种子 2 个训练种子。正式分析用另外 20 个独立数据种子和每种子 3 个训练种子，两种任务模式分别执行。每个数据种子按冻结顺序指派一个生成机制，正式期四机制分别有 5 个数据种子。主对比预先冻结为 A3 减 A1 的同工况 Spearman 和 Local Distribution Distance@3。两种模式的结果先在种子内汇总，跨机制的分层证据以实际种子数为限。
 
-两种模式共完成 {a["completed_runs"]} 次正式训练。所有变体沿用同一 DGCE、E5 分区随机流、16/6/8 组划分、训练描述符和 35 轮预算。训练批序与三元组序列按种子预先冻结，检查点按原有验证集同工况 Spearman 规则选择。A0 重放 M2 的硬间隔监督，A1 重放原始 A2 Soft BCE，A2 重放原始 UCOGL。A3 用训练集全部有效三元组定义均值，包括零权重，A5 只保留原零权重位置。A4 在同工况和训练侧池化间隔四分位层置换，样本不足时整组回退，每个训练种子保留五个置换。统计先整合置换重复，再对每个独立数据种子与其内部的训练重复做嵌套自举和种子级精确符号翻转。验证损失用于记录，使用训练集归一化常数。
+两种模式共完成 {a["completed_runs"]} 次正式训练。所有变体沿用同一 DGCE、E5 分区随机流、16/6/8 组划分、训练描述符和 35 轮预算。训练批序与三元组序列按种子预先冻结，检查点按原有验证集同工况 Spearman 规则选择。A0 重放 M2 的硬间隔监督，A1 重放原始 A2 Soft BCE，A2 重放原始 UCOGL。A3 用训练集全部有效三元组定义均值，包括零权重，A5 只保留原零权重位置。A4 在同工况和训练侧池化间隔四分位层置换，样本不足时整组回退，每个训练种子保留五个置换。统计先整合置换重复，再对每个独立数据种子与其内部的训练重复做嵌套自举和种子级精确符号翻转。A4 的训练置换仅用于训练集，其验证损失记录原位置的归一化可靠性权重。
 
 ## 监督强度
 
@@ -69,10 +67,18 @@ Spearman 以高为优，Local Distribution Distance@3 以低为优。区间和 H
 
 [逐方法统计](D1_ABLATION_SUMMARY.csv) · [精确配对检验](D1_STATISTICAL_TESTS.csv) · [分阶段监督统计](D1_SUPERVISION_STRENGTH.csv) · [图与底层数据](../../outputs/UCOGL_D1/figures/)
 """)
+    return d1,s,local,metrics
+
+
+def main():
+    b=json.loads((D2/"manifest.json").read_text())
+    assert b["completed"]
+    d1,s,local,metrics=d1_evidence()
+    d2=pd.read_csv(D2_REPORT/"D2_PAIRED_TESTS.csv")
     rows=[]
     for mode in ("condition_aware","history_only"):
         rows.append(f"### {mode}\n\n"+matrix(d2,{"task_mode":mode,"scenario":"global","k":10},
-                   [("A3","A1"),("A3","DGCE-FDAR")],["oracle_overlap","retrieval_regret","energy_score"]))
+                   [("A3","A1"),("A3","A2"),("A3","DGCE-FDAR")],["oracle_overlap","retrieval_regret","energy_score"]))
     downstream="\n\n".join(rows)
     assoc=pd.read_csv(D2_REPORT/"D2_LOCAL_TO_GLOBAL_ASSOCIATION.csv")
     associations="\n".join(f"- {row.mode} 下，局部 Spearman 差与 {row.outcome} 的种子级 Spearman 为 {row.rho:.3f}，95% CI [{row.low:.3f}, {row.high:.3f}]。"
