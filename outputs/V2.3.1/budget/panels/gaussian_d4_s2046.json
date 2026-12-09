@@ -1,0 +1,6 @@
+{
+  "mechanism": "gaussian",
+  "dimension": 4,
+  "data_seed": 2046,
+  "device": "cuda:1"
+}

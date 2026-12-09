@@ -1,0 +1,13 @@
+protocol,scope,gap,metric,method,mean,ci_low,ci_high,n_seeds
+A,complete,all,pairwise_accuracy,Fixed Smoothing,0.8579266028025794,0.8547521027095734,0.8608503914000496,20
+A,complete,all,pairwise_accuracy,Hard Ranking,0.909690662202381,0.9070419844370042,0.9121828632657492,20
+A,complete,all,pairwise_accuracy,MC-POS,0.8579266028025794,0.8547521027095734,0.8608503914000496,20
+A,complete,all,pairwise_accuracy,MC-POS + Soft-BCE,0.8794931950644841,0.8765513199094743,0.8821351012214781,20
+B,complete,all,pairwise_accuracy,Fixed Smoothing,0.8579266028025794,0.8547521027095734,0.8608503914000496,20
+B,complete,all,pairwise_accuracy,Hard Ranking,0.8730412791418651,0.869909177749876,0.8760611316499256,20
+B,complete,all,pairwise_accuracy,MC-POS,0.8579266028025794,0.8547521027095734,0.8608503914000496,20
+B,complete,all,pairwise_accuracy,MC-POS + Soft-BCE,0.8794931950644841,0.8765513199094743,0.8821351012214781,20
+C,within_time_tolerance,all,pairwise_accuracy,Fixed Smoothing,0.8713261797774665,0.8686376913612668,0.8739174605606131,20
+C,within_time_tolerance,all,pairwise_accuracy,Hard Ranking,0.9212635436118892,0.9188794922482882,0.923569004945728,20
+C,within_time_tolerance,all,pairwise_accuracy,MC-POS,0.8713261797774665,0.8686376913612668,0.8739174605606131,20
+C,within_time_tolerance,all,pairwise_accuracy,MC-POS + Soft-BCE,0.8908553386632431,0.8883570218886168,0.8932278287182929,20

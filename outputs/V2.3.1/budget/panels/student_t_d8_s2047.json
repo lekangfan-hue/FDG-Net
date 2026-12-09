@@ -1,0 +1,6 @@
+{
+  "mechanism": "student_t",
+  "dimension": 8,
+  "data_seed": 2047,
+  "device": "cuda:1"
+}

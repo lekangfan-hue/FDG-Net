@@ -1,0 +1,19 @@
+baseline_commit: 109025e62c3b98587cece5816fe245f602d8bf8f
+em:
+  caps: [100, 300, 500]
+  prior_multipliers: [0.1, 1.0, 10.0]
+  prior_cap: 5000
+reference:
+  multipliers: [1, 2, 4, 8]
+  last_multiplier: 16
+  quadrature_orders: [128, 256, 512]
+  independent_streams: 2
+  max_adjacent_relative_l1: 0.02
+  min_adjacent_spearman: 0.99
+budget:
+  warmups: 2
+  timed_repeats: 10
+  runtime_relative_tolerance: 0.10
+  profiling_M: [16, 32, 64, 128]
+  profiling_seed_offset: 3
+  hard_candidates_in_R: [0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3, 3.5, 4, 5, 6, 8]
