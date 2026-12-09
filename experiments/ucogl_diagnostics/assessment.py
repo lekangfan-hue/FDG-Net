@@ -107,10 +107,18 @@ D2 使用 D1 正式模型检查点和同一训练库，额外比较同预算的 
     p_s,p_dist=[lookup(d1,scope="macro",method="A3",comparator="A1",metric=m) for m in metrics]
     specificity=lookup(d1,scope="macro",method="A3",comparator="A4",metric=metrics[0])
     scale=lookup(d1,scope="macro",method="A3",comparator="A2",metric=metrics[0])
+    scale_local=lookup(d1,scope="macro",method="A3",comparator="A2",metric=metrics[1])
+    scale_note=("归一化降低了同工况 Spearman，并提高了局部距离，两项均通过 Holm 校正。"
+                if scale["mean"]<0 and scale_local["mean"]>0 and max(scale.p_holm,scale_local.p_holm)<.05 else
+                "归一化效应依照 A3 与 A2 的配对区间判读。")
     main_win=p_s["mean"]>0 and p_dist["mean"]<0 and max(p_s.p_holm,p_dist.p_holm)<.05
     global_rows=[lookup(d2,task_mode=mode,scenario="global",k=10,method="A3", comparator="A1",metric=m)
                  for mode in ("condition_aware","history_only") for m in ("retrieval_regret","energy_score")]
     all_win=all(row["mean"]<0 and row.p_holm<.05 for row in global_rows)
+    risk_note=("在两种模式下，A3 相对无权重 Soft BCE 的全局 Regret 都升高，Energy Score 都未检出改善。"
+               if all(row["mean"]>0 and row.p_holm<.05 for row in global_rows[::2])
+               and all(row.p_holm>=.05 for row in global_rows[1::2]) else
+               "全局 Regret 和 Energy Score 的位移及不确定性分别列出。")
     if main_win and all_win and specificity["mean"]>0 and specificity.p_holm<.05:
         decision="情况 A。支持继续保留可靠性权重，定稿时以确认性效应量为依据。"
     elif main_win and not all_win:
@@ -118,7 +126,7 @@ D2 使用 D1 正式模型检查点和同一训练库，额外比较同预算的 
     elif scale["mean"]>0 and scale.p_holm<.05 and not main_win:
         decision="情况 B。归一化改善了部分几何结果。证据支持保留可靠性统计分析，当前加权机制不作为核心创新。"
     elif specificity.low<=0<=specificity.high:
-        decision="情况 C。当前数据未建立样本特异性的独立增益。区间包含零表示证据不足，等价需要另行检验。"
+        decision="情况 C。当前数据未建立样本特异性的独立增益。保留排序可靠性作为统计贡献，当前可靠性加权不作为核心方法。区间包含零表示证据不足，等价需要另行检验。"
     else:
         decision="现有结果无法完整满足四种情形中的任一证据条件，保留各对比及区间。"
     write(ROOT/"reports/next_stage/FINAL_RESEARCH_ASSESSMENT.md",f"""
@@ -132,11 +140,13 @@ D2 使用 D1 正式模型检查点和同一训练库，额外比较同预算的 
 
 {local}
 
-A3 的训练平均权重为 {s.loc["A3","mean_weight"]:.3f}，A2 为 {s.loc["A2","mean_weight"]:.3f}。A3 与 A2 的差度量放大原监督后的结果。A3 与 A4、A5 的结果对应样本匹配和连续权重两条机制。
+A3 的训练平均权重为 {s.loc["A3","mean_weight"]:.3f}，A2 为 {s.loc["A2","mean_weight"]:.3f}。两组非零率均约 {s.loc["A3","active_fraction"]:.1%}，每轮 ESS 约 {s.loc["A3","ess"]:.0f}，平均梯度范数从 {s.loc["A2","grad_norm"]:.3f} 增至 {s.loc["A3","grad_norm"]:.3f}。{scale_note} A3 与 A4、A5 的结果对应样本匹配和连续权重两条机制。
 
 ## 局部几何、检索与风险
 
 {downstream}
+
+{risk_note}
 
 {associations}
 

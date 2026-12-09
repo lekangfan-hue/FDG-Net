@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "data_seed": 2317,
+  "mechanism": "gaussian_var",
+  "task_mode": "history_only",
+  "dataset_hash": "33648aa126ee2e06",
+  "matches": 18432,
+  "independent_reference_streams": [
+    40,
+    41
+  ],
+  "runtime": 8.32039565697778
+}

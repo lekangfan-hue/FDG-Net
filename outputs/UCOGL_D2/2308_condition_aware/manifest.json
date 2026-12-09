@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "data_seed": 2308,
+  "mechanism": "garch",
+  "task_mode": "condition_aware",
+  "dataset_hash": "f4dfdca6632c9887",
+  "matches": 0,
+  "independent_reference_streams": [
+    40,
+    41
+  ],
+  "runtime": 10.06830424699001
+}

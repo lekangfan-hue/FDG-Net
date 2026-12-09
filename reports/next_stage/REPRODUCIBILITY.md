@@ -18,6 +18,6 @@ python -m experiments.ucogl_diagnostics.assessment
 
 [预先冻结的预算、种子和主指标](../../configs/next_stage/diagnostic.yaml) 使用 E5 分区生成规则和原模型设定，正式种子与 Pilot 隔离。划分尺寸、输入模态、骨干、优化器和 140 次更新对全部 D1 方法一致。D1 的 A0、A1 和 A2 分别对应原 UCOGL 的 M2 Within Hard、A2 Soft BCE 和原始 UCOGL。A3、A4、A5 共用原始可靠性生成，只改变已定义的权重分配。
 
-完整计算工件在工作树本地的 `outputs/UCOGL_D1` 与 `outputs/UCOGL_D2`。保留每个训练种子的检查点、嵌入、峰值显存和训练日志，原始 Oracle 面板保留抽样配置与校验信息。D2 的逐查询结果和邻居矩阵在各独立数据面板。Git 提交包含可复现代码、运行说明、逐种子汇总、统计和图表；大型缓存、检查点和逐查询二进制归档由本地工作树维护。
+完整计算工件在工作树本地的 `outputs/UCOGL_D1` 与 `outputs/UCOGL_D2`。保留每个训练种子的检查点、嵌入、峰值显存和训练日志，原始 Oracle 面板保留抽样配置与校验信息。Git 提交包含代码、逐种子结果、逐查询结果和邻居矩阵、统计及图表。大型训练缓存、检查点和嵌入保存在本地工作树。
 
 [初始审计](INITIAL_REPOSITORY_AUDIT.md)

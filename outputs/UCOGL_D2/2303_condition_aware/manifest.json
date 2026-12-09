@@ -1,0 +1,13 @@
+{
+  "completed": true,
+  "data_seed": 2303,
+  "mechanism": "student_t_var",
+  "task_mode": "condition_aware",
+  "dataset_hash": "76c166a53ed83c46",
+  "matches": 0,
+  "independent_reference_streams": [
+    40,
+    41
+  ],
+  "runtime": 9.394621363957413
+}

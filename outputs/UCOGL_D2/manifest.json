@@ -1,0 +1,354 @@
+{
+  "experiment_id": "UCOGL-D2",
+  "git_commit": "bdef3a2b028ac0433c8e2ccb915bec5ca84b896b",
+  "branch": "ucogl-d1-d2-diagnostic",
+  "config_path": "configs/next_stage/diagnostic.yaml",
+  "random_seeds": [
+    2301,
+    2302,
+    2303,
+    2304,
+    2305,
+    2306,
+    2307,
+    2308,
+    2309,
+    2310,
+    2311,
+    2312,
+    2313,
+    2314,
+    2315,
+    2316,
+    2317,
+    2318,
+    2319,
+    2320
+  ],
+  "train_seeds": [
+    6201,
+    6202,
+    6203
+  ],
+  "data_split": {
+    "history_length": 48,
+    "prediction_length": 24,
+    "n_train_groups": 16,
+    "n_val_groups": 6,
+    "n_test_groups": 8,
+    "anchors_per_group": 12,
+    "n_reps": 16,
+    "mc_per_rep": 40,
+    "mc_test_ref": 512,
+    "rng_scheme": "partitioned_v2"
+  },
+  "model_config": {
+    "hidden_dim": 128,
+    "num_heads": 4,
+    "num_layers": 2,
+    "patch_size": 4,
+    "patch_stride": 2,
+    "dropout": 0.1
+  },
+  "oracle_config": {
+    "cross_reference_m": 256,
+    "reference_streams": [
+      40,
+      41
+    ]
+  },
+  "runtime": [
+    {
+      "completed": true,
+      "failed_runs": [],
+      "method_gate": false,
+      "device": "NVIDIA GeForce RTX 4090",
+      "methods": [
+        [
+          "A0",
+          null
+        ],
+        [
+          "A1",
+          null
+        ],
+        [
+          "A2",
+          null
+        ],
+        [
+          "A3",
+          null
+        ],
+        [
+          "M1",
+          null
+        ],
+        [
+          "DGCE-FDAR",
+          null
+        ]
+      ]
+    },
+    {
+      "completed": true,
+      "failed_runs": [],
+      "method_gate": false,
+      "device": "NVIDIA GeForce RTX 4090",
+      "methods": [
+        [
+          "A0",
+          null
+        ],
+        [
+          "A1",
+          null
+        ],
+        [
+          "A2",
+          null
+        ],
+        [
+          "A3",
+          null
+        ],
+        [
+          "M1",
+          null
+        ],
+        [
+          "DGCE-FDAR",
+          null
+        ]
+      ]
+    },
+    {
+      "completed": true,
+      "failed_runs": [],
+      "method_gate": false,
+      "device": "NVIDIA GeForce RTX 4090",
+      "methods": [
+        [
+          "A0",
+          null
+        ],
+        [
+          "A1",
+          null
+        ],
+        [
+          "A2",
+          null
+        ],
+        [
+          "A3",
+          null
+        ],
+        [
+          "M1",
+          null
+        ],
+        [
+          "DGCE-FDAR",
+          null
+        ]
+      ]
+    },
+    {
+      "completed": true,
+      "failed_runs": [],
+      "method_gate": false,
+      "device": "NVIDIA GeForce RTX 4090",
+      "methods": [
+        [
+          "A0",
+          null
+        ],
+        [
+          "A1",
+          null
+        ],
+        [
+          "A2",
+          null
+        ],
+        [
+          "A3",
+          null
+        ],
+        [
+          "M1",
+          null
+        ],
+        [
+          "DGCE-FDAR",
+          null
+        ]
+      ]
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 4090",
+  "completed": true,
+  "failed_runs": [],
+  "environment": {
+    "python": "3.10.14",
+    "numpy": "1.26.4"
+  },
+  "output_files": [
+    "2301_condition_aware/manifest.json",
+    "2301_condition_aware/queries.csv.gz",
+    "2301_condition_aware/reference_and_neighbors.npz",
+    "2301_history_only/manifest.json",
+    "2301_history_only/queries.csv.gz",
+    "2301_history_only/reference_and_neighbors.npz",
+    "2302_condition_aware/manifest.json",
+    "2302_condition_aware/queries.csv.gz",
+    "2302_condition_aware/reference_and_neighbors.npz",
+    "2302_history_only/manifest.json",
+    "2302_history_only/queries.csv.gz",
+    "2302_history_only/reference_and_neighbors.npz",
+    "2303_condition_aware/manifest.json",
+    "2303_condition_aware/queries.csv.gz",
+    "2303_condition_aware/reference_and_neighbors.npz",
+    "2303_history_only/manifest.json",
+    "2303_history_only/queries.csv.gz",
+    "2303_history_only/reference_and_neighbors.npz",
+    "2304_condition_aware/manifest.json",
+    "2304_condition_aware/queries.csv.gz",
+    "2304_condition_aware/reference_and_neighbors.npz",
+    "2304_history_only/manifest.json",
+    "2304_history_only/queries.csv.gz",
+    "2304_history_only/reference_and_neighbors.npz",
+    "2305_condition_aware/manifest.json",
+    "2305_condition_aware/queries.csv.gz",
+    "2305_condition_aware/reference_and_neighbors.npz",
+    "2305_history_only/manifest.json",
+    "2305_history_only/queries.csv.gz",
+    "2305_history_only/reference_and_neighbors.npz",
+    "2306_condition_aware/manifest.json",
+    "2306_condition_aware/queries.csv.gz",
+    "2306_condition_aware/reference_and_neighbors.npz",
+    "2306_history_only/manifest.json",
+    "2306_history_only/queries.csv.gz",
+    "2306_history_only/reference_and_neighbors.npz",
+    "2307_condition_aware/manifest.json",
+    "2307_condition_aware/queries.csv.gz",
+    "2307_condition_aware/reference_and_neighbors.npz",
+    "2307_history_only/manifest.json",
+    "2307_history_only/queries.csv.gz",
+    "2307_history_only/reference_and_neighbors.npz",
+    "2308_condition_aware/manifest.json",
+    "2308_condition_aware/queries.csv.gz",
+    "2308_condition_aware/reference_and_neighbors.npz",
+    "2308_history_only/manifest.json",
+    "2308_history_only/queries.csv.gz",
+    "2308_history_only/reference_and_neighbors.npz",
+    "2309_condition_aware/manifest.json",
+    "2309_condition_aware/queries.csv.gz",
+    "2309_condition_aware/reference_and_neighbors.npz",
+    "2309_history_only/manifest.json",
+    "2309_history_only/queries.csv.gz",
+    "2309_history_only/reference_and_neighbors.npz",
+    "2310_condition_aware/manifest.json",
+    "2310_condition_aware/queries.csv.gz",
+    "2310_condition_aware/reference_and_neighbors.npz",
+    "2310_history_only/manifest.json",
+    "2310_history_only/queries.csv.gz",
+    "2310_history_only/reference_and_neighbors.npz",
+    "2311_condition_aware/manifest.json",
+    "2311_condition_aware/queries.csv.gz",
+    "2311_condition_aware/reference_and_neighbors.npz",
+    "2311_history_only/manifest.json",
+    "2311_history_only/queries.csv.gz",
+    "2311_history_only/reference_and_neighbors.npz",
+    "2312_condition_aware/manifest.json",
+    "2312_condition_aware/queries.csv.gz",
+    "2312_condition_aware/reference_and_neighbors.npz",
+    "2312_history_only/manifest.json",
+    "2312_history_only/queries.csv.gz",
+    "2312_history_only/reference_and_neighbors.npz",
+    "2313_condition_aware/manifest.json",
+    "2313_condition_aware/queries.csv.gz",
+    "2313_condition_aware/reference_and_neighbors.npz",
+    "2313_history_only/manifest.json",
+    "2313_history_only/queries.csv.gz",
+    "2313_history_only/reference_and_neighbors.npz",
+    "2314_condition_aware/manifest.json",
+    "2314_condition_aware/queries.csv.gz",
+    "2314_condition_aware/reference_and_neighbors.npz",
+    "2314_history_only/manifest.json",
+    "2314_history_only/queries.csv.gz",
+    "2314_history_only/reference_and_neighbors.npz",
+    "2315_condition_aware/manifest.json",
+    "2315_condition_aware/queries.csv.gz",
+    "2315_condition_aware/reference_and_neighbors.npz",
+    "2315_history_only/manifest.json",
+    "2315_history_only/queries.csv.gz",
+    "2315_history_only/reference_and_neighbors.npz",
+    "2316_condition_aware/manifest.json",
+    "2316_condition_aware/queries.csv.gz",
+    "2316_condition_aware/reference_and_neighbors.npz",
+    "2316_history_only/manifest.json",
+    "2316_history_only/queries.csv.gz",
+    "2316_history_only/reference_and_neighbors.npz",
+    "2317_condition_aware/manifest.json",
+    "2317_condition_aware/queries.csv.gz",
+    "2317_condition_aware/reference_and_neighbors.npz",
+    "2317_history_only/manifest.json",
+    "2317_history_only/queries.csv.gz",
+    "2317_history_only/reference_and_neighbors.npz",
+    "2318_condition_aware/manifest.json",
+    "2318_condition_aware/queries.csv.gz",
+    "2318_condition_aware/reference_and_neighbors.npz",
+    "2318_history_only/manifest.json",
+    "2318_history_only/queries.csv.gz",
+    "2318_history_only/reference_and_neighbors.npz",
+    "2319_condition_aware/manifest.json",
+    "2319_condition_aware/queries.csv.gz",
+    "2319_condition_aware/reference_and_neighbors.npz",
+    "2319_history_only/manifest.json",
+    "2319_history_only/queries.csv.gz",
+    "2319_history_only/reference_and_neighbors.npz",
+    "2320_condition_aware/manifest.json",
+    "2320_condition_aware/queries.csv.gz",
+    "2320_condition_aware/reference_and_neighbors.npz",
+    "2320_history_only/manifest.json",
+    "2320_history_only/queries.csv.gz",
+    "2320_history_only/reference_and_neighbors.npz",
+    "figures/D2_1_condition_aware.csv",
+    "figures/D2_1_condition_aware.pdf",
+    "figures/D2_1_condition_aware.png",
+    "figures/D2_1_history_only.csv",
+    "figures/D2_1_history_only.pdf",
+    "figures/D2_1_history_only.png",
+    "figures/D2_2_condition_aware.csv",
+    "figures/D2_2_condition_aware.pdf",
+    "figures/D2_2_condition_aware.png",
+    "figures/D2_2_history_only.csv",
+    "figures/D2_2_history_only.pdf",
+    "figures/D2_2_history_only.png",
+    "figures/D2_3_condition_aware.csv",
+    "figures/D2_3_condition_aware.pdf",
+    "figures/D2_3_condition_aware.png",
+    "figures/D2_3_history_only.csv",
+    "figures/D2_3_history_only.pdf",
+    "figures/D2_3_history_only.png",
+    "figures/D2_4_condition_aware.csv",
+    "figures/D2_4_condition_aware.pdf",
+    "figures/D2_4_condition_aware.png",
+    "figures/D2_4_history_only.csv",
+    "figures/D2_4_history_only.pdf",
+    "figures/D2_4_history_only.png",
+    "largest_regret_queries.csv",
+    "local_global_paired_by_seed.csv",
+    "retrieval_by_seed.csv",
+    "shard_0.log",
+    "shard_1.log",
+    "shard_2.log",
+    "shard_3.log",
+    "worker_0.json",
+    "worker_1.json",
+    "worker_2.json",
+    "worker_3.json"
+  ]
+}

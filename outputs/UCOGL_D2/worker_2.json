@@ -1,0 +1,32 @@
+{
+  "completed": true,
+  "failed_runs": [],
+  "method_gate": false,
+  "device": "NVIDIA GeForce RTX 4090",
+  "methods": [
+    [
+      "A0",
+      null
+    ],
+    [
+      "A1",
+      null
+    ],
+    [
+      "A2",
+      null
+    ],
+    [
+      "A3",
+      null
+    ],
+    [
+      "M1",
+      null
+    ],
+    [
+      "DGCE-FDAR",
+      null
+    ]
+  ]
+}
