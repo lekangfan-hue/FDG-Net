@@ -13,7 +13,8 @@ from .statistics import adjust, paired, seed_statistics
 
 REPORT=ROOT/"reports/UCOGL_D2"
 METRICS=["oracle_overlap","retrieval_regret","local_w1","top_k_local_energy","energy_distance","rank_correlation",
-         "rank_accuracy","energy_score","variogram_score","crps","coverage_90","joint_coverage_90","stream_b_retrieval_regret","stream_b_overlap"]
+         "neighborhood_rank_correlation","rank_accuracy","energy_score","variogram_score","crps","coverage_90",
+         "joint_coverage_90","stream_b_retrieval_regret","stream_b_overlap"]
 
 
 def read_queries():

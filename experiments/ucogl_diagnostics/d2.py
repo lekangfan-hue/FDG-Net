@@ -13,9 +13,10 @@ import torch
 from fdgnet.ucogl.distances import TrajectoryMapConfig, transform_trajectories
 from fdgnet.ucogl.oracle import build_ucogl_oracle
 from fdgnet.ucogl.retrieval import compute_oracle_cross_energy, retrieve_topk_from_distance_matrix
+from fdgnet.ucogl.trainer import _UCOGLTorchDataset, _encode_split
 from fdgnet.v2_2.metrics.finite_sample_distance import exact_w1_pair
 from fdgnet.v2_2.retrieval.probabilistic_evaluation import compute_probabilistic_forecast_scores
-from .d1 import D1, D2, E5, PLAN, ROOT, cases, cell_path, data_cells, load_bundle, run_path, save_json
+from .d1 import D1, D2, E5, PLAN, ROOT, cases, cell_path, data_cells, load_bundle, make_model, run_path, save_json
 
 
 PROTOCOLS=("within_condition","cross_condition","global")
@@ -155,7 +156,8 @@ def evaluate(bundle, test, validation, matrix, matrix_b, test_geometry, scenario
                             energy_distance=float(np.sqrt(max(ed,0.))),top_k_local_energy=float(ref[nb].mean()),
                             oracle_overlap=float(np.isin(nb,best).mean()),retrieval_regret=float(ref[nb].mean()-ref[best].mean()),
                             stream_b_retrieval_regret=float(ref_b[nb].mean()-ref_b[best_b].mean()),
-                            stream_b_overlap=float(np.isin(nb,best_b).mean()),rank_accuracy=float(a),rank_correlation=b)
+                            stream_b_overlap=float(np.isin(nb,best_b).mean()),rank_accuracy=float(a),rank_correlation=b,
+                            neighborhood_rank_correlation=ordering(dm[query,nb],ref[nb])[1])
     return rows,idx,weights
 
 
@@ -173,6 +175,23 @@ def eligible_methods():
             and (primary.p_holm<.05).all())
     return [("A0",None),("A1",None),("A2",None),("A3",None),*cases(True),
             *[(a,p) for a,p in cases() if signal and a in ("A4","A5")]],bool(signal)
+
+
+def encode_checkpoint(run,bundle,method):
+    device=torch.device("cuda")
+    state=torch.load(run/"best_model.pt",map_location="cpu",weights_only=True)
+    if state["dataset_hash"]!=bundle.cache_key or state["method"]!=method:
+        raise RuntimeError(f"Checkpoint provenance mismatch: {run}")
+    model=make_model(bundle).to(device)
+    model.load_state_dict(state["model_state_dict"])
+    embeddings=[]
+    for name in ("train","test","validation"):
+        values=_encode_split(model,_UCOGLTorchDataset(getattr(bundle,name),bundle.task_mode),device)
+        previous=np.load(run/f"{name}_embeddings.npy")
+        if not np.allclose(values,previous,atol=2e-5,rtol=1e-5):
+            raise RuntimeError(f"Checkpoint embedding mismatch: {run} / {name}")
+        embeddings.append(values)
+    return embeddings
 
 
 def capture(identity,methods):
@@ -197,7 +216,7 @@ def capture(identity,methods):
             run=run_path(source,ts,method,p)
             assert (run/"best_model.pt").is_file()
             assert json.loads((run/"metrics.json").read_text())["dataset_hash"]==bundle.cache_key
-            train,test,val=[np.load(run/f"{k}_embeddings.npy") for k in ("train","test","validation")]
+            train,test,val=encode_checkpoint(run,bundle,method)
             for k in PLAN["retrieval_k"]:
                 # Identical masks imply identical outputs; reuse the entire diagnostic without changing input.
                 cache={}
