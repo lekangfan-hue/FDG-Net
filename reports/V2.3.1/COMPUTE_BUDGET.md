@@ -39,3 +39,11 @@
 在 A/B 全网格，Soft-BCE 的 Brier 为 0.12774，ECE 为 0.03310，优于原始 MC-POS（0.13877、0.07026）、Fixed Smoothing（0.14745、0.08603）以及各协议的 Hard。Soft-BCE 相对原始 MC-POS 的 Brier 减少 0.01103，95% CI [0.01074, 0.01136]。C 时间合格子集的减少量为 0.00959，95% CI [0.00932, 0.00988]。全网格下 Soft-BCE 的 Kendall \(\tau_b\) 为 0.700，原始 MC-POS 为 0.683，Hard 在 A、B、C 分别为 0.652、0.614、0.656。这里 Kendall 使用排序分数，包括其平票，和方向正确率评价互补。概率校准结果评价的是独立有限云符号。
 
 [实际调用及逐次计时](../../outputs/V2.3.1/budget/timings/) · [时间匹配表](../../outputs/V2.3.1/budget/allocation.json) · [原始池化距离](../../outputs/V2.3.1/budget/panels/) · [全局配对差](../../outputs/V2.3.1/budget/macro_paired_contrasts.csv) · [分层配对差](../../outputs/V2.3.1/budget/paired_contrasts.csv) · [按 R 的时间配对差](../../outputs/V2.3.1/budget/time_by_R_contrasts.csv) · [精化 Oracle 复核](../../outputs/V2.3.1/budget/refined_direction_contrasts.csv)
+
+## 补充运行环境与精确检验
+
+归档记录计时 GPU 为 GeForce RTX 4090，原运行环境为 Python 3.10.14、NumPy 1.26.4、PyTorch 2.7.1+cu126。补充审核所在主机的 CPU 为 Intel Core i9-14900KF，32 个逻辑 CPU。原计时记录没有逐次落盘 CPU 型号。
+
+等轨迹、等距离条目和时间合格子集的 Hard 减 Soft-BCE 几何准确率分别为 +0.03020、−0.00645 和 +0.03041。三个对照的双侧精确符号翻转 p 都为 2/2²⁰，经对应协议和指标家族的 Holm 校正后为 0.0000572。
+
+[精确配对检验](../../outputs/V2.3.1/completion/exact_budget_tests.csv)
