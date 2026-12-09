@@ -1,0 +1,8 @@
+{
+  "phase": "reconstruct",
+  "completed": true,
+  "utc": "2026-12-09T15:33:19.932765+00:00",
+  "panels": 400,
+  "max_abs_error": 5.960328564036388e-08,
+  "max_relative_error": 5.960439430922556e-08
+}

@@ -1,0 +1,32 @@
+test_01_replays_the_rooted_estimator (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_02_exact_v_bias (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_03_simulated_u_is_unbiased (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_04_shared_anchor_bias (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_05_balanced_components (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_06_oriented_gap (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_07_cantelli_and_nonpositive_mean (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_08_frozen_gap_membership_and_accuracy (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_09_bootstrap_preaggregates_seeds (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_10_audited_five_mechanisms (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.046s
+
+OK
+Verified all archive gates, 400 panels, 8,000 paired cells and 10 unit checks.
+test_01_replays_the_rooted_estimator (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_02_exact_v_bias (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_03_simulated_u_is_unbiased (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_04_shared_anchor_bias (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_05_balanced_components (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_06_oriented_gap (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_07_cantelli_and_nonpositive_mean (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_08_frozen_gap_membership_and_accuracy (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_09_bootstrap_preaggregates_seeds (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+test_10_audited_five_mechanisms (experiments.v2_3_2_theory_validation.tests.TheoryChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.036s
+
+OK
+Verified all archive gates, 400 panels, 8,000 paired cells and 10 unit checks.

@@ -1,0 +1,10 @@
+{
+  "mechanism": "rs_var",
+  "dimension": 4,
+  "data_seed": 2046,
+  "elapsed_seconds": 1.0854441551491618,
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "max_abs_error": 2.9797341483117634e-08,
+  "max_relative_error": 5.940195222963768e-08
+}

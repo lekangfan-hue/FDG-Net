@@ -1,0 +1,24 @@
+base_commit: 11aec356b9b4686a176ca90bb288d18e70917dd7
+v2_3_commit: 109025e62c3b98587cece5816fe245f602d8bf8f
+mechanisms: [gaussian, student_t, gaussian_mixture, garch, rs_var]
+dimensions: [2, 4, 8, 16]
+first_seed: 2036
+last_seed: 2055
+contexts: 8
+M: [16, 32, 64, 128]
+R: [8, 16, 32, 64, 128]
+history_repeats: 24
+future_clouds: 5
+pairs: 28
+triplets: 168
+bootstrap_replicates: 2000
+bootstrap_seed: 23604
+reconstruction:
+  abs_tolerance: 0.00002
+  relative_tolerance: 0.0001
+  smoke_panel: gaussian_d4_s2036
+reproduction:
+  Near-tie: 25.04
+  Stable Near-tie: 23.88
+  Small-gap: 3.49
+gap_curve_bins: 12

@@ -1,0 +1,4 @@
+gap,error_percent,expected_percent,passed
+Near-tie,25.037946428571427,25.04,True
+Stable Near-tie,23.877318467725857,23.88,True
+Small-gap,3.486904761904762,3.49,True

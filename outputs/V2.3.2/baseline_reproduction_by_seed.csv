@@ -1,0 +1,3201 @@
+mechanism,dimension,data_seed,reference_level,gap,triplets,half_tie_error
+gaussian,2,2036,Q512,Near-tie,42,0.21746031746031746
+gaussian,2,2036,Q512,Stable Near-tie,42,0.21746031746031746
+gaussian,2,2036,Q512,Small-gap,42,0.01984126984126984
+gaussian,2,2036,Q512,Stable Small-gap,42,0.01984126984126984
+gaussian,2,2036,Q512,Medium-gap,42,0.00376984126984127
+gaussian,2,2036,Q512,Stable Medium-gap,42,0.00376984126984127
+gaussian,2,2036,Q512,Large-gap,42,0.0001984126984126984
+gaussian,2,2036,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian,2,2037,Q512,Near-tie,42,0.3323412698412698
+gaussian,2,2037,Q512,Stable Near-tie,42,0.3323412698412698
+gaussian,2,2037,Q512,Small-gap,42,0.04642857142857143
+gaussian,2,2037,Q512,Stable Small-gap,42,0.04642857142857143
+gaussian,2,2037,Q512,Medium-gap,42,0.0021825396825396826
+gaussian,2,2037,Q512,Stable Medium-gap,42,0.0021825396825396826
+gaussian,2,2037,Q512,Large-gap,42,0.0
+gaussian,2,2037,Q512,Stable Large-gap,42,0.0
+gaussian,2,2038,Q512,Near-tie,42,0.21448412698412697
+gaussian,2,2038,Q512,Stable Near-tie,42,0.21448412698412697
+gaussian,2,2038,Q512,Small-gap,42,0.008928571428571428
+gaussian,2,2038,Q512,Stable Small-gap,42,0.008928571428571428
+gaussian,2,2038,Q512,Medium-gap,42,0.0
+gaussian,2,2038,Q512,Stable Medium-gap,42,0.0
+gaussian,2,2038,Q512,Large-gap,42,0.0
+gaussian,2,2038,Q512,Stable Large-gap,42,0.0
+gaussian,2,2039,Q512,Near-tie,42,0.3410714285714286
+gaussian,2,2039,Q512,Stable Near-tie,42,0.3410714285714286
+gaussian,2,2039,Q512,Small-gap,42,0.07559523809523809
+gaussian,2,2039,Q512,Stable Small-gap,42,0.07559523809523809
+gaussian,2,2039,Q512,Medium-gap,42,0.001388888888888889
+gaussian,2,2039,Q512,Stable Medium-gap,42,0.001388888888888889
+gaussian,2,2039,Q512,Large-gap,42,0.0
+gaussian,2,2039,Q512,Stable Large-gap,42,0.0
+gaussian,2,2040,Q512,Near-tie,42,0.2617063492063492
+gaussian,2,2040,Q512,Stable Near-tie,42,0.2617063492063492
+gaussian,2,2040,Q512,Small-gap,42,0.020436507936507937
+gaussian,2,2040,Q512,Stable Small-gap,42,0.020436507936507937
+gaussian,2,2040,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,2,2040,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,2,2040,Q512,Large-gap,42,0.0
+gaussian,2,2040,Q512,Stable Large-gap,42,0.0
+gaussian,2,2041,Q512,Near-tie,42,0.2392857142857143
+gaussian,2,2041,Q512,Stable Near-tie,42,0.2392857142857143
+gaussian,2,2041,Q512,Small-gap,42,0.01646825396825397
+gaussian,2,2041,Q512,Stable Small-gap,42,0.01646825396825397
+gaussian,2,2041,Q512,Medium-gap,42,0.0003968253968253968
+gaussian,2,2041,Q512,Stable Medium-gap,42,0.0003968253968253968
+gaussian,2,2041,Q512,Large-gap,42,0.0
+gaussian,2,2041,Q512,Stable Large-gap,42,0.0
+gaussian,2,2042,Q512,Near-tie,42,0.1625
+gaussian,2,2042,Q512,Stable Near-tie,42,0.1625
+gaussian,2,2042,Q512,Small-gap,42,0.0017857142857142857
+gaussian,2,2042,Q512,Stable Small-gap,42,0.0017857142857142857
+gaussian,2,2042,Q512,Medium-gap,42,0.0
+gaussian,2,2042,Q512,Stable Medium-gap,42,0.0
+gaussian,2,2042,Q512,Large-gap,42,0.0
+gaussian,2,2042,Q512,Stable Large-gap,42,0.0
+gaussian,2,2043,Q512,Near-tie,42,0.24682539682539684
+gaussian,2,2043,Q512,Stable Near-tie,42,0.24682539682539684
+gaussian,2,2043,Q512,Small-gap,42,0.040674603174603176
+gaussian,2,2043,Q512,Stable Small-gap,42,0.040674603174603176
+gaussian,2,2043,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,2,2043,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,2,2043,Q512,Large-gap,42,0.0
+gaussian,2,2043,Q512,Stable Large-gap,42,0.0
+gaussian,2,2044,Q512,Near-tie,42,0.2771825396825397
+gaussian,2,2044,Q512,Stable Near-tie,42,0.2771825396825397
+gaussian,2,2044,Q512,Small-gap,42,0.013293650793650793
+gaussian,2,2044,Q512,Stable Small-gap,42,0.013293650793650793
+gaussian,2,2044,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,2,2044,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,2,2044,Q512,Large-gap,42,0.0
+gaussian,2,2044,Q512,Stable Large-gap,42,0.0
+gaussian,2,2045,Q512,Near-tie,42,0.26051587301587303
+gaussian,2,2045,Q512,Stable Near-tie,42,0.26051587301587303
+gaussian,2,2045,Q512,Small-gap,42,0.03214285714285714
+gaussian,2,2045,Q512,Stable Small-gap,42,0.03214285714285714
+gaussian,2,2045,Q512,Medium-gap,42,0.0011904761904761906
+gaussian,2,2045,Q512,Stable Medium-gap,42,0.0011904761904761906
+gaussian,2,2045,Q512,Large-gap,42,0.0
+gaussian,2,2045,Q512,Stable Large-gap,42,0.0
+gaussian,2,2046,Q512,Near-tie,42,0.25912698412698415
+gaussian,2,2046,Q512,Stable Near-tie,42,0.25912698412698415
+gaussian,2,2046,Q512,Small-gap,42,0.035515873015873015
+gaussian,2,2046,Q512,Stable Small-gap,42,0.035515873015873015
+gaussian,2,2046,Q512,Medium-gap,42,0.0005952380952380953
+gaussian,2,2046,Q512,Stable Medium-gap,42,0.0005952380952380953
+gaussian,2,2046,Q512,Large-gap,42,0.0
+gaussian,2,2046,Q512,Stable Large-gap,42,0.0
+gaussian,2,2047,Q512,Near-tie,42,0.2400793650793651
+gaussian,2,2047,Q512,Stable Near-tie,42,0.2400793650793651
+gaussian,2,2047,Q512,Small-gap,42,0.005555555555555556
+gaussian,2,2047,Q512,Stable Small-gap,42,0.005555555555555556
+gaussian,2,2047,Q512,Medium-gap,42,0.0
+gaussian,2,2047,Q512,Stable Medium-gap,42,0.0
+gaussian,2,2047,Q512,Large-gap,42,0.0
+gaussian,2,2047,Q512,Stable Large-gap,42,0.0
+gaussian,2,2048,Q512,Near-tie,42,0.15119047619047618
+gaussian,2,2048,Q512,Stable Near-tie,42,0.15119047619047618
+gaussian,2,2048,Q512,Small-gap,42,0.005158730158730159
+gaussian,2,2048,Q512,Stable Small-gap,42,0.005158730158730159
+gaussian,2,2048,Q512,Medium-gap,42,0.0
+gaussian,2,2048,Q512,Stable Medium-gap,42,0.0
+gaussian,2,2048,Q512,Large-gap,42,0.0
+gaussian,2,2048,Q512,Stable Large-gap,42,0.0
+gaussian,2,2049,Q512,Near-tie,42,0.2779761904761905
+gaussian,2,2049,Q512,Stable Near-tie,42,0.2779761904761905
+gaussian,2,2049,Q512,Small-gap,42,0.030357142857142857
+gaussian,2,2049,Q512,Stable Small-gap,42,0.030357142857142857
+gaussian,2,2049,Q512,Medium-gap,42,0.0007936507936507937
+gaussian,2,2049,Q512,Stable Medium-gap,42,0.0007936507936507937
+gaussian,2,2049,Q512,Large-gap,42,0.0
+gaussian,2,2049,Q512,Stable Large-gap,42,0.0
+gaussian,2,2050,Q512,Near-tie,42,0.2992063492063492
+gaussian,2,2050,Q512,Stable Near-tie,42,0.2992063492063492
+gaussian,2,2050,Q512,Small-gap,42,0.05119047619047619
+gaussian,2,2050,Q512,Stable Small-gap,42,0.05119047619047619
+gaussian,2,2050,Q512,Medium-gap,42,0.0003968253968253968
+gaussian,2,2050,Q512,Stable Medium-gap,42,0.0003968253968253968
+gaussian,2,2050,Q512,Large-gap,42,0.0
+gaussian,2,2050,Q512,Stable Large-gap,42,0.0
+gaussian,2,2051,Q512,Near-tie,42,0.3117063492063492
+gaussian,2,2051,Q512,Stable Near-tie,42,0.3117063492063492
+gaussian,2,2051,Q512,Small-gap,42,0.03194444444444444
+gaussian,2,2051,Q512,Stable Small-gap,42,0.03194444444444444
+gaussian,2,2051,Q512,Medium-gap,42,0.0017857142857142857
+gaussian,2,2051,Q512,Stable Medium-gap,42,0.0017857142857142857
+gaussian,2,2051,Q512,Large-gap,42,0.0
+gaussian,2,2051,Q512,Stable Large-gap,42,0.0
+gaussian,2,2052,Q512,Near-tie,42,0.30972222222222223
+gaussian,2,2052,Q512,Stable Near-tie,42,0.30972222222222223
+gaussian,2,2052,Q512,Small-gap,42,0.0884920634920635
+gaussian,2,2052,Q512,Stable Small-gap,42,0.0884920634920635
+gaussian,2,2052,Q512,Medium-gap,42,0.023214285714285715
+gaussian,2,2052,Q512,Stable Medium-gap,42,0.023214285714285715
+gaussian,2,2052,Q512,Large-gap,42,0.0011904761904761906
+gaussian,2,2052,Q512,Stable Large-gap,42,0.0011904761904761906
+gaussian,2,2053,Q512,Near-tie,42,0.2150793650793651
+gaussian,2,2053,Q512,Stable Near-tie,42,0.2150793650793651
+gaussian,2,2053,Q512,Small-gap,42,0.01488095238095238
+gaussian,2,2053,Q512,Stable Small-gap,42,0.01488095238095238
+gaussian,2,2053,Q512,Medium-gap,42,0.0
+gaussian,2,2053,Q512,Stable Medium-gap,42,0.0
+gaussian,2,2053,Q512,Large-gap,42,0.0
+gaussian,2,2053,Q512,Stable Large-gap,42,0.0
+gaussian,2,2054,Q512,Near-tie,42,0.19047619047619047
+gaussian,2,2054,Q512,Stable Near-tie,42,0.19047619047619047
+gaussian,2,2054,Q512,Small-gap,42,0.015674603174603174
+gaussian,2,2054,Q512,Stable Small-gap,42,0.015674603174603174
+gaussian,2,2054,Q512,Medium-gap,42,0.0
+gaussian,2,2054,Q512,Stable Medium-gap,42,0.0
+gaussian,2,2054,Q512,Large-gap,42,0.0
+gaussian,2,2054,Q512,Stable Large-gap,42,0.0
+gaussian,2,2055,Q512,Near-tie,42,0.2517857142857143
+gaussian,2,2055,Q512,Stable Near-tie,42,0.2517857142857143
+gaussian,2,2055,Q512,Small-gap,42,0.052182539682539685
+gaussian,2,2055,Q512,Stable Small-gap,42,0.052182539682539685
+gaussian,2,2055,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,2,2055,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,2,2055,Q512,Large-gap,42,0.0
+gaussian,2,2055,Q512,Stable Large-gap,42,0.0
+gaussian,4,2036,Q512,Near-tie,42,0.22936507936507936
+gaussian,4,2036,Q512,Stable Near-tie,42,0.22936507936507936
+gaussian,4,2036,Q512,Small-gap,42,0.009325396825396825
+gaussian,4,2036,Q512,Stable Small-gap,42,0.009325396825396825
+gaussian,4,2036,Q512,Medium-gap,42,0.0
+gaussian,4,2036,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2036,Q512,Large-gap,42,0.0
+gaussian,4,2036,Q512,Stable Large-gap,42,0.0
+gaussian,4,2037,Q512,Near-tie,42,0.2773809523809524
+gaussian,4,2037,Q512,Stable Near-tie,42,0.2773809523809524
+gaussian,4,2037,Q512,Small-gap,42,0.02242063492063492
+gaussian,4,2037,Q512,Stable Small-gap,42,0.02242063492063492
+gaussian,4,2037,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,4,2037,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,4,2037,Q512,Large-gap,42,0.0
+gaussian,4,2037,Q512,Stable Large-gap,42,0.0
+gaussian,4,2038,Q512,Near-tie,42,0.13015873015873017
+gaussian,4,2038,Q512,Stable Near-tie,42,0.13015873015873017
+gaussian,4,2038,Q512,Small-gap,42,0.0007936507936507937
+gaussian,4,2038,Q512,Stable Small-gap,42,0.0007936507936507937
+gaussian,4,2038,Q512,Medium-gap,42,0.0
+gaussian,4,2038,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2038,Q512,Large-gap,42,0.0
+gaussian,4,2038,Q512,Stable Large-gap,42,0.0
+gaussian,4,2039,Q512,Near-tie,42,0.21865079365079365
+gaussian,4,2039,Q512,Stable Near-tie,42,0.21865079365079365
+gaussian,4,2039,Q512,Small-gap,42,0.01984126984126984
+gaussian,4,2039,Q512,Stable Small-gap,42,0.01984126984126984
+gaussian,4,2039,Q512,Medium-gap,42,0.0
+gaussian,4,2039,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2039,Q512,Large-gap,42,0.0
+gaussian,4,2039,Q512,Stable Large-gap,42,0.0
+gaussian,4,2040,Q512,Near-tie,42,0.2005952380952381
+gaussian,4,2040,Q512,Stable Near-tie,42,0.2005952380952381
+gaussian,4,2040,Q512,Small-gap,42,0.000992063492063492
+gaussian,4,2040,Q512,Stable Small-gap,42,0.000992063492063492
+gaussian,4,2040,Q512,Medium-gap,42,0.0
+gaussian,4,2040,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2040,Q512,Large-gap,42,0.0
+gaussian,4,2040,Q512,Stable Large-gap,42,0.0
+gaussian,4,2041,Q512,Near-tie,42,0.28015873015873016
+gaussian,4,2041,Q512,Stable Near-tie,42,0.28015873015873016
+gaussian,4,2041,Q512,Small-gap,42,0.02242063492063492
+gaussian,4,2041,Q512,Stable Small-gap,42,0.02242063492063492
+gaussian,4,2041,Q512,Medium-gap,42,0.0007936507936507937
+gaussian,4,2041,Q512,Stable Medium-gap,42,0.0007936507936507937
+gaussian,4,2041,Q512,Large-gap,42,0.0
+gaussian,4,2041,Q512,Stable Large-gap,42,0.0
+gaussian,4,2042,Q512,Near-tie,42,0.09444444444444444
+gaussian,4,2042,Q512,Stable Near-tie,42,0.09444444444444444
+gaussian,4,2042,Q512,Small-gap,42,0.0005952380952380953
+gaussian,4,2042,Q512,Stable Small-gap,42,0.0005952380952380953
+gaussian,4,2042,Q512,Medium-gap,42,0.0
+gaussian,4,2042,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2042,Q512,Large-gap,42,0.0
+gaussian,4,2042,Q512,Stable Large-gap,42,0.0
+gaussian,4,2043,Q512,Near-tie,42,0.17797619047619048
+gaussian,4,2043,Q512,Stable Near-tie,42,0.17797619047619048
+gaussian,4,2043,Q512,Small-gap,42,0.005952380952380952
+gaussian,4,2043,Q512,Stable Small-gap,42,0.005952380952380952
+gaussian,4,2043,Q512,Medium-gap,42,0.0
+gaussian,4,2043,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2043,Q512,Large-gap,42,0.0
+gaussian,4,2043,Q512,Stable Large-gap,42,0.0
+gaussian,4,2044,Q512,Near-tie,42,0.21349206349206348
+gaussian,4,2044,Q512,Stable Near-tie,42,0.21349206349206348
+gaussian,4,2044,Q512,Small-gap,42,0.016666666666666666
+gaussian,4,2044,Q512,Stable Small-gap,42,0.016666666666666666
+gaussian,4,2044,Q512,Medium-gap,42,0.0
+gaussian,4,2044,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2044,Q512,Large-gap,42,0.0
+gaussian,4,2044,Q512,Stable Large-gap,42,0.0
+gaussian,4,2045,Q512,Near-tie,42,0.275
+gaussian,4,2045,Q512,Stable Near-tie,42,0.275
+gaussian,4,2045,Q512,Small-gap,42,0.03115079365079365
+gaussian,4,2045,Q512,Stable Small-gap,42,0.03115079365079365
+gaussian,4,2045,Q512,Medium-gap,42,0.0
+gaussian,4,2045,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2045,Q512,Large-gap,42,0.0
+gaussian,4,2045,Q512,Stable Large-gap,42,0.0
+gaussian,4,2046,Q512,Near-tie,42,0.12202380952380952
+gaussian,4,2046,Q512,Stable Near-tie,42,0.12202380952380952
+gaussian,4,2046,Q512,Small-gap,42,0.0017857142857142857
+gaussian,4,2046,Q512,Stable Small-gap,42,0.0017857142857142857
+gaussian,4,2046,Q512,Medium-gap,42,0.0
+gaussian,4,2046,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2046,Q512,Large-gap,42,0.0
+gaussian,4,2046,Q512,Stable Large-gap,42,0.0
+gaussian,4,2047,Q512,Near-tie,42,0.12757936507936507
+gaussian,4,2047,Q512,Stable Near-tie,42,0.12757936507936507
+gaussian,4,2047,Q512,Small-gap,42,0.001388888888888889
+gaussian,4,2047,Q512,Stable Small-gap,42,0.001388888888888889
+gaussian,4,2047,Q512,Medium-gap,42,0.0
+gaussian,4,2047,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2047,Q512,Large-gap,42,0.0
+gaussian,4,2047,Q512,Stable Large-gap,42,0.0
+gaussian,4,2048,Q512,Near-tie,42,0.36626984126984125
+gaussian,4,2048,Q512,Stable Near-tie,42,0.36626984126984125
+gaussian,4,2048,Q512,Small-gap,42,0.06468253968253969
+gaussian,4,2048,Q512,Stable Small-gap,42,0.06468253968253969
+gaussian,4,2048,Q512,Medium-gap,42,0.0007936507936507937
+gaussian,4,2048,Q512,Stable Medium-gap,42,0.0007936507936507937
+gaussian,4,2048,Q512,Large-gap,42,0.0
+gaussian,4,2048,Q512,Stable Large-gap,42,0.0
+gaussian,4,2049,Q512,Near-tie,42,0.22876984126984126
+gaussian,4,2049,Q512,Stable Near-tie,42,0.22876984126984126
+gaussian,4,2049,Q512,Small-gap,42,0.01626984126984127
+gaussian,4,2049,Q512,Stable Small-gap,42,0.01626984126984127
+gaussian,4,2049,Q512,Medium-gap,42,0.0
+gaussian,4,2049,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2049,Q512,Large-gap,42,0.0
+gaussian,4,2049,Q512,Stable Large-gap,42,0.0
+gaussian,4,2050,Q512,Near-tie,42,0.2617063492063492
+gaussian,4,2050,Q512,Stable Near-tie,42,0.2617063492063492
+gaussian,4,2050,Q512,Small-gap,42,0.008333333333333333
+gaussian,4,2050,Q512,Stable Small-gap,42,0.008333333333333333
+gaussian,4,2050,Q512,Medium-gap,42,0.0
+gaussian,4,2050,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2050,Q512,Large-gap,42,0.0
+gaussian,4,2050,Q512,Stable Large-gap,42,0.0
+gaussian,4,2051,Q512,Near-tie,42,0.18273809523809523
+gaussian,4,2051,Q512,Stable Near-tie,42,0.18273809523809523
+gaussian,4,2051,Q512,Small-gap,42,0.014087301587301588
+gaussian,4,2051,Q512,Stable Small-gap,42,0.014087301587301588
+gaussian,4,2051,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,4,2051,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,4,2051,Q512,Large-gap,42,0.0
+gaussian,4,2051,Q512,Stable Large-gap,42,0.0
+gaussian,4,2052,Q512,Near-tie,42,0.24186507936507937
+gaussian,4,2052,Q512,Stable Near-tie,42,0.24186507936507937
+gaussian,4,2052,Q512,Small-gap,42,0.030555555555555555
+gaussian,4,2052,Q512,Stable Small-gap,42,0.030555555555555555
+gaussian,4,2052,Q512,Medium-gap,42,0.0015873015873015873
+gaussian,4,2052,Q512,Stable Medium-gap,42,0.0015873015873015873
+gaussian,4,2052,Q512,Large-gap,42,0.0
+gaussian,4,2052,Q512,Stable Large-gap,42,0.0
+gaussian,4,2053,Q512,Near-tie,42,0.19503968253968254
+gaussian,4,2053,Q512,Stable Near-tie,42,0.19503968253968254
+gaussian,4,2053,Q512,Small-gap,42,0.00873015873015873
+gaussian,4,2053,Q512,Stable Small-gap,42,0.00873015873015873
+gaussian,4,2053,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,4,2053,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,4,2053,Q512,Large-gap,42,0.0
+gaussian,4,2053,Q512,Stable Large-gap,42,0.0
+gaussian,4,2054,Q512,Near-tie,42,0.1740079365079365
+gaussian,4,2054,Q512,Stable Near-tie,42,0.1740079365079365
+gaussian,4,2054,Q512,Small-gap,42,0.0007936507936507937
+gaussian,4,2054,Q512,Stable Small-gap,42,0.0007936507936507937
+gaussian,4,2054,Q512,Medium-gap,42,0.0
+gaussian,4,2054,Q512,Stable Medium-gap,42,0.0
+gaussian,4,2054,Q512,Large-gap,42,0.0
+gaussian,4,2054,Q512,Stable Large-gap,42,0.0
+gaussian,4,2055,Q512,Near-tie,42,0.1765873015873016
+gaussian,4,2055,Q512,Stable Near-tie,42,0.1765873015873016
+gaussian,4,2055,Q512,Small-gap,42,0.007936507936507936
+gaussian,4,2055,Q512,Stable Small-gap,42,0.007936507936507936
+gaussian,4,2055,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,4,2055,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,4,2055,Q512,Large-gap,42,0.0
+gaussian,4,2055,Q512,Stable Large-gap,42,0.0
+gaussian,8,2036,Q512,Near-tie,42,0.2503968253968254
+gaussian,8,2036,Q512,Stable Near-tie,42,0.2503968253968254
+gaussian,8,2036,Q512,Small-gap,42,0.030357142857142857
+gaussian,8,2036,Q512,Stable Small-gap,42,0.030357142857142857
+gaussian,8,2036,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,8,2036,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,8,2036,Q512,Large-gap,42,0.0
+gaussian,8,2036,Q512,Stable Large-gap,42,0.0
+gaussian,8,2037,Q512,Near-tie,42,0.23015873015873015
+gaussian,8,2037,Q512,Stable Near-tie,42,0.23015873015873015
+gaussian,8,2037,Q512,Small-gap,42,0.013293650793650793
+gaussian,8,2037,Q512,Stable Small-gap,42,0.013293650793650793
+gaussian,8,2037,Q512,Medium-gap,42,0.0
+gaussian,8,2037,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2037,Q512,Large-gap,42,0.0
+gaussian,8,2037,Q512,Stable Large-gap,42,0.0
+gaussian,8,2038,Q512,Near-tie,42,0.19722222222222222
+gaussian,8,2038,Q512,Stable Near-tie,42,0.19722222222222222
+gaussian,8,2038,Q512,Small-gap,42,0.004365079365079365
+gaussian,8,2038,Q512,Stable Small-gap,42,0.004365079365079365
+gaussian,8,2038,Q512,Medium-gap,42,0.0
+gaussian,8,2038,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2038,Q512,Large-gap,42,0.0
+gaussian,8,2038,Q512,Stable Large-gap,42,0.0
+gaussian,8,2039,Q512,Near-tie,42,0.19186507936507938
+gaussian,8,2039,Q512,Stable Near-tie,42,0.19186507936507938
+gaussian,8,2039,Q512,Small-gap,42,0.006746031746031746
+gaussian,8,2039,Q512,Stable Small-gap,42,0.006746031746031746
+gaussian,8,2039,Q512,Medium-gap,42,0.0
+gaussian,8,2039,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2039,Q512,Large-gap,42,0.0
+gaussian,8,2039,Q512,Stable Large-gap,42,0.0
+gaussian,8,2040,Q512,Near-tie,42,0.25892857142857145
+gaussian,8,2040,Q512,Stable Near-tie,42,0.25892857142857145
+gaussian,8,2040,Q512,Small-gap,42,0.025793650793650792
+gaussian,8,2040,Q512,Stable Small-gap,42,0.025793650793650792
+gaussian,8,2040,Q512,Medium-gap,42,0.0
+gaussian,8,2040,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2040,Q512,Large-gap,42,0.0
+gaussian,8,2040,Q512,Stable Large-gap,42,0.0
+gaussian,8,2041,Q512,Near-tie,42,0.1001984126984127
+gaussian,8,2041,Q512,Stable Near-tie,42,0.1001984126984127
+gaussian,8,2041,Q512,Small-gap,42,0.0005952380952380953
+gaussian,8,2041,Q512,Stable Small-gap,42,0.0005952380952380953
+gaussian,8,2041,Q512,Medium-gap,42,0.0
+gaussian,8,2041,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2041,Q512,Large-gap,42,0.0
+gaussian,8,2041,Q512,Stable Large-gap,42,0.0
+gaussian,8,2042,Q512,Near-tie,42,0.2121031746031746
+gaussian,8,2042,Q512,Stable Near-tie,42,0.2121031746031746
+gaussian,8,2042,Q512,Small-gap,42,0.01626984126984127
+gaussian,8,2042,Q512,Stable Small-gap,42,0.01626984126984127
+gaussian,8,2042,Q512,Medium-gap,42,0.0
+gaussian,8,2042,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2042,Q512,Large-gap,42,0.0
+gaussian,8,2042,Q512,Stable Large-gap,42,0.0
+gaussian,8,2043,Q512,Near-tie,42,0.16785714285714284
+gaussian,8,2043,Q512,Stable Near-tie,42,0.16785714285714284
+gaussian,8,2043,Q512,Small-gap,42,0.003373015873015873
+gaussian,8,2043,Q512,Stable Small-gap,42,0.003373015873015873
+gaussian,8,2043,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,8,2043,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,8,2043,Q512,Large-gap,42,0.0
+gaussian,8,2043,Q512,Stable Large-gap,42,0.0
+gaussian,8,2044,Q512,Near-tie,42,0.16607142857142856
+gaussian,8,2044,Q512,Stable Near-tie,42,0.16607142857142856
+gaussian,8,2044,Q512,Small-gap,42,0.007142857142857143
+gaussian,8,2044,Q512,Stable Small-gap,42,0.007142857142857143
+gaussian,8,2044,Q512,Medium-gap,42,0.0
+gaussian,8,2044,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2044,Q512,Large-gap,42,0.0
+gaussian,8,2044,Q512,Stable Large-gap,42,0.0
+gaussian,8,2045,Q512,Near-tie,42,0.1503968253968254
+gaussian,8,2045,Q512,Stable Near-tie,42,0.1503968253968254
+gaussian,8,2045,Q512,Small-gap,42,0.007738095238095238
+gaussian,8,2045,Q512,Stable Small-gap,42,0.007738095238095238
+gaussian,8,2045,Q512,Medium-gap,42,0.0
+gaussian,8,2045,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2045,Q512,Large-gap,42,0.0
+gaussian,8,2045,Q512,Stable Large-gap,42,0.0
+gaussian,8,2046,Q512,Near-tie,42,0.14682539682539683
+gaussian,8,2046,Q512,Stable Near-tie,42,0.14682539682539683
+gaussian,8,2046,Q512,Small-gap,42,0.00873015873015873
+gaussian,8,2046,Q512,Stable Small-gap,42,0.00873015873015873
+gaussian,8,2046,Q512,Medium-gap,42,0.0
+gaussian,8,2046,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2046,Q512,Large-gap,42,0.0
+gaussian,8,2046,Q512,Stable Large-gap,42,0.0
+gaussian,8,2047,Q512,Near-tie,42,0.1771825396825397
+gaussian,8,2047,Q512,Stable Near-tie,42,0.1771825396825397
+gaussian,8,2047,Q512,Small-gap,42,0.0031746031746031746
+gaussian,8,2047,Q512,Stable Small-gap,42,0.0031746031746031746
+gaussian,8,2047,Q512,Medium-gap,42,0.0
+gaussian,8,2047,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2047,Q512,Large-gap,42,0.0
+gaussian,8,2047,Q512,Stable Large-gap,42,0.0
+gaussian,8,2048,Q512,Near-tie,42,0.15813492063492063
+gaussian,8,2048,Q512,Stable Near-tie,42,0.15813492063492063
+gaussian,8,2048,Q512,Small-gap,42,0.0011904761904761906
+gaussian,8,2048,Q512,Stable Small-gap,42,0.0011904761904761906
+gaussian,8,2048,Q512,Medium-gap,42,0.0
+gaussian,8,2048,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2048,Q512,Large-gap,42,0.0
+gaussian,8,2048,Q512,Stable Large-gap,42,0.0
+gaussian,8,2049,Q512,Near-tie,42,0.25396825396825395
+gaussian,8,2049,Q512,Stable Near-tie,42,0.25396825396825395
+gaussian,8,2049,Q512,Small-gap,42,0.025595238095238095
+gaussian,8,2049,Q512,Stable Small-gap,42,0.025595238095238095
+gaussian,8,2049,Q512,Medium-gap,42,0.0005952380952380953
+gaussian,8,2049,Q512,Stable Medium-gap,42,0.0005952380952380953
+gaussian,8,2049,Q512,Large-gap,42,0.0
+gaussian,8,2049,Q512,Stable Large-gap,42,0.0
+gaussian,8,2050,Q512,Near-tie,42,0.25396825396825395
+gaussian,8,2050,Q512,Stable Near-tie,42,0.25396825396825395
+gaussian,8,2050,Q512,Small-gap,42,0.02400793650793651
+gaussian,8,2050,Q512,Stable Small-gap,42,0.02400793650793651
+gaussian,8,2050,Q512,Medium-gap,42,0.0001984126984126984
+gaussian,8,2050,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian,8,2050,Q512,Large-gap,42,0.0
+gaussian,8,2050,Q512,Stable Large-gap,42,0.0
+gaussian,8,2051,Q512,Near-tie,42,0.21587301587301588
+gaussian,8,2051,Q512,Stable Near-tie,42,0.21587301587301588
+gaussian,8,2051,Q512,Small-gap,42,0.01626984126984127
+gaussian,8,2051,Q512,Stable Small-gap,42,0.01626984126984127
+gaussian,8,2051,Q512,Medium-gap,42,0.0
+gaussian,8,2051,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2051,Q512,Large-gap,42,0.0
+gaussian,8,2051,Q512,Stable Large-gap,42,0.0
+gaussian,8,2052,Q512,Near-tie,42,0.14702380952380953
+gaussian,8,2052,Q512,Stable Near-tie,42,0.14702380952380953
+gaussian,8,2052,Q512,Small-gap,42,0.0035714285714285713
+gaussian,8,2052,Q512,Stable Small-gap,42,0.0035714285714285713
+gaussian,8,2052,Q512,Medium-gap,42,0.0
+gaussian,8,2052,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2052,Q512,Large-gap,42,0.0
+gaussian,8,2052,Q512,Stable Large-gap,42,0.0
+gaussian,8,2053,Q512,Near-tie,42,0.2263888888888889
+gaussian,8,2053,Q512,Stable Near-tie,42,0.2263888888888889
+gaussian,8,2053,Q512,Small-gap,42,0.0025793650793650793
+gaussian,8,2053,Q512,Stable Small-gap,42,0.0025793650793650793
+gaussian,8,2053,Q512,Medium-gap,42,0.0
+gaussian,8,2053,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2053,Q512,Large-gap,42,0.0
+gaussian,8,2053,Q512,Stable Large-gap,42,0.0
+gaussian,8,2054,Q512,Near-tie,42,0.18333333333333332
+gaussian,8,2054,Q512,Stable Near-tie,42,0.18333333333333332
+gaussian,8,2054,Q512,Small-gap,42,0.004365079365079365
+gaussian,8,2054,Q512,Stable Small-gap,42,0.004365079365079365
+gaussian,8,2054,Q512,Medium-gap,42,0.0
+gaussian,8,2054,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2054,Q512,Large-gap,42,0.0
+gaussian,8,2054,Q512,Stable Large-gap,42,0.0
+gaussian,8,2055,Q512,Near-tie,42,0.201984126984127
+gaussian,8,2055,Q512,Stable Near-tie,42,0.201984126984127
+gaussian,8,2055,Q512,Small-gap,42,0.00992063492063492
+gaussian,8,2055,Q512,Stable Small-gap,42,0.00992063492063492
+gaussian,8,2055,Q512,Medium-gap,42,0.0
+gaussian,8,2055,Q512,Stable Medium-gap,42,0.0
+gaussian,8,2055,Q512,Large-gap,42,0.0
+gaussian,8,2055,Q512,Stable Large-gap,42,0.0
+gaussian,16,2036,Q512,Near-tie,42,0.20515873015873015
+gaussian,16,2036,Q512,Stable Near-tie,42,0.20515873015873015
+gaussian,16,2036,Q512,Small-gap,42,0.002380952380952381
+gaussian,16,2036,Q512,Stable Small-gap,42,0.002380952380952381
+gaussian,16,2036,Q512,Medium-gap,42,0.0
+gaussian,16,2036,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2036,Q512,Large-gap,42,0.0
+gaussian,16,2036,Q512,Stable Large-gap,42,0.0
+gaussian,16,2037,Q512,Near-tie,42,0.12698412698412698
+gaussian,16,2037,Q512,Stable Near-tie,42,0.12698412698412698
+gaussian,16,2037,Q512,Small-gap,42,0.0007936507936507937
+gaussian,16,2037,Q512,Stable Small-gap,42,0.0007936507936507937
+gaussian,16,2037,Q512,Medium-gap,42,0.0
+gaussian,16,2037,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2037,Q512,Large-gap,42,0.0
+gaussian,16,2037,Q512,Stable Large-gap,42,0.0
+gaussian,16,2038,Q512,Near-tie,42,0.16091269841269842
+gaussian,16,2038,Q512,Stable Near-tie,42,0.16091269841269842
+gaussian,16,2038,Q512,Small-gap,42,0.0011904761904761906
+gaussian,16,2038,Q512,Stable Small-gap,42,0.0011904761904761906
+gaussian,16,2038,Q512,Medium-gap,42,0.0
+gaussian,16,2038,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2038,Q512,Large-gap,42,0.0
+gaussian,16,2038,Q512,Stable Large-gap,42,0.0
+gaussian,16,2039,Q512,Near-tie,42,0.21765873015873016
+gaussian,16,2039,Q512,Stable Near-tie,42,0.21765873015873016
+gaussian,16,2039,Q512,Small-gap,42,0.004563492063492064
+gaussian,16,2039,Q512,Stable Small-gap,42,0.004563492063492064
+gaussian,16,2039,Q512,Medium-gap,42,0.0
+gaussian,16,2039,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2039,Q512,Large-gap,42,0.0
+gaussian,16,2039,Q512,Stable Large-gap,42,0.0
+gaussian,16,2040,Q512,Near-tie,42,0.22678571428571428
+gaussian,16,2040,Q512,Stable Near-tie,42,0.22678571428571428
+gaussian,16,2040,Q512,Small-gap,42,0.00496031746031746
+gaussian,16,2040,Q512,Stable Small-gap,42,0.00496031746031746
+gaussian,16,2040,Q512,Medium-gap,42,0.0
+gaussian,16,2040,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2040,Q512,Large-gap,42,0.0
+gaussian,16,2040,Q512,Stable Large-gap,42,0.0
+gaussian,16,2041,Q512,Near-tie,42,0.20892857142857144
+gaussian,16,2041,Q512,Stable Near-tie,42,0.20892857142857144
+gaussian,16,2041,Q512,Small-gap,42,0.006150793650793651
+gaussian,16,2041,Q512,Stable Small-gap,42,0.006150793650793651
+gaussian,16,2041,Q512,Medium-gap,42,0.0
+gaussian,16,2041,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2041,Q512,Large-gap,42,0.0
+gaussian,16,2041,Q512,Stable Large-gap,42,0.0
+gaussian,16,2042,Q512,Near-tie,42,0.25615079365079363
+gaussian,16,2042,Q512,Stable Near-tie,42,0.25615079365079363
+gaussian,16,2042,Q512,Small-gap,42,0.0031746031746031746
+gaussian,16,2042,Q512,Stable Small-gap,42,0.0031746031746031746
+gaussian,16,2042,Q512,Medium-gap,42,0.0
+gaussian,16,2042,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2042,Q512,Large-gap,42,0.0
+gaussian,16,2042,Q512,Stable Large-gap,42,0.0
+gaussian,16,2043,Q512,Near-tie,42,0.2505952380952381
+gaussian,16,2043,Q512,Stable Near-tie,42,0.2505952380952381
+gaussian,16,2043,Q512,Small-gap,42,0.012896825396825396
+gaussian,16,2043,Q512,Stable Small-gap,42,0.012896825396825396
+gaussian,16,2043,Q512,Medium-gap,42,0.0
+gaussian,16,2043,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2043,Q512,Large-gap,42,0.0
+gaussian,16,2043,Q512,Stable Large-gap,42,0.0
+gaussian,16,2044,Q512,Near-tie,42,0.12678571428571428
+gaussian,16,2044,Q512,Stable Near-tie,42,0.12678571428571428
+gaussian,16,2044,Q512,Small-gap,42,0.0001984126984126984
+gaussian,16,2044,Q512,Stable Small-gap,42,0.0001984126984126984
+gaussian,16,2044,Q512,Medium-gap,42,0.0
+gaussian,16,2044,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2044,Q512,Large-gap,42,0.0
+gaussian,16,2044,Q512,Stable Large-gap,42,0.0
+gaussian,16,2045,Q512,Near-tie,42,0.13988095238095238
+gaussian,16,2045,Q512,Stable Near-tie,42,0.13988095238095238
+gaussian,16,2045,Q512,Small-gap,42,0.001984126984126984
+gaussian,16,2045,Q512,Stable Small-gap,42,0.001984126984126984
+gaussian,16,2045,Q512,Medium-gap,42,0.0
+gaussian,16,2045,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2045,Q512,Large-gap,42,0.0
+gaussian,16,2045,Q512,Stable Large-gap,42,0.0
+gaussian,16,2046,Q512,Near-tie,42,0.2765873015873016
+gaussian,16,2046,Q512,Stable Near-tie,42,0.2765873015873016
+gaussian,16,2046,Q512,Small-gap,42,0.011111111111111112
+gaussian,16,2046,Q512,Stable Small-gap,42,0.011111111111111112
+gaussian,16,2046,Q512,Medium-gap,42,0.0
+gaussian,16,2046,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2046,Q512,Large-gap,42,0.0
+gaussian,16,2046,Q512,Stable Large-gap,42,0.0
+gaussian,16,2047,Q512,Near-tie,42,0.18333333333333332
+gaussian,16,2047,Q512,Stable Near-tie,42,0.18333333333333332
+gaussian,16,2047,Q512,Small-gap,42,0.004761904761904762
+gaussian,16,2047,Q512,Stable Small-gap,42,0.004761904761904762
+gaussian,16,2047,Q512,Medium-gap,42,0.0
+gaussian,16,2047,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2047,Q512,Large-gap,42,0.0
+gaussian,16,2047,Q512,Stable Large-gap,42,0.0
+gaussian,16,2048,Q512,Near-tie,42,0.24503968253968253
+gaussian,16,2048,Q512,Stable Near-tie,42,0.24503968253968253
+gaussian,16,2048,Q512,Small-gap,42,0.011507936507936509
+gaussian,16,2048,Q512,Stable Small-gap,42,0.011507936507936509
+gaussian,16,2048,Q512,Medium-gap,42,0.0
+gaussian,16,2048,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2048,Q512,Large-gap,42,0.0
+gaussian,16,2048,Q512,Stable Large-gap,42,0.0
+gaussian,16,2049,Q512,Near-tie,42,0.1529761904761905
+gaussian,16,2049,Q512,Stable Near-tie,42,0.1529761904761905
+gaussian,16,2049,Q512,Small-gap,42,0.0021825396825396826
+gaussian,16,2049,Q512,Stable Small-gap,42,0.0021825396825396826
+gaussian,16,2049,Q512,Medium-gap,42,0.0
+gaussian,16,2049,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2049,Q512,Large-gap,42,0.0
+gaussian,16,2049,Q512,Stable Large-gap,42,0.0
+gaussian,16,2050,Q512,Near-tie,42,0.19325396825396826
+gaussian,16,2050,Q512,Stable Near-tie,42,0.19325396825396826
+gaussian,16,2050,Q512,Small-gap,42,0.001388888888888889
+gaussian,16,2050,Q512,Stable Small-gap,42,0.001388888888888889
+gaussian,16,2050,Q512,Medium-gap,42,0.0
+gaussian,16,2050,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2050,Q512,Large-gap,42,0.0
+gaussian,16,2050,Q512,Stable Large-gap,42,0.0
+gaussian,16,2051,Q512,Near-tie,42,0.13095238095238096
+gaussian,16,2051,Q512,Stable Near-tie,42,0.13095238095238096
+gaussian,16,2051,Q512,Small-gap,42,0.0011904761904761906
+gaussian,16,2051,Q512,Stable Small-gap,42,0.0011904761904761906
+gaussian,16,2051,Q512,Medium-gap,42,0.0
+gaussian,16,2051,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2051,Q512,Large-gap,42,0.0
+gaussian,16,2051,Q512,Stable Large-gap,42,0.0
+gaussian,16,2052,Q512,Near-tie,42,0.22876984126984126
+gaussian,16,2052,Q512,Stable Near-tie,42,0.22876984126984126
+gaussian,16,2052,Q512,Small-gap,42,0.007341269841269841
+gaussian,16,2052,Q512,Stable Small-gap,42,0.007341269841269841
+gaussian,16,2052,Q512,Medium-gap,42,0.0
+gaussian,16,2052,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2052,Q512,Large-gap,42,0.0
+gaussian,16,2052,Q512,Stable Large-gap,42,0.0
+gaussian,16,2053,Q512,Near-tie,42,0.13095238095238096
+gaussian,16,2053,Q512,Stable Near-tie,42,0.13095238095238096
+gaussian,16,2053,Q512,Small-gap,42,0.001388888888888889
+gaussian,16,2053,Q512,Stable Small-gap,42,0.001388888888888889
+gaussian,16,2053,Q512,Medium-gap,42,0.0
+gaussian,16,2053,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2053,Q512,Large-gap,42,0.0
+gaussian,16,2053,Q512,Stable Large-gap,42,0.0
+gaussian,16,2054,Q512,Near-tie,42,0.1640873015873016
+gaussian,16,2054,Q512,Stable Near-tie,42,0.1640873015873016
+gaussian,16,2054,Q512,Small-gap,42,0.0021825396825396826
+gaussian,16,2054,Q512,Stable Small-gap,42,0.0021825396825396826
+gaussian,16,2054,Q512,Medium-gap,42,0.0
+gaussian,16,2054,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2054,Q512,Large-gap,42,0.0
+gaussian,16,2054,Q512,Stable Large-gap,42,0.0
+gaussian,16,2055,Q512,Near-tie,42,0.19166666666666668
+gaussian,16,2055,Q512,Stable Near-tie,42,0.19166666666666668
+gaussian,16,2055,Q512,Small-gap,42,0.006349206349206349
+gaussian,16,2055,Q512,Stable Small-gap,42,0.006349206349206349
+gaussian,16,2055,Q512,Medium-gap,42,0.0
+gaussian,16,2055,Q512,Stable Medium-gap,42,0.0
+gaussian,16,2055,Q512,Large-gap,42,0.0
+gaussian,16,2055,Q512,Stable Large-gap,42,0.0
+student_t,2,2036,N32768,Near-tie,42,0.18293650793650792
+student_t,2,2036,N32768,Stable Near-tie,39,0.1623931623931624
+student_t,2,2036,N32768,Small-gap,42,0.005753968253968254
+student_t,2,2036,N32768,Stable Small-gap,42,0.005753968253968254
+student_t,2,2036,N32768,Medium-gap,42,0.0
+student_t,2,2036,N32768,Stable Medium-gap,42,0.0
+student_t,2,2036,N32768,Large-gap,42,0.0
+student_t,2,2036,N32768,Stable Large-gap,42,0.0
+student_t,2,2037,N32768,Near-tie,42,0.3325396825396825
+student_t,2,2037,N32768,Stable Near-tie,38,0.3173245614035088
+student_t,2,2037,N32768,Small-gap,42,0.007936507936507936
+student_t,2,2037,N32768,Stable Small-gap,42,0.007936507936507936
+student_t,2,2037,N32768,Medium-gap,42,0.0011904761904761906
+student_t,2,2037,N32768,Stable Medium-gap,42,0.0011904761904761906
+student_t,2,2037,N32768,Large-gap,42,0.0
+student_t,2,2037,N32768,Stable Large-gap,42,0.0
+student_t,2,2038,N32768,Near-tie,42,0.2751984126984127
+student_t,2,2038,N32768,Stable Near-tie,39,0.25982905982905985
+student_t,2,2038,N32768,Small-gap,42,0.02857142857142857
+student_t,2,2038,N32768,Stable Small-gap,42,0.02857142857142857
+student_t,2,2038,N32768,Medium-gap,42,0.0011904761904761906
+student_t,2,2038,N32768,Stable Medium-gap,42,0.0011904761904761906
+student_t,2,2038,N32768,Large-gap,42,0.0
+student_t,2,2038,N32768,Stable Large-gap,42,0.0
+student_t,2,2039,N32768,Near-tie,42,0.3458333333333333
+student_t,2,2039,N32768,Stable Near-tie,36,0.3247685185185185
+student_t,2,2039,N32768,Small-gap,42,0.10892857142857143
+student_t,2,2039,N32768,Stable Small-gap,42,0.10892857142857143
+student_t,2,2039,N32768,Medium-gap,42,0.008333333333333333
+student_t,2,2039,N32768,Stable Medium-gap,42,0.008333333333333333
+student_t,2,2039,N32768,Large-gap,42,0.0
+student_t,2,2039,N32768,Stable Large-gap,42,0.0
+student_t,2,2040,N32768,Near-tie,42,0.22123015873015872
+student_t,2,2040,N32768,Stable Near-tie,42,0.22123015873015872
+student_t,2,2040,N32768,Small-gap,42,0.013888888888888888
+student_t,2,2040,N32768,Stable Small-gap,42,0.013888888888888888
+student_t,2,2040,N32768,Medium-gap,42,0.0001984126984126984
+student_t,2,2040,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,2,2040,N32768,Large-gap,42,0.0
+student_t,2,2040,N32768,Stable Large-gap,42,0.0
+student_t,2,2041,N32768,Near-tie,42,0.3128968253968254
+student_t,2,2041,N32768,Stable Near-tie,37,0.29234234234234235
+student_t,2,2041,N32768,Small-gap,42,0.05813492063492064
+student_t,2,2041,N32768,Stable Small-gap,42,0.05813492063492064
+student_t,2,2041,N32768,Medium-gap,42,0.001984126984126984
+student_t,2,2041,N32768,Stable Medium-gap,42,0.001984126984126984
+student_t,2,2041,N32768,Large-gap,42,0.0
+student_t,2,2041,N32768,Stable Large-gap,42,0.0
+student_t,2,2042,N32768,Near-tie,42,0.20238095238095238
+student_t,2,2042,N32768,Stable Near-tie,40,0.18979166666666666
+student_t,2,2042,N32768,Small-gap,42,0.008531746031746031
+student_t,2,2042,N32768,Stable Small-gap,42,0.008531746031746031
+student_t,2,2042,N32768,Medium-gap,42,0.0
+student_t,2,2042,N32768,Stable Medium-gap,42,0.0
+student_t,2,2042,N32768,Large-gap,42,0.0
+student_t,2,2042,N32768,Stable Large-gap,42,0.0
+student_t,2,2043,N32768,Near-tie,42,0.21845238095238095
+student_t,2,2043,N32768,Stable Near-tie,35,0.17166666666666666
+student_t,2,2043,N32768,Small-gap,42,0.012896825396825396
+student_t,2,2043,N32768,Stable Small-gap,42,0.012896825396825396
+student_t,2,2043,N32768,Medium-gap,42,0.0
+student_t,2,2043,N32768,Stable Medium-gap,42,0.0
+student_t,2,2043,N32768,Large-gap,42,0.0
+student_t,2,2043,N32768,Stable Large-gap,42,0.0
+student_t,2,2044,N32768,Near-tie,42,0.23115079365079366
+student_t,2,2044,N32768,Stable Near-tie,41,0.225
+student_t,2,2044,N32768,Small-gap,42,0.021626984126984126
+student_t,2,2044,N32768,Stable Small-gap,42,0.021626984126984126
+student_t,2,2044,N32768,Medium-gap,42,0.0001984126984126984
+student_t,2,2044,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,2,2044,N32768,Large-gap,42,0.0
+student_t,2,2044,N32768,Stable Large-gap,42,0.0
+student_t,2,2045,N32768,Near-tie,42,0.20952380952380953
+student_t,2,2045,N32768,Stable Near-tie,42,0.20952380952380953
+student_t,2,2045,N32768,Small-gap,42,0.008134920634920636
+student_t,2,2045,N32768,Stable Small-gap,42,0.008134920634920636
+student_t,2,2045,N32768,Medium-gap,42,0.0001984126984126984
+student_t,2,2045,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,2,2045,N32768,Large-gap,42,0.0
+student_t,2,2045,N32768,Stable Large-gap,42,0.0
+student_t,2,2046,N32768,Near-tie,42,0.24702380952380953
+student_t,2,2046,N32768,Stable Near-tie,37,0.22027027027027027
+student_t,2,2046,N32768,Small-gap,42,0.04583333333333333
+student_t,2,2046,N32768,Stable Small-gap,42,0.04583333333333333
+student_t,2,2046,N32768,Medium-gap,42,0.0035714285714285713
+student_t,2,2046,N32768,Stable Medium-gap,42,0.0035714285714285713
+student_t,2,2046,N32768,Large-gap,42,0.0
+student_t,2,2046,N32768,Stable Large-gap,42,0.0
+student_t,2,2047,N32768,Near-tie,42,0.22936507936507936
+student_t,2,2047,N32768,Stable Near-tie,39,0.2153846153846154
+student_t,2,2047,N32768,Small-gap,42,0.015674603174603174
+student_t,2,2047,N32768,Stable Small-gap,42,0.015674603174603174
+student_t,2,2047,N32768,Medium-gap,42,0.0005952380952380953
+student_t,2,2047,N32768,Stable Medium-gap,42,0.0005952380952380953
+student_t,2,2047,N32768,Large-gap,42,0.0
+student_t,2,2047,N32768,Stable Large-gap,42,0.0
+student_t,2,2048,N32768,Near-tie,42,0.28313492063492063
+student_t,2,2048,N32768,Stable Near-tie,40,0.2758333333333333
+student_t,2,2048,N32768,Small-gap,42,0.046825396825396826
+student_t,2,2048,N32768,Stable Small-gap,42,0.046825396825396826
+student_t,2,2048,N32768,Medium-gap,42,0.0031746031746031746
+student_t,2,2048,N32768,Stable Medium-gap,42,0.0031746031746031746
+student_t,2,2048,N32768,Large-gap,42,0.0
+student_t,2,2048,N32768,Stable Large-gap,42,0.0
+student_t,2,2049,N32768,Near-tie,42,0.2700396825396825
+student_t,2,2049,N32768,Stable Near-tie,38,0.2517543859649123
+student_t,2,2049,N32768,Small-gap,42,0.042261904761904764
+student_t,2,2049,N32768,Stable Small-gap,42,0.042261904761904764
+student_t,2,2049,N32768,Medium-gap,42,0.0025793650793650793
+student_t,2,2049,N32768,Stable Medium-gap,42,0.0025793650793650793
+student_t,2,2049,N32768,Large-gap,42,0.0
+student_t,2,2049,N32768,Stable Large-gap,42,0.0
+student_t,2,2050,N32768,Near-tie,42,0.27996031746031746
+student_t,2,2050,N32768,Stable Near-tie,39,0.2658119658119658
+student_t,2,2050,N32768,Small-gap,42,0.06706349206349206
+student_t,2,2050,N32768,Stable Small-gap,42,0.06706349206349206
+student_t,2,2050,N32768,Medium-gap,42,0.0005952380952380953
+student_t,2,2050,N32768,Stable Medium-gap,42,0.0005952380952380953
+student_t,2,2050,N32768,Large-gap,42,0.0
+student_t,2,2050,N32768,Stable Large-gap,42,0.0
+student_t,2,2051,N32768,Near-tie,42,0.2494047619047619
+student_t,2,2051,N32768,Stable Near-tie,36,0.2150462962962963
+student_t,2,2051,N32768,Small-gap,42,0.02261904761904762
+student_t,2,2051,N32768,Stable Small-gap,42,0.02261904761904762
+student_t,2,2051,N32768,Medium-gap,42,0.0003968253968253968
+student_t,2,2051,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,2,2051,N32768,Large-gap,42,0.0
+student_t,2,2051,N32768,Stable Large-gap,42,0.0
+student_t,2,2052,N32768,Near-tie,42,0.31726190476190474
+student_t,2,2052,N32768,Stable Near-tie,36,0.2912037037037037
+student_t,2,2052,N32768,Small-gap,42,0.08333333333333333
+student_t,2,2052,N32768,Stable Small-gap,42,0.08333333333333333
+student_t,2,2052,N32768,Medium-gap,42,0.00873015873015873
+student_t,2,2052,N32768,Stable Medium-gap,42,0.00873015873015873
+student_t,2,2052,N32768,Large-gap,42,0.0
+student_t,2,2052,N32768,Stable Large-gap,42,0.0
+student_t,2,2053,N32768,Near-tie,42,0.2123015873015873
+student_t,2,2053,N32768,Stable Near-tie,35,0.1707142857142857
+student_t,2,2053,N32768,Small-gap,42,0.004166666666666667
+student_t,2,2053,N32768,Stable Small-gap,42,0.004166666666666667
+student_t,2,2053,N32768,Medium-gap,42,0.0
+student_t,2,2053,N32768,Stable Medium-gap,42,0.0
+student_t,2,2053,N32768,Large-gap,42,0.0
+student_t,2,2053,N32768,Stable Large-gap,42,0.0
+student_t,2,2054,N32768,Near-tie,42,0.1867063492063492
+student_t,2,2054,N32768,Stable Near-tie,40,0.171875
+student_t,2,2054,N32768,Small-gap,42,0.006349206349206349
+student_t,2,2054,N32768,Stable Small-gap,42,0.006349206349206349
+student_t,2,2054,N32768,Medium-gap,42,0.0001984126984126984
+student_t,2,2054,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,2,2054,N32768,Large-gap,42,0.0
+student_t,2,2054,N32768,Stable Large-gap,42,0.0
+student_t,2,2055,N32768,Near-tie,42,0.2654761904761905
+student_t,2,2055,N32768,Stable Near-tie,38,0.24846491228070175
+student_t,2,2055,N32768,Small-gap,42,0.04563492063492063
+student_t,2,2055,N32768,Stable Small-gap,42,0.04563492063492063
+student_t,2,2055,N32768,Medium-gap,42,0.002777777777777778
+student_t,2,2055,N32768,Stable Medium-gap,42,0.002777777777777778
+student_t,2,2055,N32768,Large-gap,42,0.0
+student_t,2,2055,N32768,Stable Large-gap,42,0.0
+student_t,4,2036,N32768,Near-tie,42,0.2851190476190476
+student_t,4,2036,N32768,Stable Near-tie,39,0.26965811965811964
+student_t,4,2036,N32768,Small-gap,42,0.03333333333333333
+student_t,4,2036,N32768,Stable Small-gap,42,0.03333333333333333
+student_t,4,2036,N32768,Medium-gap,42,0.0
+student_t,4,2036,N32768,Stable Medium-gap,42,0.0
+student_t,4,2036,N32768,Large-gap,42,0.0
+student_t,4,2036,N32768,Stable Large-gap,42,0.0
+student_t,4,2037,N32768,Near-tie,42,0.28849206349206347
+student_t,4,2037,N32768,Stable Near-tie,37,0.26666666666666666
+student_t,4,2037,N32768,Small-gap,42,0.042261904761904764
+student_t,4,2037,N32768,Stable Small-gap,42,0.042261904761904764
+student_t,4,2037,N32768,Medium-gap,42,0.0001984126984126984
+student_t,4,2037,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,4,2037,N32768,Large-gap,42,0.0
+student_t,4,2037,N32768,Stable Large-gap,42,0.0
+student_t,4,2038,N32768,Near-tie,42,0.19047619047619047
+student_t,4,2038,N32768,Stable Near-tie,39,0.16816239316239318
+student_t,4,2038,N32768,Small-gap,42,0.005753968253968254
+student_t,4,2038,N32768,Stable Small-gap,42,0.005753968253968254
+student_t,4,2038,N32768,Medium-gap,42,0.0003968253968253968
+student_t,4,2038,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,4,2038,N32768,Large-gap,42,0.0
+student_t,4,2038,N32768,Stable Large-gap,42,0.0
+student_t,4,2039,N32768,Near-tie,42,0.30297619047619045
+student_t,4,2039,N32768,Stable Near-tie,38,0.28114035087719297
+student_t,4,2039,N32768,Small-gap,42,0.05773809523809524
+student_t,4,2039,N32768,Stable Small-gap,42,0.05773809523809524
+student_t,4,2039,N32768,Medium-gap,42,0.0017857142857142857
+student_t,4,2039,N32768,Stable Medium-gap,42,0.0017857142857142857
+student_t,4,2039,N32768,Large-gap,42,0.0
+student_t,4,2039,N32768,Stable Large-gap,42,0.0
+student_t,4,2040,N32768,Near-tie,42,0.22876984126984126
+student_t,4,2040,N32768,Stable Near-tie,40,0.215625
+student_t,4,2040,N32768,Small-gap,42,0.0125
+student_t,4,2040,N32768,Stable Small-gap,42,0.0125
+student_t,4,2040,N32768,Medium-gap,42,0.0003968253968253968
+student_t,4,2040,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,4,2040,N32768,Large-gap,42,0.0
+student_t,4,2040,N32768,Stable Large-gap,42,0.0
+student_t,4,2041,N32768,Near-tie,42,0.2154761904761905
+student_t,4,2041,N32768,Stable Near-tie,39,0.1955128205128205
+student_t,4,2041,N32768,Small-gap,42,0.02023809523809524
+student_t,4,2041,N32768,Stable Small-gap,42,0.02023809523809524
+student_t,4,2041,N32768,Medium-gap,42,0.0001984126984126984
+student_t,4,2041,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,4,2041,N32768,Large-gap,42,0.0
+student_t,4,2041,N32768,Stable Large-gap,42,0.0
+student_t,4,2042,N32768,Near-tie,42,0.30198412698412697
+student_t,4,2042,N32768,Stable Near-tie,34,0.26323529411764707
+student_t,4,2042,N32768,Small-gap,42,0.044444444444444446
+student_t,4,2042,N32768,Stable Small-gap,42,0.044444444444444446
+student_t,4,2042,N32768,Medium-gap,42,0.002380952380952381
+student_t,4,2042,N32768,Stable Medium-gap,42,0.002380952380952381
+student_t,4,2042,N32768,Large-gap,42,0.0
+student_t,4,2042,N32768,Stable Large-gap,42,0.0
+student_t,4,2043,N32768,Near-tie,42,0.2121031746031746
+student_t,4,2043,N32768,Stable Near-tie,38,0.19013157894736843
+student_t,4,2043,N32768,Small-gap,42,0.006944444444444444
+student_t,4,2043,N32768,Stable Small-gap,42,0.006944444444444444
+student_t,4,2043,N32768,Medium-gap,42,0.0001984126984126984
+student_t,4,2043,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,4,2043,N32768,Large-gap,42,0.0
+student_t,4,2043,N32768,Stable Large-gap,42,0.0
+student_t,4,2044,N32768,Near-tie,42,0.2859126984126984
+student_t,4,2044,N32768,Stable Near-tie,36,0.26458333333333334
+student_t,4,2044,N32768,Small-gap,42,0.02738095238095238
+student_t,4,2044,N32768,Stable Small-gap,42,0.02738095238095238
+student_t,4,2044,N32768,Medium-gap,42,0.0003968253968253968
+student_t,4,2044,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,4,2044,N32768,Large-gap,42,0.0
+student_t,4,2044,N32768,Stable Large-gap,42,0.0
+student_t,4,2045,N32768,Near-tie,42,0.2126984126984127
+student_t,4,2045,N32768,Stable Near-tie,38,0.18618421052631579
+student_t,4,2045,N32768,Small-gap,42,0.017261904761904763
+student_t,4,2045,N32768,Stable Small-gap,42,0.017261904761904763
+student_t,4,2045,N32768,Medium-gap,42,0.0
+student_t,4,2045,N32768,Stable Medium-gap,42,0.0
+student_t,4,2045,N32768,Large-gap,42,0.0
+student_t,4,2045,N32768,Stable Large-gap,42,0.0
+student_t,4,2046,N32768,Near-tie,42,0.2974206349206349
+student_t,4,2046,N32768,Stable Near-tie,33,0.25757575757575757
+student_t,4,2046,N32768,Small-gap,42,0.023412698412698413
+student_t,4,2046,N32768,Stable Small-gap,42,0.023412698412698413
+student_t,4,2046,N32768,Medium-gap,42,0.0007936507936507937
+student_t,4,2046,N32768,Stable Medium-gap,42,0.0007936507936507937
+student_t,4,2046,N32768,Large-gap,42,0.0
+student_t,4,2046,N32768,Stable Large-gap,42,0.0
+student_t,4,2047,N32768,Near-tie,42,0.29404761904761906
+student_t,4,2047,N32768,Stable Near-tie,35,0.25642857142857145
+student_t,4,2047,N32768,Small-gap,42,0.04642857142857143
+student_t,4,2047,N32768,Stable Small-gap,42,0.04642857142857143
+student_t,4,2047,N32768,Medium-gap,42,0.0025793650793650793
+student_t,4,2047,N32768,Stable Medium-gap,42,0.0025793650793650793
+student_t,4,2047,N32768,Large-gap,42,0.0
+student_t,4,2047,N32768,Stable Large-gap,42,0.0
+student_t,4,2048,N32768,Near-tie,42,0.26805555555555555
+student_t,4,2048,N32768,Stable Near-tie,38,0.2462719298245614
+student_t,4,2048,N32768,Small-gap,42,0.014484126984126985
+student_t,4,2048,N32768,Stable Small-gap,42,0.014484126984126985
+student_t,4,2048,N32768,Medium-gap,42,0.0
+student_t,4,2048,N32768,Stable Medium-gap,42,0.0
+student_t,4,2048,N32768,Large-gap,42,0.0
+student_t,4,2048,N32768,Stable Large-gap,42,0.0
+student_t,4,2049,N32768,Near-tie,42,0.3192460317460317
+student_t,4,2049,N32768,Stable Near-tie,37,0.29684684684684687
+student_t,4,2049,N32768,Small-gap,42,0.059126984126984125
+student_t,4,2049,N32768,Stable Small-gap,42,0.059126984126984125
+student_t,4,2049,N32768,Medium-gap,42,0.006150793650793651
+student_t,4,2049,N32768,Stable Medium-gap,42,0.006150793650793651
+student_t,4,2049,N32768,Large-gap,42,0.0
+student_t,4,2049,N32768,Stable Large-gap,42,0.0
+student_t,4,2050,N32768,Near-tie,42,0.3349206349206349
+student_t,4,2050,N32768,Stable Near-tie,36,0.31180555555555556
+student_t,4,2050,N32768,Small-gap,42,0.07916666666666666
+student_t,4,2050,N32768,Stable Small-gap,42,0.07916666666666666
+student_t,4,2050,N32768,Medium-gap,42,0.00376984126984127
+student_t,4,2050,N32768,Stable Medium-gap,42,0.00376984126984127
+student_t,4,2050,N32768,Large-gap,42,0.0
+student_t,4,2050,N32768,Stable Large-gap,42,0.0
+student_t,4,2051,N32768,Near-tie,42,0.30674603174603177
+student_t,4,2051,N32768,Stable Near-tie,37,0.28378378378378377
+student_t,4,2051,N32768,Small-gap,42,0.07103174603174603
+student_t,4,2051,N32768,Stable Small-gap,42,0.07103174603174603
+student_t,4,2051,N32768,Medium-gap,42,0.006746031746031746
+student_t,4,2051,N32768,Stable Medium-gap,42,0.006746031746031746
+student_t,4,2051,N32768,Large-gap,42,0.0001984126984126984
+student_t,4,2051,N32768,Stable Large-gap,42,0.0001984126984126984
+student_t,4,2052,N32768,Near-tie,42,0.23789682539682538
+student_t,4,2052,N32768,Stable Near-tie,37,0.2099099099099099
+student_t,4,2052,N32768,Small-gap,42,0.015674603174603174
+student_t,4,2052,N32768,Stable Small-gap,42,0.015674603174603174
+student_t,4,2052,N32768,Medium-gap,42,0.0001984126984126984
+student_t,4,2052,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,4,2052,N32768,Large-gap,42,0.0
+student_t,4,2052,N32768,Stable Large-gap,42,0.0
+student_t,4,2053,N32768,Near-tie,42,0.2648809523809524
+student_t,4,2053,N32768,Stable Near-tie,38,0.2394736842105263
+student_t,4,2053,N32768,Small-gap,42,0.014087301587301588
+student_t,4,2053,N32768,Stable Small-gap,42,0.014087301587301588
+student_t,4,2053,N32768,Medium-gap,42,0.0
+student_t,4,2053,N32768,Stable Medium-gap,42,0.0
+student_t,4,2053,N32768,Large-gap,42,0.0
+student_t,4,2053,N32768,Stable Large-gap,42,0.0
+student_t,4,2054,N32768,Near-tie,42,0.2248015873015873
+student_t,4,2054,N32768,Stable Near-tie,38,0.19824561403508772
+student_t,4,2054,N32768,Small-gap,42,0.025396825396825397
+student_t,4,2054,N32768,Stable Small-gap,42,0.025396825396825397
+student_t,4,2054,N32768,Medium-gap,42,0.0005952380952380953
+student_t,4,2054,N32768,Stable Medium-gap,42,0.0005952380952380953
+student_t,4,2054,N32768,Large-gap,42,0.0
+student_t,4,2054,N32768,Stable Large-gap,42,0.0
+student_t,4,2055,N32768,Near-tie,42,0.27956349206349207
+student_t,4,2055,N32768,Stable Near-tie,35,0.2507142857142857
+student_t,4,2055,N32768,Small-gap,42,0.03968253968253968
+student_t,4,2055,N32768,Stable Small-gap,42,0.03968253968253968
+student_t,4,2055,N32768,Medium-gap,42,0.003373015873015873
+student_t,4,2055,N32768,Stable Medium-gap,42,0.003373015873015873
+student_t,4,2055,N32768,Large-gap,42,0.0
+student_t,4,2055,N32768,Stable Large-gap,42,0.0
+student_t,8,2036,N32768,Near-tie,42,0.22509920634920635
+student_t,8,2036,N32768,Stable Near-tie,38,0.2069078947368421
+student_t,8,2036,N32768,Small-gap,42,0.01011904761904762
+student_t,8,2036,N32768,Stable Small-gap,42,0.01011904761904762
+student_t,8,2036,N32768,Medium-gap,42,0.0
+student_t,8,2036,N32768,Stable Medium-gap,42,0.0
+student_t,8,2036,N32768,Large-gap,42,0.0
+student_t,8,2036,N32768,Stable Large-gap,42,0.0
+student_t,8,2037,N32768,Near-tie,42,0.28075396825396826
+student_t,8,2037,N32768,Stable Near-tie,39,0.26837606837606837
+student_t,8,2037,N32768,Small-gap,42,0.024603174603174603
+student_t,8,2037,N32768,Stable Small-gap,42,0.024603174603174603
+student_t,8,2037,N32768,Medium-gap,42,0.0007936507936507937
+student_t,8,2037,N32768,Stable Medium-gap,42,0.0007936507936507937
+student_t,8,2037,N32768,Large-gap,42,0.0
+student_t,8,2037,N32768,Stable Large-gap,42,0.0
+student_t,8,2038,N32768,Near-tie,42,0.25952380952380955
+student_t,8,2038,N32768,Stable Near-tie,40,0.24833333333333332
+student_t,8,2038,N32768,Small-gap,42,0.027976190476190477
+student_t,8,2038,N32768,Stable Small-gap,42,0.027976190476190477
+student_t,8,2038,N32768,Medium-gap,42,0.0011904761904761906
+student_t,8,2038,N32768,Stable Medium-gap,42,0.0011904761904761906
+student_t,8,2038,N32768,Large-gap,42,0.0
+student_t,8,2038,N32768,Stable Large-gap,42,0.0
+student_t,8,2039,N32768,Near-tie,42,0.2920634920634921
+student_t,8,2039,N32768,Stable Near-tie,38,0.2769736842105263
+student_t,8,2039,N32768,Small-gap,42,0.0371031746031746
+student_t,8,2039,N32768,Stable Small-gap,42,0.0371031746031746
+student_t,8,2039,N32768,Medium-gap,42,0.0
+student_t,8,2039,N32768,Stable Medium-gap,42,0.0
+student_t,8,2039,N32768,Large-gap,42,0.0
+student_t,8,2039,N32768,Stable Large-gap,42,0.0
+student_t,8,2040,N32768,Near-tie,42,0.2505952380952381
+student_t,8,2040,N32768,Stable Near-tie,37,0.22409909909909909
+student_t,8,2040,N32768,Small-gap,42,0.019642857142857142
+student_t,8,2040,N32768,Stable Small-gap,42,0.019642857142857142
+student_t,8,2040,N32768,Medium-gap,42,0.0001984126984126984
+student_t,8,2040,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,8,2040,N32768,Large-gap,42,0.0
+student_t,8,2040,N32768,Stable Large-gap,42,0.0
+student_t,8,2041,N32768,Near-tie,42,0.24206349206349206
+student_t,8,2041,N32768,Stable Near-tie,42,0.24206349206349206
+student_t,8,2041,N32768,Small-gap,42,0.04583333333333333
+student_t,8,2041,N32768,Stable Small-gap,42,0.04583333333333333
+student_t,8,2041,N32768,Medium-gap,42,0.000992063492063492
+student_t,8,2041,N32768,Stable Medium-gap,42,0.000992063492063492
+student_t,8,2041,N32768,Large-gap,42,0.0
+student_t,8,2041,N32768,Stable Large-gap,42,0.0
+student_t,8,2042,N32768,Near-tie,42,0.1880952380952381
+student_t,8,2042,N32768,Stable Near-tie,41,0.1821138211382114
+student_t,8,2042,N32768,Small-gap,42,0.01765873015873016
+student_t,8,2042,N32768,Stable Small-gap,42,0.01765873015873016
+student_t,8,2042,N32768,Medium-gap,42,0.0
+student_t,8,2042,N32768,Stable Medium-gap,42,0.0
+student_t,8,2042,N32768,Large-gap,42,0.0
+student_t,8,2042,N32768,Stable Large-gap,42,0.0
+student_t,8,2043,N32768,Near-tie,42,0.2857142857142857
+student_t,8,2043,N32768,Stable Near-tie,38,0.2706140350877193
+student_t,8,2043,N32768,Small-gap,42,0.03253968253968254
+student_t,8,2043,N32768,Stable Small-gap,42,0.03253968253968254
+student_t,8,2043,N32768,Medium-gap,42,0.0007936507936507937
+student_t,8,2043,N32768,Stable Medium-gap,42,0.0007936507936507937
+student_t,8,2043,N32768,Large-gap,42,0.0
+student_t,8,2043,N32768,Stable Large-gap,42,0.0
+student_t,8,2044,N32768,Near-tie,42,0.2920634920634921
+student_t,8,2044,N32768,Stable Near-tie,41,0.2871951219512195
+student_t,8,2044,N32768,Small-gap,42,0.039285714285714285
+student_t,8,2044,N32768,Stable Small-gap,42,0.039285714285714285
+student_t,8,2044,N32768,Medium-gap,42,0.0005952380952380953
+student_t,8,2044,N32768,Stable Medium-gap,42,0.0005952380952380953
+student_t,8,2044,N32768,Large-gap,42,0.0
+student_t,8,2044,N32768,Stable Large-gap,42,0.0
+student_t,8,2045,N32768,Near-tie,42,0.19424603174603175
+student_t,8,2045,N32768,Stable Near-tie,38,0.16162280701754386
+student_t,8,2045,N32768,Small-gap,42,0.008531746031746031
+student_t,8,2045,N32768,Stable Small-gap,42,0.008531746031746031
+student_t,8,2045,N32768,Medium-gap,42,0.0
+student_t,8,2045,N32768,Stable Medium-gap,42,0.0
+student_t,8,2045,N32768,Large-gap,42,0.0
+student_t,8,2045,N32768,Stable Large-gap,42,0.0
+student_t,8,2046,N32768,Near-tie,42,0.30694444444444446
+student_t,8,2046,N32768,Stable Near-tie,36,0.2861111111111111
+student_t,8,2046,N32768,Small-gap,42,0.06388888888888888
+student_t,8,2046,N32768,Stable Small-gap,42,0.06388888888888888
+student_t,8,2046,N32768,Medium-gap,42,0.006746031746031746
+student_t,8,2046,N32768,Stable Medium-gap,42,0.006746031746031746
+student_t,8,2046,N32768,Large-gap,42,0.0
+student_t,8,2046,N32768,Stable Large-gap,42,0.0
+student_t,8,2047,N32768,Near-tie,42,0.2748015873015873
+student_t,8,2047,N32768,Stable Near-tie,39,0.25726495726495724
+student_t,8,2047,N32768,Small-gap,42,0.01765873015873016
+student_t,8,2047,N32768,Stable Small-gap,42,0.01765873015873016
+student_t,8,2047,N32768,Medium-gap,42,0.0005952380952380953
+student_t,8,2047,N32768,Stable Medium-gap,42,0.0005952380952380953
+student_t,8,2047,N32768,Large-gap,42,0.0
+student_t,8,2047,N32768,Stable Large-gap,42,0.0
+student_t,8,2048,N32768,Near-tie,42,0.2569444444444444
+student_t,8,2048,N32768,Stable Near-tie,38,0.23596491228070177
+student_t,8,2048,N32768,Small-gap,42,0.02757936507936508
+student_t,8,2048,N32768,Stable Small-gap,42,0.02757936507936508
+student_t,8,2048,N32768,Medium-gap,42,0.0003968253968253968
+student_t,8,2048,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,8,2048,N32768,Large-gap,42,0.0
+student_t,8,2048,N32768,Stable Large-gap,42,0.0
+student_t,8,2049,N32768,Near-tie,42,0.2224206349206349
+student_t,8,2049,N32768,Stable Near-tie,41,0.21585365853658536
+student_t,8,2049,N32768,Small-gap,42,0.009126984126984128
+student_t,8,2049,N32768,Stable Small-gap,42,0.009126984126984128
+student_t,8,2049,N32768,Medium-gap,42,0.0001984126984126984
+student_t,8,2049,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,8,2049,N32768,Large-gap,42,0.0
+student_t,8,2049,N32768,Stable Large-gap,42,0.0
+student_t,8,2050,N32768,Near-tie,42,0.3057539682539683
+student_t,8,2050,N32768,Stable Near-tie,34,0.2676470588235294
+student_t,8,2050,N32768,Small-gap,42,0.06011904761904762
+student_t,8,2050,N32768,Stable Small-gap,42,0.06011904761904762
+student_t,8,2050,N32768,Medium-gap,42,0.00496031746031746
+student_t,8,2050,N32768,Stable Medium-gap,42,0.00496031746031746
+student_t,8,2050,N32768,Large-gap,42,0.0
+student_t,8,2050,N32768,Stable Large-gap,42,0.0
+student_t,8,2051,N32768,Near-tie,42,0.30674603174603177
+student_t,8,2051,N32768,Stable Near-tie,36,0.28703703703703703
+student_t,8,2051,N32768,Small-gap,42,0.06587301587301587
+student_t,8,2051,N32768,Stable Small-gap,42,0.06587301587301587
+student_t,8,2051,N32768,Medium-gap,42,0.0031746031746031746
+student_t,8,2051,N32768,Stable Medium-gap,42,0.0031746031746031746
+student_t,8,2051,N32768,Large-gap,42,0.0
+student_t,8,2051,N32768,Stable Large-gap,42,0.0
+student_t,8,2052,N32768,Near-tie,42,0.18988095238095237
+student_t,8,2052,N32768,Stable Near-tie,41,0.18414634146341463
+student_t,8,2052,N32768,Small-gap,42,0.012896825396825396
+student_t,8,2052,N32768,Stable Small-gap,42,0.012896825396825396
+student_t,8,2052,N32768,Medium-gap,42,0.0001984126984126984
+student_t,8,2052,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,8,2052,N32768,Large-gap,42,0.0
+student_t,8,2052,N32768,Stable Large-gap,42,0.0
+student_t,8,2053,N32768,Near-tie,42,0.26587301587301587
+student_t,8,2053,N32768,Stable Near-tie,39,0.25085470085470085
+student_t,8,2053,N32768,Small-gap,42,0.0371031746031746
+student_t,8,2053,N32768,Stable Small-gap,42,0.0371031746031746
+student_t,8,2053,N32768,Medium-gap,42,0.0003968253968253968
+student_t,8,2053,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,8,2053,N32768,Large-gap,42,0.0
+student_t,8,2053,N32768,Stable Large-gap,42,0.0
+student_t,8,2054,N32768,Near-tie,42,0.30992063492063493
+student_t,8,2054,N32768,Stable Near-tie,37,0.28806306306306306
+student_t,8,2054,N32768,Small-gap,42,0.07202380952380952
+student_t,8,2054,N32768,Stable Small-gap,42,0.07202380952380952
+student_t,8,2054,N32768,Medium-gap,42,0.004563492063492064
+student_t,8,2054,N32768,Stable Medium-gap,42,0.004563492063492064
+student_t,8,2054,N32768,Large-gap,42,0.0
+student_t,8,2054,N32768,Stable Large-gap,42,0.0
+student_t,8,2055,N32768,Near-tie,42,0.26031746031746034
+student_t,8,2055,N32768,Stable Near-tie,37,0.23333333333333334
+student_t,8,2055,N32768,Small-gap,42,0.015873015873015872
+student_t,8,2055,N32768,Stable Small-gap,42,0.015873015873015872
+student_t,8,2055,N32768,Medium-gap,42,0.0001984126984126984
+student_t,8,2055,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,8,2055,N32768,Large-gap,42,0.0
+student_t,8,2055,N32768,Stable Large-gap,42,0.0
+student_t,16,2036,N32768,Near-tie,42,0.26011904761904764
+student_t,16,2036,N32768,Stable Near-tie,36,0.2375
+student_t,16,2036,N32768,Small-gap,42,0.037896825396825394
+student_t,16,2036,N32768,Stable Small-gap,42,0.037896825396825394
+student_t,16,2036,N32768,Medium-gap,42,0.002976190476190476
+student_t,16,2036,N32768,Stable Medium-gap,42,0.002976190476190476
+student_t,16,2036,N32768,Large-gap,42,0.0
+student_t,16,2036,N32768,Stable Large-gap,42,0.0
+student_t,16,2037,N32768,Near-tie,42,0.2982142857142857
+student_t,16,2037,N32768,Stable Near-tie,34,0.25416666666666665
+student_t,16,2037,N32768,Small-gap,42,0.047817460317460314
+student_t,16,2037,N32768,Stable Small-gap,42,0.047817460317460314
+student_t,16,2037,N32768,Medium-gap,42,0.0015873015873015873
+student_t,16,2037,N32768,Stable Medium-gap,42,0.0015873015873015873
+student_t,16,2037,N32768,Large-gap,42,0.0
+student_t,16,2037,N32768,Stable Large-gap,42,0.0
+student_t,16,2038,N32768,Near-tie,42,0.17559523809523808
+student_t,16,2038,N32768,Stable Near-tie,41,0.16646341463414635
+student_t,16,2038,N32768,Small-gap,42,0.009523809523809525
+student_t,16,2038,N32768,Stable Small-gap,42,0.009523809523809525
+student_t,16,2038,N32768,Medium-gap,42,0.0003968253968253968
+student_t,16,2038,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,16,2038,N32768,Large-gap,42,0.0
+student_t,16,2038,N32768,Stable Large-gap,42,0.0
+student_t,16,2039,N32768,Near-tie,42,0.31567460317460316
+student_t,16,2039,N32768,Stable Near-tie,33,0.2808080808080808
+student_t,16,2039,N32768,Small-gap,42,0.07142857142857142
+student_t,16,2039,N32768,Stable Small-gap,42,0.07142857142857142
+student_t,16,2039,N32768,Medium-gap,42,0.003373015873015873
+student_t,16,2039,N32768,Stable Medium-gap,42,0.003373015873015873
+student_t,16,2039,N32768,Large-gap,42,0.0
+student_t,16,2039,N32768,Stable Large-gap,42,0.0
+student_t,16,2040,N32768,Near-tie,42,0.28849206349206347
+student_t,16,2040,N32768,Stable Near-tie,36,0.24930555555555556
+student_t,16,2040,N32768,Small-gap,42,0.03492063492063492
+student_t,16,2040,N32768,Stable Small-gap,42,0.03492063492063492
+student_t,16,2040,N32768,Medium-gap,42,0.0017857142857142857
+student_t,16,2040,N32768,Stable Medium-gap,42,0.0017857142857142857
+student_t,16,2040,N32768,Large-gap,42,0.0
+student_t,16,2040,N32768,Stable Large-gap,42,0.0
+student_t,16,2041,N32768,Near-tie,42,0.30257936507936506
+student_t,16,2041,N32768,Stable Near-tie,35,0.27380952380952384
+student_t,16,2041,N32768,Small-gap,42,0.058333333333333334
+student_t,16,2041,N32768,Stable Small-gap,42,0.058333333333333334
+student_t,16,2041,N32768,Medium-gap,42,0.0025793650793650793
+student_t,16,2041,N32768,Stable Medium-gap,42,0.0025793650793650793
+student_t,16,2041,N32768,Large-gap,42,0.0
+student_t,16,2041,N32768,Stable Large-gap,42,0.0
+student_t,16,2042,N32768,Near-tie,42,0.34206349206349207
+student_t,16,2042,N32768,Stable Near-tie,35,0.3269047619047619
+student_t,16,2042,N32768,Small-gap,42,0.05773809523809524
+student_t,16,2042,N32768,Stable Small-gap,42,0.05773809523809524
+student_t,16,2042,N32768,Medium-gap,42,0.0011904761904761906
+student_t,16,2042,N32768,Stable Medium-gap,42,0.0011904761904761906
+student_t,16,2042,N32768,Large-gap,42,0.0
+student_t,16,2042,N32768,Stable Large-gap,42,0.0
+student_t,16,2043,N32768,Near-tie,42,0.2873015873015873
+student_t,16,2043,N32768,Stable Near-tie,38,0.2719298245614035
+student_t,16,2043,N32768,Small-gap,42,0.022023809523809525
+student_t,16,2043,N32768,Stable Small-gap,42,0.022023809523809525
+student_t,16,2043,N32768,Medium-gap,42,0.0001984126984126984
+student_t,16,2043,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,16,2043,N32768,Large-gap,42,0.0
+student_t,16,2043,N32768,Stable Large-gap,42,0.0
+student_t,16,2044,N32768,Near-tie,42,0.23452380952380952
+student_t,16,2044,N32768,Stable Near-tie,42,0.23452380952380952
+student_t,16,2044,N32768,Small-gap,42,0.021031746031746033
+student_t,16,2044,N32768,Stable Small-gap,42,0.021031746031746033
+student_t,16,2044,N32768,Medium-gap,42,0.0
+student_t,16,2044,N32768,Stable Medium-gap,42,0.0
+student_t,16,2044,N32768,Large-gap,42,0.0
+student_t,16,2044,N32768,Stable Large-gap,42,0.0
+student_t,16,2045,N32768,Near-tie,42,0.29444444444444445
+student_t,16,2045,N32768,Stable Near-tie,36,0.2571759259259259
+student_t,16,2045,N32768,Small-gap,42,0.040873015873015874
+student_t,16,2045,N32768,Stable Small-gap,42,0.040873015873015874
+student_t,16,2045,N32768,Medium-gap,42,0.0001984126984126984
+student_t,16,2045,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,16,2045,N32768,Large-gap,42,0.0
+student_t,16,2045,N32768,Stable Large-gap,42,0.0
+student_t,16,2046,N32768,Near-tie,42,0.33035714285714285
+student_t,16,2046,N32768,Stable Near-tie,36,0.30115740740740743
+student_t,16,2046,N32768,Small-gap,42,0.09682539682539683
+student_t,16,2046,N32768,Stable Small-gap,42,0.09682539682539683
+student_t,16,2046,N32768,Medium-gap,42,0.0015873015873015873
+student_t,16,2046,N32768,Stable Medium-gap,42,0.0015873015873015873
+student_t,16,2046,N32768,Large-gap,42,0.0
+student_t,16,2046,N32768,Stable Large-gap,42,0.0
+student_t,16,2047,N32768,Near-tie,42,0.20555555555555555
+student_t,16,2047,N32768,Stable Near-tie,40,0.19229166666666667
+student_t,16,2047,N32768,Small-gap,42,0.014682539682539682
+student_t,16,2047,N32768,Stable Small-gap,42,0.014682539682539682
+student_t,16,2047,N32768,Medium-gap,42,0.0003968253968253968
+student_t,16,2047,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,16,2047,N32768,Large-gap,42,0.0
+student_t,16,2047,N32768,Stable Large-gap,42,0.0
+student_t,16,2048,N32768,Near-tie,42,0.26865079365079364
+student_t,16,2048,N32768,Stable Near-tie,37,0.24279279279279278
+student_t,16,2048,N32768,Small-gap,42,0.04722222222222222
+student_t,16,2048,N32768,Stable Small-gap,42,0.04722222222222222
+student_t,16,2048,N32768,Medium-gap,42,0.002380952380952381
+student_t,16,2048,N32768,Stable Medium-gap,42,0.002380952380952381
+student_t,16,2048,N32768,Large-gap,42,0.0
+student_t,16,2048,N32768,Stable Large-gap,42,0.0
+student_t,16,2049,N32768,Near-tie,42,0.22857142857142856
+student_t,16,2049,N32768,Stable Near-tie,40,0.2175
+student_t,16,2049,N32768,Small-gap,42,0.02638888888888889
+student_t,16,2049,N32768,Stable Small-gap,42,0.02638888888888889
+student_t,16,2049,N32768,Medium-gap,42,0.0005952380952380953
+student_t,16,2049,N32768,Stable Medium-gap,42,0.0005952380952380953
+student_t,16,2049,N32768,Large-gap,42,0.0
+student_t,16,2049,N32768,Stable Large-gap,42,0.0
+student_t,16,2050,N32768,Near-tie,42,0.2869047619047619
+student_t,16,2050,N32768,Stable Near-tie,37,0.25923423423423425
+student_t,16,2050,N32768,Small-gap,42,0.029166666666666667
+student_t,16,2050,N32768,Stable Small-gap,42,0.029166666666666667
+student_t,16,2050,N32768,Medium-gap,42,0.0005952380952380953
+student_t,16,2050,N32768,Stable Medium-gap,42,0.0005952380952380953
+student_t,16,2050,N32768,Large-gap,42,0.0
+student_t,16,2050,N32768,Stable Large-gap,42,0.0
+student_t,16,2051,N32768,Near-tie,42,0.2968253968253968
+student_t,16,2051,N32768,Stable Near-tie,37,0.27725225225225225
+student_t,16,2051,N32768,Small-gap,42,0.05694444444444444
+student_t,16,2051,N32768,Stable Small-gap,42,0.05694444444444444
+student_t,16,2051,N32768,Medium-gap,42,0.000992063492063492
+student_t,16,2051,N32768,Stable Medium-gap,42,0.000992063492063492
+student_t,16,2051,N32768,Large-gap,42,0.0
+student_t,16,2051,N32768,Stable Large-gap,42,0.0
+student_t,16,2052,N32768,Near-tie,42,0.2976190476190476
+student_t,16,2052,N32768,Stable Near-tie,38,0.2855263157894737
+student_t,16,2052,N32768,Small-gap,42,0.05575396825396826
+student_t,16,2052,N32768,Stable Small-gap,42,0.05575396825396826
+student_t,16,2052,N32768,Medium-gap,42,0.0011904761904761906
+student_t,16,2052,N32768,Stable Medium-gap,42,0.0011904761904761906
+student_t,16,2052,N32768,Large-gap,42,0.0
+student_t,16,2052,N32768,Stable Large-gap,42,0.0
+student_t,16,2053,N32768,Near-tie,42,0.25833333333333336
+student_t,16,2053,N32768,Stable Near-tie,40,0.24708333333333332
+student_t,16,2053,N32768,Small-gap,42,0.018253968253968255
+student_t,16,2053,N32768,Stable Small-gap,42,0.018253968253968255
+student_t,16,2053,N32768,Medium-gap,42,0.000992063492063492
+student_t,16,2053,N32768,Stable Medium-gap,42,0.000992063492063492
+student_t,16,2053,N32768,Large-gap,42,0.0
+student_t,16,2053,N32768,Stable Large-gap,42,0.0
+student_t,16,2054,N32768,Near-tie,42,0.22043650793650793
+student_t,16,2054,N32768,Stable Near-tie,38,0.20021929824561405
+student_t,16,2054,N32768,Small-gap,42,0.018055555555555554
+student_t,16,2054,N32768,Stable Small-gap,42,0.018055555555555554
+student_t,16,2054,N32768,Medium-gap,42,0.0003968253968253968
+student_t,16,2054,N32768,Stable Medium-gap,42,0.0003968253968253968
+student_t,16,2054,N32768,Large-gap,42,0.0
+student_t,16,2054,N32768,Stable Large-gap,42,0.0
+student_t,16,2055,N32768,Near-tie,42,0.24543650793650792
+student_t,16,2055,N32768,Stable Near-tie,39,0.22927350427350426
+student_t,16,2055,N32768,Small-gap,42,0.02023809523809524
+student_t,16,2055,N32768,Stable Small-gap,42,0.02023809523809524
+student_t,16,2055,N32768,Medium-gap,42,0.0001984126984126984
+student_t,16,2055,N32768,Stable Medium-gap,42,0.0001984126984126984
+student_t,16,2055,N32768,Large-gap,42,0.0
+student_t,16,2055,N32768,Stable Large-gap,42,0.0
+gaussian_mixture,2,2036,Q512,Near-tie,42,0.35654761904761906
+gaussian_mixture,2,2036,Q512,Stable Near-tie,42,0.35654761904761906
+gaussian_mixture,2,2036,Q512,Small-gap,42,0.10535714285714286
+gaussian_mixture,2,2036,Q512,Stable Small-gap,42,0.10535714285714286
+gaussian_mixture,2,2036,Q512,Medium-gap,42,0.02896825396825397
+gaussian_mixture,2,2036,Q512,Stable Medium-gap,42,0.02896825396825397
+gaussian_mixture,2,2036,Q512,Large-gap,42,0.0015873015873015873
+gaussian_mixture,2,2036,Q512,Stable Large-gap,42,0.0015873015873015873
+gaussian_mixture,2,2037,Q512,Near-tie,42,0.39166666666666666
+gaussian_mixture,2,2037,Q512,Stable Near-tie,42,0.39166666666666666
+gaussian_mixture,2,2037,Q512,Small-gap,42,0.16130952380952382
+gaussian_mixture,2,2037,Q512,Stable Small-gap,42,0.16130952380952382
+gaussian_mixture,2,2037,Q512,Medium-gap,42,0.07400793650793651
+gaussian_mixture,2,2037,Q512,Stable Medium-gap,42,0.07400793650793651
+gaussian_mixture,2,2037,Q512,Large-gap,42,0.002777777777777778
+gaussian_mixture,2,2037,Q512,Stable Large-gap,42,0.002777777777777778
+gaussian_mixture,2,2038,Q512,Near-tie,42,0.3515873015873016
+gaussian_mixture,2,2038,Q512,Stable Near-tie,42,0.3515873015873016
+gaussian_mixture,2,2038,Q512,Small-gap,42,0.11150793650793651
+gaussian_mixture,2,2038,Q512,Stable Small-gap,42,0.11150793650793651
+gaussian_mixture,2,2038,Q512,Medium-gap,42,0.012896825396825396
+gaussian_mixture,2,2038,Q512,Stable Medium-gap,42,0.012896825396825396
+gaussian_mixture,2,2038,Q512,Large-gap,42,0.0025793650793650793
+gaussian_mixture,2,2038,Q512,Stable Large-gap,42,0.0025793650793650793
+gaussian_mixture,2,2039,Q512,Near-tie,42,0.41845238095238096
+gaussian_mixture,2,2039,Q512,Stable Near-tie,42,0.41845238095238096
+gaussian_mixture,2,2039,Q512,Small-gap,42,0.26706349206349206
+gaussian_mixture,2,2039,Q512,Stable Small-gap,42,0.26706349206349206
+gaussian_mixture,2,2039,Q512,Medium-gap,42,0.11706349206349206
+gaussian_mixture,2,2039,Q512,Stable Medium-gap,42,0.11706349206349206
+gaussian_mixture,2,2039,Q512,Large-gap,42,0.03273809523809524
+gaussian_mixture,2,2039,Q512,Stable Large-gap,42,0.03273809523809524
+gaussian_mixture,2,2040,Q512,Near-tie,42,0.39920634920634923
+gaussian_mixture,2,2040,Q512,Stable Near-tie,42,0.39920634920634923
+gaussian_mixture,2,2040,Q512,Small-gap,42,0.2148809523809524
+gaussian_mixture,2,2040,Q512,Stable Small-gap,42,0.2148809523809524
+gaussian_mixture,2,2040,Q512,Medium-gap,42,0.09007936507936508
+gaussian_mixture,2,2040,Q512,Stable Medium-gap,42,0.09007936507936508
+gaussian_mixture,2,2040,Q512,Large-gap,42,0.0125
+gaussian_mixture,2,2040,Q512,Stable Large-gap,42,0.0125
+gaussian_mixture,2,2041,Q512,Near-tie,42,0.3257936507936508
+gaussian_mixture,2,2041,Q512,Stable Near-tie,42,0.3257936507936508
+gaussian_mixture,2,2041,Q512,Small-gap,42,0.15218253968253967
+gaussian_mixture,2,2041,Q512,Stable Small-gap,42,0.15218253968253967
+gaussian_mixture,2,2041,Q512,Medium-gap,42,0.047817460317460314
+gaussian_mixture,2,2041,Q512,Stable Medium-gap,42,0.047817460317460314
+gaussian_mixture,2,2041,Q512,Large-gap,42,0.00753968253968254
+gaussian_mixture,2,2041,Q512,Stable Large-gap,42,0.00753968253968254
+gaussian_mixture,2,2042,Q512,Near-tie,42,0.3976190476190476
+gaussian_mixture,2,2042,Q512,Stable Near-tie,42,0.3976190476190476
+gaussian_mixture,2,2042,Q512,Small-gap,42,0.19444444444444445
+gaussian_mixture,2,2042,Q512,Stable Small-gap,42,0.19444444444444445
+gaussian_mixture,2,2042,Q512,Medium-gap,42,0.0878968253968254
+gaussian_mixture,2,2042,Q512,Stable Medium-gap,42,0.0878968253968254
+gaussian_mixture,2,2042,Q512,Large-gap,42,0.01488095238095238
+gaussian_mixture,2,2042,Q512,Stable Large-gap,42,0.01488095238095238
+gaussian_mixture,2,2043,Q512,Near-tie,42,0.3271825396825397
+gaussian_mixture,2,2043,Q512,Stable Near-tie,42,0.3271825396825397
+gaussian_mixture,2,2043,Q512,Small-gap,42,0.09126984126984126
+gaussian_mixture,2,2043,Q512,Stable Small-gap,42,0.09126984126984126
+gaussian_mixture,2,2043,Q512,Medium-gap,42,0.01765873015873016
+gaussian_mixture,2,2043,Q512,Stable Medium-gap,42,0.01765873015873016
+gaussian_mixture,2,2043,Q512,Large-gap,42,0.002777777777777778
+gaussian_mixture,2,2043,Q512,Stable Large-gap,42,0.002777777777777778
+gaussian_mixture,2,2044,Q512,Near-tie,42,0.4259920634920635
+gaussian_mixture,2,2044,Q512,Stable Near-tie,42,0.4259920634920635
+gaussian_mixture,2,2044,Q512,Small-gap,42,0.2896825396825397
+gaussian_mixture,2,2044,Q512,Stable Small-gap,42,0.2896825396825397
+gaussian_mixture,2,2044,Q512,Medium-gap,42,0.11746031746031746
+gaussian_mixture,2,2044,Q512,Stable Medium-gap,42,0.11746031746031746
+gaussian_mixture,2,2044,Q512,Large-gap,42,0.03650793650793651
+gaussian_mixture,2,2044,Q512,Stable Large-gap,42,0.03650793650793651
+gaussian_mixture,2,2045,Q512,Near-tie,42,0.2400793650793651
+gaussian_mixture,2,2045,Q512,Stable Near-tie,42,0.2400793650793651
+gaussian_mixture,2,2045,Q512,Small-gap,42,0.025
+gaussian_mixture,2,2045,Q512,Stable Small-gap,42,0.025
+gaussian_mixture,2,2045,Q512,Medium-gap,42,0.002976190476190476
+gaussian_mixture,2,2045,Q512,Stable Medium-gap,42,0.002976190476190476
+gaussian_mixture,2,2045,Q512,Large-gap,42,0.0
+gaussian_mixture,2,2045,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,2,2046,Q512,Near-tie,42,0.3898809523809524
+gaussian_mixture,2,2046,Q512,Stable Near-tie,42,0.3898809523809524
+gaussian_mixture,2,2046,Q512,Small-gap,42,0.21865079365079365
+gaussian_mixture,2,2046,Q512,Stable Small-gap,42,0.21865079365079365
+gaussian_mixture,2,2046,Q512,Medium-gap,42,0.04801587301587302
+gaussian_mixture,2,2046,Q512,Stable Medium-gap,42,0.04801587301587302
+gaussian_mixture,2,2046,Q512,Large-gap,42,0.010515873015873017
+gaussian_mixture,2,2046,Q512,Stable Large-gap,42,0.010515873015873017
+gaussian_mixture,2,2047,Q512,Near-tie,42,0.36607142857142855
+gaussian_mixture,2,2047,Q512,Stable Near-tie,42,0.36607142857142855
+gaussian_mixture,2,2047,Q512,Small-gap,42,0.11706349206349206
+gaussian_mixture,2,2047,Q512,Stable Small-gap,42,0.11706349206349206
+gaussian_mixture,2,2047,Q512,Medium-gap,42,0.01765873015873016
+gaussian_mixture,2,2047,Q512,Stable Medium-gap,42,0.01765873015873016
+gaussian_mixture,2,2047,Q512,Large-gap,42,0.0035714285714285713
+gaussian_mixture,2,2047,Q512,Stable Large-gap,42,0.0035714285714285713
+gaussian_mixture,2,2048,Q512,Near-tie,42,0.39246031746031745
+gaussian_mixture,2,2048,Q512,Stable Near-tie,42,0.39246031746031745
+gaussian_mixture,2,2048,Q512,Small-gap,42,0.18154761904761904
+gaussian_mixture,2,2048,Q512,Stable Small-gap,42,0.18154761904761904
+gaussian_mixture,2,2048,Q512,Medium-gap,42,0.051587301587301584
+gaussian_mixture,2,2048,Q512,Stable Medium-gap,42,0.051587301587301584
+gaussian_mixture,2,2048,Q512,Large-gap,42,0.013888888888888888
+gaussian_mixture,2,2048,Q512,Stable Large-gap,42,0.013888888888888888
+gaussian_mixture,2,2049,Q512,Near-tie,42,0.3755952380952381
+gaussian_mixture,2,2049,Q512,Stable Near-tie,42,0.3755952380952381
+gaussian_mixture,2,2049,Q512,Small-gap,42,0.16626984126984126
+gaussian_mixture,2,2049,Q512,Stable Small-gap,42,0.16626984126984126
+gaussian_mixture,2,2049,Q512,Medium-gap,42,0.018849206349206348
+gaussian_mixture,2,2049,Q512,Stable Medium-gap,42,0.018849206349206348
+gaussian_mixture,2,2049,Q512,Large-gap,42,0.0005952380952380953
+gaussian_mixture,2,2049,Q512,Stable Large-gap,42,0.0005952380952380953
+gaussian_mixture,2,2050,Q512,Near-tie,42,0.37063492063492065
+gaussian_mixture,2,2050,Q512,Stable Near-tie,42,0.37063492063492065
+gaussian_mixture,2,2050,Q512,Small-gap,42,0.06686507936507936
+gaussian_mixture,2,2050,Q512,Stable Small-gap,42,0.06686507936507936
+gaussian_mixture,2,2050,Q512,Medium-gap,42,0.015674603174603174
+gaussian_mixture,2,2050,Q512,Stable Medium-gap,42,0.015674603174603174
+gaussian_mixture,2,2050,Q512,Large-gap,42,0.00376984126984127
+gaussian_mixture,2,2050,Q512,Stable Large-gap,42,0.00376984126984127
+gaussian_mixture,2,2051,Q512,Near-tie,42,0.4369047619047619
+gaussian_mixture,2,2051,Q512,Stable Near-tie,42,0.4369047619047619
+gaussian_mixture,2,2051,Q512,Small-gap,42,0.2968253968253968
+gaussian_mixture,2,2051,Q512,Stable Small-gap,42,0.2968253968253968
+gaussian_mixture,2,2051,Q512,Medium-gap,42,0.1351190476190476
+gaussian_mixture,2,2051,Q512,Stable Medium-gap,42,0.1351190476190476
+gaussian_mixture,2,2051,Q512,Large-gap,42,0.031746031746031744
+gaussian_mixture,2,2051,Q512,Stable Large-gap,42,0.031746031746031744
+gaussian_mixture,2,2052,Q512,Near-tie,42,0.30317460317460315
+gaussian_mixture,2,2052,Q512,Stable Near-tie,42,0.30317460317460315
+gaussian_mixture,2,2052,Q512,Small-gap,42,0.05952380952380952
+gaussian_mixture,2,2052,Q512,Stable Small-gap,42,0.05952380952380952
+gaussian_mixture,2,2052,Q512,Medium-gap,42,0.006547619047619048
+gaussian_mixture,2,2052,Q512,Stable Medium-gap,42,0.006547619047619048
+gaussian_mixture,2,2052,Q512,Large-gap,42,0.0001984126984126984
+gaussian_mixture,2,2052,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian_mixture,2,2053,Q512,Near-tie,42,0.3904761904761905
+gaussian_mixture,2,2053,Q512,Stable Near-tie,42,0.3904761904761905
+gaussian_mixture,2,2053,Q512,Small-gap,42,0.2015873015873016
+gaussian_mixture,2,2053,Q512,Stable Small-gap,42,0.2015873015873016
+gaussian_mixture,2,2053,Q512,Medium-gap,42,0.08134920634920635
+gaussian_mixture,2,2053,Q512,Stable Medium-gap,42,0.08134920634920635
+gaussian_mixture,2,2053,Q512,Large-gap,42,0.01488095238095238
+gaussian_mixture,2,2053,Q512,Stable Large-gap,42,0.01488095238095238
+gaussian_mixture,2,2054,Q512,Near-tie,42,0.375
+gaussian_mixture,2,2054,Q512,Stable Near-tie,42,0.375
+gaussian_mixture,2,2054,Q512,Small-gap,42,0.10357142857142858
+gaussian_mixture,2,2054,Q512,Stable Small-gap,42,0.10357142857142858
+gaussian_mixture,2,2054,Q512,Medium-gap,42,0.024206349206349207
+gaussian_mixture,2,2054,Q512,Stable Medium-gap,42,0.024206349206349207
+gaussian_mixture,2,2054,Q512,Large-gap,42,0.0005952380952380953
+gaussian_mixture,2,2054,Q512,Stable Large-gap,42,0.0005952380952380953
+gaussian_mixture,2,2055,Q512,Near-tie,42,0.34246031746031746
+gaussian_mixture,2,2055,Q512,Stable Near-tie,42,0.34246031746031746
+gaussian_mixture,2,2055,Q512,Small-gap,42,0.10674603174603174
+gaussian_mixture,2,2055,Q512,Stable Small-gap,42,0.10674603174603174
+gaussian_mixture,2,2055,Q512,Medium-gap,42,0.02003968253968254
+gaussian_mixture,2,2055,Q512,Stable Medium-gap,42,0.02003968253968254
+gaussian_mixture,2,2055,Q512,Large-gap,42,0.0017857142857142857
+gaussian_mixture,2,2055,Q512,Stable Large-gap,42,0.0017857142857142857
+gaussian_mixture,4,2036,Q512,Near-tie,42,0.314484126984127
+gaussian_mixture,4,2036,Q512,Stable Near-tie,42,0.314484126984127
+gaussian_mixture,4,2036,Q512,Small-gap,42,0.10376984126984128
+gaussian_mixture,4,2036,Q512,Stable Small-gap,42,0.10376984126984128
+gaussian_mixture,4,2036,Q512,Medium-gap,42,0.003373015873015873
+gaussian_mixture,4,2036,Q512,Stable Medium-gap,42,0.003373015873015873
+gaussian_mixture,4,2036,Q512,Large-gap,42,0.0001984126984126984
+gaussian_mixture,4,2036,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian_mixture,4,2037,Q512,Near-tie,42,0.33055555555555555
+gaussian_mixture,4,2037,Q512,Stable Near-tie,42,0.33055555555555555
+gaussian_mixture,4,2037,Q512,Small-gap,42,0.07579365079365079
+gaussian_mixture,4,2037,Q512,Stable Small-gap,42,0.07579365079365079
+gaussian_mixture,4,2037,Q512,Medium-gap,42,0.008928571428571428
+gaussian_mixture,4,2037,Q512,Stable Medium-gap,42,0.008928571428571428
+gaussian_mixture,4,2037,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2037,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2038,Q512,Near-tie,42,0.3771825396825397
+gaussian_mixture,4,2038,Q512,Stable Near-tie,42,0.3771825396825397
+gaussian_mixture,4,2038,Q512,Small-gap,42,0.0763888888888889
+gaussian_mixture,4,2038,Q512,Stable Small-gap,42,0.0763888888888889
+gaussian_mixture,4,2038,Q512,Medium-gap,42,0.010317460317460317
+gaussian_mixture,4,2038,Q512,Stable Medium-gap,42,0.010317460317460317
+gaussian_mixture,4,2038,Q512,Large-gap,42,0.001388888888888889
+gaussian_mixture,4,2038,Q512,Stable Large-gap,42,0.001388888888888889
+gaussian_mixture,4,2039,Q512,Near-tie,42,0.3047619047619048
+gaussian_mixture,4,2039,Q512,Stable Near-tie,42,0.3047619047619048
+gaussian_mixture,4,2039,Q512,Small-gap,42,0.0996031746031746
+gaussian_mixture,4,2039,Q512,Stable Small-gap,42,0.0996031746031746
+gaussian_mixture,4,2039,Q512,Medium-gap,42,0.012301587301587301
+gaussian_mixture,4,2039,Q512,Stable Medium-gap,42,0.012301587301587301
+gaussian_mixture,4,2039,Q512,Large-gap,42,0.0005952380952380953
+gaussian_mixture,4,2039,Q512,Stable Large-gap,42,0.0005952380952380953
+gaussian_mixture,4,2040,Q512,Near-tie,42,0.36904761904761907
+gaussian_mixture,4,2040,Q512,Stable Near-tie,42,0.36904761904761907
+gaussian_mixture,4,2040,Q512,Small-gap,42,0.12321428571428572
+gaussian_mixture,4,2040,Q512,Stable Small-gap,42,0.12321428571428572
+gaussian_mixture,4,2040,Q512,Medium-gap,42,0.025
+gaussian_mixture,4,2040,Q512,Stable Medium-gap,42,0.025
+gaussian_mixture,4,2040,Q512,Large-gap,42,0.0035714285714285713
+gaussian_mixture,4,2040,Q512,Stable Large-gap,42,0.0035714285714285713
+gaussian_mixture,4,2041,Q512,Near-tie,42,0.3388888888888889
+gaussian_mixture,4,2041,Q512,Stable Near-tie,42,0.3388888888888889
+gaussian_mixture,4,2041,Q512,Small-gap,42,0.17063492063492064
+gaussian_mixture,4,2041,Q512,Stable Small-gap,42,0.17063492063492064
+gaussian_mixture,4,2041,Q512,Medium-gap,42,0.05138888888888889
+gaussian_mixture,4,2041,Q512,Stable Medium-gap,42,0.05138888888888889
+gaussian_mixture,4,2041,Q512,Large-gap,42,0.004166666666666667
+gaussian_mixture,4,2041,Q512,Stable Large-gap,42,0.004166666666666667
+gaussian_mixture,4,2042,Q512,Near-tie,42,0.36567460317460315
+gaussian_mixture,4,2042,Q512,Stable Near-tie,42,0.36567460317460315
+gaussian_mixture,4,2042,Q512,Small-gap,42,0.08472222222222223
+gaussian_mixture,4,2042,Q512,Stable Small-gap,42,0.08472222222222223
+gaussian_mixture,4,2042,Q512,Medium-gap,42,0.008333333333333333
+gaussian_mixture,4,2042,Q512,Stable Medium-gap,42,0.008333333333333333
+gaussian_mixture,4,2042,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2042,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2043,Q512,Near-tie,42,0.30456349206349204
+gaussian_mixture,4,2043,Q512,Stable Near-tie,42,0.30456349206349204
+gaussian_mixture,4,2043,Q512,Small-gap,42,0.06111111111111111
+gaussian_mixture,4,2043,Q512,Stable Small-gap,42,0.06111111111111111
+gaussian_mixture,4,2043,Q512,Medium-gap,42,0.0021825396825396826
+gaussian_mixture,4,2043,Q512,Stable Medium-gap,42,0.0021825396825396826
+gaussian_mixture,4,2043,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2043,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2044,Q512,Near-tie,42,0.271031746031746
+gaussian_mixture,4,2044,Q512,Stable Near-tie,42,0.271031746031746
+gaussian_mixture,4,2044,Q512,Small-gap,42,0.07380952380952381
+gaussian_mixture,4,2044,Q512,Stable Small-gap,42,0.07380952380952381
+gaussian_mixture,4,2044,Q512,Medium-gap,42,0.002777777777777778
+gaussian_mixture,4,2044,Q512,Stable Medium-gap,42,0.002777777777777778
+gaussian_mixture,4,2044,Q512,Large-gap,42,0.0005952380952380953
+gaussian_mixture,4,2044,Q512,Stable Large-gap,42,0.0005952380952380953
+gaussian_mixture,4,2045,Q512,Near-tie,42,0.2261904761904762
+gaussian_mixture,4,2045,Q512,Stable Near-tie,42,0.2261904761904762
+gaussian_mixture,4,2045,Q512,Small-gap,42,0.010515873015873017
+gaussian_mixture,4,2045,Q512,Stable Small-gap,42,0.010515873015873017
+gaussian_mixture,4,2045,Q512,Medium-gap,42,0.0007936507936507937
+gaussian_mixture,4,2045,Q512,Stable Medium-gap,42,0.0007936507936507937
+gaussian_mixture,4,2045,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2045,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2046,Q512,Near-tie,42,0.3248015873015873
+gaussian_mixture,4,2046,Q512,Stable Near-tie,42,0.3248015873015873
+gaussian_mixture,4,2046,Q512,Small-gap,42,0.05277777777777778
+gaussian_mixture,4,2046,Q512,Stable Small-gap,42,0.05277777777777778
+gaussian_mixture,4,2046,Q512,Medium-gap,42,0.0035714285714285713
+gaussian_mixture,4,2046,Q512,Stable Medium-gap,42,0.0035714285714285713
+gaussian_mixture,4,2046,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2046,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2047,Q512,Near-tie,42,0.3240079365079365
+gaussian_mixture,4,2047,Q512,Stable Near-tie,42,0.3240079365079365
+gaussian_mixture,4,2047,Q512,Small-gap,42,0.0375
+gaussian_mixture,4,2047,Q512,Stable Small-gap,42,0.0375
+gaussian_mixture,4,2047,Q512,Medium-gap,42,0.0007936507936507937
+gaussian_mixture,4,2047,Q512,Stable Medium-gap,42,0.0007936507936507937
+gaussian_mixture,4,2047,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2047,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2048,Q512,Near-tie,42,0.34246031746031746
+gaussian_mixture,4,2048,Q512,Stable Near-tie,42,0.34246031746031746
+gaussian_mixture,4,2048,Q512,Small-gap,42,0.0763888888888889
+gaussian_mixture,4,2048,Q512,Stable Small-gap,42,0.0763888888888889
+gaussian_mixture,4,2048,Q512,Medium-gap,42,0.01904761904761905
+gaussian_mixture,4,2048,Q512,Stable Medium-gap,42,0.01904761904761905
+gaussian_mixture,4,2048,Q512,Large-gap,42,0.001388888888888889
+gaussian_mixture,4,2048,Q512,Stable Large-gap,42,0.001388888888888889
+gaussian_mixture,4,2049,Q512,Near-tie,42,0.25297619047619047
+gaussian_mixture,4,2049,Q512,Stable Near-tie,42,0.25297619047619047
+gaussian_mixture,4,2049,Q512,Small-gap,42,0.0375
+gaussian_mixture,4,2049,Q512,Stable Small-gap,42,0.0375
+gaussian_mixture,4,2049,Q512,Medium-gap,42,0.002777777777777778
+gaussian_mixture,4,2049,Q512,Stable Medium-gap,42,0.002777777777777778
+gaussian_mixture,4,2049,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2049,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2050,Q512,Near-tie,42,0.2898809523809524
+gaussian_mixture,4,2050,Q512,Stable Near-tie,42,0.2898809523809524
+gaussian_mixture,4,2050,Q512,Small-gap,42,0.0869047619047619
+gaussian_mixture,4,2050,Q512,Stable Small-gap,42,0.0869047619047619
+gaussian_mixture,4,2050,Q512,Medium-gap,42,0.010912698412698412
+gaussian_mixture,4,2050,Q512,Stable Medium-gap,42,0.010912698412698412
+gaussian_mixture,4,2050,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2050,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2051,Q512,Near-tie,42,0.2494047619047619
+gaussian_mixture,4,2051,Q512,Stable Near-tie,42,0.2494047619047619
+gaussian_mixture,4,2051,Q512,Small-gap,42,0.018452380952380953
+gaussian_mixture,4,2051,Q512,Stable Small-gap,42,0.018452380952380953
+gaussian_mixture,4,2051,Q512,Medium-gap,42,0.0
+gaussian_mixture,4,2051,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,4,2051,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2051,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2052,Q512,Near-tie,42,0.16488095238095238
+gaussian_mixture,4,2052,Q512,Stable Near-tie,42,0.16488095238095238
+gaussian_mixture,4,2052,Q512,Small-gap,42,0.012896825396825396
+gaussian_mixture,4,2052,Q512,Stable Small-gap,42,0.012896825396825396
+gaussian_mixture,4,2052,Q512,Medium-gap,42,0.0
+gaussian_mixture,4,2052,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,4,2052,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2052,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2053,Q512,Near-tie,42,0.30654761904761907
+gaussian_mixture,4,2053,Q512,Stable Near-tie,42,0.30654761904761907
+gaussian_mixture,4,2053,Q512,Small-gap,42,0.07936507936507936
+gaussian_mixture,4,2053,Q512,Stable Small-gap,42,0.07936507936507936
+gaussian_mixture,4,2053,Q512,Medium-gap,42,0.007738095238095238
+gaussian_mixture,4,2053,Q512,Stable Medium-gap,42,0.007738095238095238
+gaussian_mixture,4,2053,Q512,Large-gap,42,0.0
+gaussian_mixture,4,2053,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,4,2054,Q512,Near-tie,42,0.3049603174603175
+gaussian_mixture,4,2054,Q512,Stable Near-tie,42,0.3049603174603175
+gaussian_mixture,4,2054,Q512,Small-gap,42,0.05396825396825397
+gaussian_mixture,4,2054,Q512,Stable Small-gap,42,0.05396825396825397
+gaussian_mixture,4,2054,Q512,Medium-gap,42,0.00496031746031746
+gaussian_mixture,4,2054,Q512,Stable Medium-gap,42,0.00496031746031746
+gaussian_mixture,4,2054,Q512,Large-gap,42,0.0001984126984126984
+gaussian_mixture,4,2054,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian_mixture,4,2055,Q512,Near-tie,42,0.3109126984126984
+gaussian_mixture,4,2055,Q512,Stable Near-tie,42,0.3109126984126984
+gaussian_mixture,4,2055,Q512,Small-gap,42,0.1255952380952381
+gaussian_mixture,4,2055,Q512,Stable Small-gap,42,0.1255952380952381
+gaussian_mixture,4,2055,Q512,Medium-gap,42,0.028174603174603175
+gaussian_mixture,4,2055,Q512,Stable Medium-gap,42,0.028174603174603175
+gaussian_mixture,4,2055,Q512,Large-gap,42,0.0031746031746031746
+gaussian_mixture,4,2055,Q512,Stable Large-gap,42,0.0031746031746031746
+gaussian_mixture,8,2036,Q512,Near-tie,42,0.17956349206349206
+gaussian_mixture,8,2036,Q512,Stable Near-tie,42,0.17956349206349206
+gaussian_mixture,8,2036,Q512,Small-gap,42,0.008333333333333333
+gaussian_mixture,8,2036,Q512,Stable Small-gap,42,0.008333333333333333
+gaussian_mixture,8,2036,Q512,Medium-gap,42,0.0
+gaussian_mixture,8,2036,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,8,2036,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2036,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2037,Q512,Near-tie,42,0.3242063492063492
+gaussian_mixture,8,2037,Q512,Stable Near-tie,42,0.3242063492063492
+gaussian_mixture,8,2037,Q512,Small-gap,42,0.10357142857142858
+gaussian_mixture,8,2037,Q512,Stable Small-gap,42,0.10357142857142858
+gaussian_mixture,8,2037,Q512,Medium-gap,42,0.012301587301587301
+gaussian_mixture,8,2037,Q512,Stable Medium-gap,42,0.012301587301587301
+gaussian_mixture,8,2037,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2037,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2038,Q512,Near-tie,42,0.1492063492063492
+gaussian_mixture,8,2038,Q512,Stable Near-tie,42,0.1492063492063492
+gaussian_mixture,8,2038,Q512,Small-gap,42,0.005952380952380952
+gaussian_mixture,8,2038,Q512,Stable Small-gap,42,0.005952380952380952
+gaussian_mixture,8,2038,Q512,Medium-gap,42,0.0
+gaussian_mixture,8,2038,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,8,2038,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2038,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2039,Q512,Near-tie,42,0.40793650793650793
+gaussian_mixture,8,2039,Q512,Stable Near-tie,42,0.40793650793650793
+gaussian_mixture,8,2039,Q512,Small-gap,42,0.14325396825396824
+gaussian_mixture,8,2039,Q512,Stable Small-gap,42,0.14325396825396824
+gaussian_mixture,8,2039,Q512,Medium-gap,42,0.00496031746031746
+gaussian_mixture,8,2039,Q512,Stable Medium-gap,42,0.00496031746031746
+gaussian_mixture,8,2039,Q512,Large-gap,42,0.0025793650793650793
+gaussian_mixture,8,2039,Q512,Stable Large-gap,42,0.0025793650793650793
+gaussian_mixture,8,2040,Q512,Near-tie,42,0.17777777777777778
+gaussian_mixture,8,2040,Q512,Stable Near-tie,42,0.17777777777777778
+gaussian_mixture,8,2040,Q512,Small-gap,42,0.013888888888888888
+gaussian_mixture,8,2040,Q512,Stable Small-gap,42,0.013888888888888888
+gaussian_mixture,8,2040,Q512,Medium-gap,42,0.0005952380952380953
+gaussian_mixture,8,2040,Q512,Stable Medium-gap,42,0.0005952380952380953
+gaussian_mixture,8,2040,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2040,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2041,Q512,Near-tie,42,0.15178571428571427
+gaussian_mixture,8,2041,Q512,Stable Near-tie,42,0.15178571428571427
+gaussian_mixture,8,2041,Q512,Small-gap,42,0.01130952380952381
+gaussian_mixture,8,2041,Q512,Stable Small-gap,42,0.01130952380952381
+gaussian_mixture,8,2041,Q512,Medium-gap,42,0.0001984126984126984
+gaussian_mixture,8,2041,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian_mixture,8,2041,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2041,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2042,Q512,Near-tie,42,0.2878968253968254
+gaussian_mixture,8,2042,Q512,Stable Near-tie,42,0.2878968253968254
+gaussian_mixture,8,2042,Q512,Small-gap,42,0.1132936507936508
+gaussian_mixture,8,2042,Q512,Stable Small-gap,42,0.1132936507936508
+gaussian_mixture,8,2042,Q512,Medium-gap,42,0.0251984126984127
+gaussian_mixture,8,2042,Q512,Stable Medium-gap,42,0.0251984126984127
+gaussian_mixture,8,2042,Q512,Large-gap,42,0.0025793650793650793
+gaussian_mixture,8,2042,Q512,Stable Large-gap,42,0.0025793650793650793
+gaussian_mixture,8,2043,Q512,Near-tie,42,0.2521825396825397
+gaussian_mixture,8,2043,Q512,Stable Near-tie,42,0.2521825396825397
+gaussian_mixture,8,2043,Q512,Small-gap,42,0.07380952380952381
+gaussian_mixture,8,2043,Q512,Stable Small-gap,42,0.07380952380952381
+gaussian_mixture,8,2043,Q512,Medium-gap,42,0.006150793650793651
+gaussian_mixture,8,2043,Q512,Stable Medium-gap,42,0.006150793650793651
+gaussian_mixture,8,2043,Q512,Large-gap,42,0.0001984126984126984
+gaussian_mixture,8,2043,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian_mixture,8,2044,Q512,Near-tie,42,0.30317460317460315
+gaussian_mixture,8,2044,Q512,Stable Near-tie,42,0.30317460317460315
+gaussian_mixture,8,2044,Q512,Small-gap,42,0.048412698412698414
+gaussian_mixture,8,2044,Q512,Stable Small-gap,42,0.048412698412698414
+gaussian_mixture,8,2044,Q512,Medium-gap,42,0.004166666666666667
+gaussian_mixture,8,2044,Q512,Stable Medium-gap,42,0.004166666666666667
+gaussian_mixture,8,2044,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2044,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2045,Q512,Near-tie,42,0.20456349206349206
+gaussian_mixture,8,2045,Q512,Stable Near-tie,42,0.20456349206349206
+gaussian_mixture,8,2045,Q512,Small-gap,42,0.0021825396825396826
+gaussian_mixture,8,2045,Q512,Stable Small-gap,42,0.0021825396825396826
+gaussian_mixture,8,2045,Q512,Medium-gap,42,0.0
+gaussian_mixture,8,2045,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,8,2045,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2045,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2046,Q512,Near-tie,42,0.24166666666666667
+gaussian_mixture,8,2046,Q512,Stable Near-tie,42,0.24166666666666667
+gaussian_mixture,8,2046,Q512,Small-gap,42,0.019642857142857142
+gaussian_mixture,8,2046,Q512,Stable Small-gap,42,0.019642857142857142
+gaussian_mixture,8,2046,Q512,Medium-gap,42,0.0
+gaussian_mixture,8,2046,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,8,2046,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2046,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2047,Q512,Near-tie,42,0.3875
+gaussian_mixture,8,2047,Q512,Stable Near-tie,42,0.3875
+gaussian_mixture,8,2047,Q512,Small-gap,42,0.11388888888888889
+gaussian_mixture,8,2047,Q512,Stable Small-gap,42,0.11388888888888889
+gaussian_mixture,8,2047,Q512,Medium-gap,42,0.01865079365079365
+gaussian_mixture,8,2047,Q512,Stable Medium-gap,42,0.01865079365079365
+gaussian_mixture,8,2047,Q512,Large-gap,42,0.0001984126984126984
+gaussian_mixture,8,2047,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian_mixture,8,2048,Q512,Near-tie,42,0.32281746031746034
+gaussian_mixture,8,2048,Q512,Stable Near-tie,42,0.32281746031746034
+gaussian_mixture,8,2048,Q512,Small-gap,42,0.05376984126984127
+gaussian_mixture,8,2048,Q512,Stable Small-gap,42,0.05376984126984127
+gaussian_mixture,8,2048,Q512,Medium-gap,42,0.007738095238095238
+gaussian_mixture,8,2048,Q512,Stable Medium-gap,42,0.007738095238095238
+gaussian_mixture,8,2048,Q512,Large-gap,42,0.0003968253968253968
+gaussian_mixture,8,2048,Q512,Stable Large-gap,42,0.0003968253968253968
+gaussian_mixture,8,2049,Q512,Near-tie,42,0.19305555555555556
+gaussian_mixture,8,2049,Q512,Stable Near-tie,42,0.19305555555555556
+gaussian_mixture,8,2049,Q512,Small-gap,42,0.01607142857142857
+gaussian_mixture,8,2049,Q512,Stable Small-gap,42,0.01607142857142857
+gaussian_mixture,8,2049,Q512,Medium-gap,42,0.0001984126984126984
+gaussian_mixture,8,2049,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian_mixture,8,2049,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2049,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2050,Q512,Near-tie,42,0.26666666666666666
+gaussian_mixture,8,2050,Q512,Stable Near-tie,42,0.26666666666666666
+gaussian_mixture,8,2050,Q512,Small-gap,42,0.01507936507936508
+gaussian_mixture,8,2050,Q512,Stable Small-gap,42,0.01507936507936508
+gaussian_mixture,8,2050,Q512,Medium-gap,42,0.0001984126984126984
+gaussian_mixture,8,2050,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian_mixture,8,2050,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2050,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2051,Q512,Near-tie,42,0.22936507936507936
+gaussian_mixture,8,2051,Q512,Stable Near-tie,42,0.22936507936507936
+gaussian_mixture,8,2051,Q512,Small-gap,42,0.024206349206349207
+gaussian_mixture,8,2051,Q512,Stable Small-gap,42,0.024206349206349207
+gaussian_mixture,8,2051,Q512,Medium-gap,42,0.002777777777777778
+gaussian_mixture,8,2051,Q512,Stable Medium-gap,42,0.002777777777777778
+gaussian_mixture,8,2051,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2051,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2052,Q512,Near-tie,42,0.26726190476190476
+gaussian_mixture,8,2052,Q512,Stable Near-tie,42,0.26726190476190476
+gaussian_mixture,8,2052,Q512,Small-gap,42,0.022222222222222223
+gaussian_mixture,8,2052,Q512,Stable Small-gap,42,0.022222222222222223
+gaussian_mixture,8,2052,Q512,Medium-gap,42,0.002777777777777778
+gaussian_mixture,8,2052,Q512,Stable Medium-gap,42,0.002777777777777778
+gaussian_mixture,8,2052,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2052,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2053,Q512,Near-tie,42,0.3388888888888889
+gaussian_mixture,8,2053,Q512,Stable Near-tie,42,0.3388888888888889
+gaussian_mixture,8,2053,Q512,Small-gap,42,0.08273809523809524
+gaussian_mixture,8,2053,Q512,Stable Small-gap,42,0.08273809523809524
+gaussian_mixture,8,2053,Q512,Medium-gap,42,0.010515873015873017
+gaussian_mixture,8,2053,Q512,Stable Medium-gap,42,0.010515873015873017
+gaussian_mixture,8,2053,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2053,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2054,Q512,Near-tie,42,0.30337301587301585
+gaussian_mixture,8,2054,Q512,Stable Near-tie,42,0.30337301587301585
+gaussian_mixture,8,2054,Q512,Small-gap,42,0.05138888888888889
+gaussian_mixture,8,2054,Q512,Stable Small-gap,42,0.05138888888888889
+gaussian_mixture,8,2054,Q512,Medium-gap,42,0.000992063492063492
+gaussian_mixture,8,2054,Q512,Stable Medium-gap,42,0.000992063492063492
+gaussian_mixture,8,2054,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2054,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,8,2055,Q512,Near-tie,42,0.33214285714285713
+gaussian_mixture,8,2055,Q512,Stable Near-tie,42,0.33214285714285713
+gaussian_mixture,8,2055,Q512,Small-gap,42,0.018849206349206348
+gaussian_mixture,8,2055,Q512,Stable Small-gap,42,0.018849206349206348
+gaussian_mixture,8,2055,Q512,Medium-gap,42,0.0
+gaussian_mixture,8,2055,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,8,2055,Q512,Large-gap,42,0.0
+gaussian_mixture,8,2055,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2036,Q512,Near-tie,42,0.24861111111111112
+gaussian_mixture,16,2036,Q512,Stable Near-tie,42,0.24861111111111112
+gaussian_mixture,16,2036,Q512,Small-gap,42,0.05
+gaussian_mixture,16,2036,Q512,Stable Small-gap,42,0.05
+gaussian_mixture,16,2036,Q512,Medium-gap,42,0.001388888888888889
+gaussian_mixture,16,2036,Q512,Stable Medium-gap,42,0.001388888888888889
+gaussian_mixture,16,2036,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2036,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2037,Q512,Near-tie,42,0.2248015873015873
+gaussian_mixture,16,2037,Q512,Stable Near-tie,42,0.2248015873015873
+gaussian_mixture,16,2037,Q512,Small-gap,42,0.014087301587301588
+gaussian_mixture,16,2037,Q512,Stable Small-gap,42,0.014087301587301588
+gaussian_mixture,16,2037,Q512,Medium-gap,42,0.0003968253968253968
+gaussian_mixture,16,2037,Q512,Stable Medium-gap,42,0.0003968253968253968
+gaussian_mixture,16,2037,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2037,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2038,Q512,Near-tie,42,0.22797619047619047
+gaussian_mixture,16,2038,Q512,Stable Near-tie,42,0.22797619047619047
+gaussian_mixture,16,2038,Q512,Small-gap,42,0.0125
+gaussian_mixture,16,2038,Q512,Stable Small-gap,42,0.0125
+gaussian_mixture,16,2038,Q512,Medium-gap,42,0.0
+gaussian_mixture,16,2038,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,16,2038,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2038,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2039,Q512,Near-tie,42,0.31686507936507935
+gaussian_mixture,16,2039,Q512,Stable Near-tie,42,0.31686507936507935
+gaussian_mixture,16,2039,Q512,Small-gap,42,0.023809523809523808
+gaussian_mixture,16,2039,Q512,Stable Small-gap,42,0.023809523809523808
+gaussian_mixture,16,2039,Q512,Medium-gap,42,0.001984126984126984
+gaussian_mixture,16,2039,Q512,Stable Medium-gap,42,0.001984126984126984
+gaussian_mixture,16,2039,Q512,Large-gap,42,0.0001984126984126984
+gaussian_mixture,16,2039,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian_mixture,16,2040,Q512,Near-tie,42,0.3494047619047619
+gaussian_mixture,16,2040,Q512,Stable Near-tie,42,0.3494047619047619
+gaussian_mixture,16,2040,Q512,Small-gap,42,0.05317460317460317
+gaussian_mixture,16,2040,Q512,Stable Small-gap,42,0.05317460317460317
+gaussian_mixture,16,2040,Q512,Medium-gap,42,0.010515873015873017
+gaussian_mixture,16,2040,Q512,Stable Medium-gap,42,0.010515873015873017
+gaussian_mixture,16,2040,Q512,Large-gap,42,0.0001984126984126984
+gaussian_mixture,16,2040,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian_mixture,16,2041,Q512,Near-tie,42,0.37311507936507937
+gaussian_mixture,16,2041,Q512,Stable Near-tie,42,0.37311507936507937
+gaussian_mixture,16,2041,Q512,Small-gap,42,0.06111111111111111
+gaussian_mixture,16,2041,Q512,Stable Small-gap,42,0.06111111111111111
+gaussian_mixture,16,2041,Q512,Medium-gap,42,0.0015873015873015873
+gaussian_mixture,16,2041,Q512,Stable Medium-gap,42,0.0015873015873015873
+gaussian_mixture,16,2041,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2041,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2042,Q512,Near-tie,42,0.21388888888888888
+gaussian_mixture,16,2042,Q512,Stable Near-tie,42,0.21388888888888888
+gaussian_mixture,16,2042,Q512,Small-gap,42,0.02361111111111111
+gaussian_mixture,16,2042,Q512,Stable Small-gap,42,0.02361111111111111
+gaussian_mixture,16,2042,Q512,Medium-gap,42,0.001984126984126984
+gaussian_mixture,16,2042,Q512,Stable Medium-gap,42,0.001984126984126984
+gaussian_mixture,16,2042,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2042,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2043,Q512,Near-tie,42,0.24067460317460318
+gaussian_mixture,16,2043,Q512,Stable Near-tie,42,0.24067460317460318
+gaussian_mixture,16,2043,Q512,Small-gap,42,0.01984126984126984
+gaussian_mixture,16,2043,Q512,Stable Small-gap,42,0.01984126984126984
+gaussian_mixture,16,2043,Q512,Medium-gap,42,0.0031746031746031746
+gaussian_mixture,16,2043,Q512,Stable Medium-gap,42,0.0031746031746031746
+gaussian_mixture,16,2043,Q512,Large-gap,42,0.0001984126984126984
+gaussian_mixture,16,2043,Q512,Stable Large-gap,42,0.0001984126984126984
+gaussian_mixture,16,2044,Q512,Near-tie,42,0.19067460317460316
+gaussian_mixture,16,2044,Q512,Stable Near-tie,42,0.19067460317460316
+gaussian_mixture,16,2044,Q512,Small-gap,42,0.008333333333333333
+gaussian_mixture,16,2044,Q512,Stable Small-gap,42,0.008333333333333333
+gaussian_mixture,16,2044,Q512,Medium-gap,42,0.0001984126984126984
+gaussian_mixture,16,2044,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian_mixture,16,2044,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2044,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2045,Q512,Near-tie,42,0.24384920634920634
+gaussian_mixture,16,2045,Q512,Stable Near-tie,42,0.24384920634920634
+gaussian_mixture,16,2045,Q512,Small-gap,42,0.02123015873015873
+gaussian_mixture,16,2045,Q512,Stable Small-gap,42,0.02123015873015873
+gaussian_mixture,16,2045,Q512,Medium-gap,42,0.0017857142857142857
+gaussian_mixture,16,2045,Q512,Stable Medium-gap,42,0.0017857142857142857
+gaussian_mixture,16,2045,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2045,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2046,Q512,Near-tie,42,0.41329365079365077
+gaussian_mixture,16,2046,Q512,Stable Near-tie,42,0.41329365079365077
+gaussian_mixture,16,2046,Q512,Small-gap,42,0.17936507936507937
+gaussian_mixture,16,2046,Q512,Stable Small-gap,42,0.17936507936507937
+gaussian_mixture,16,2046,Q512,Medium-gap,42,0.022023809523809525
+gaussian_mixture,16,2046,Q512,Stable Medium-gap,42,0.022023809523809525
+gaussian_mixture,16,2046,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2046,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2047,Q512,Near-tie,42,0.22162698412698412
+gaussian_mixture,16,2047,Q512,Stable Near-tie,42,0.22162698412698412
+gaussian_mixture,16,2047,Q512,Small-gap,42,0.020436507936507937
+gaussian_mixture,16,2047,Q512,Stable Small-gap,42,0.020436507936507937
+gaussian_mixture,16,2047,Q512,Medium-gap,42,0.0011904761904761906
+gaussian_mixture,16,2047,Q512,Stable Medium-gap,42,0.0011904761904761906
+gaussian_mixture,16,2047,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2047,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2048,Q512,Near-tie,42,0.275
+gaussian_mixture,16,2048,Q512,Stable Near-tie,42,0.275
+gaussian_mixture,16,2048,Q512,Small-gap,42,0.051587301587301584
+gaussian_mixture,16,2048,Q512,Stable Small-gap,42,0.051587301587301584
+gaussian_mixture,16,2048,Q512,Medium-gap,42,0.003968253968253968
+gaussian_mixture,16,2048,Q512,Stable Medium-gap,42,0.003968253968253968
+gaussian_mixture,16,2048,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2048,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2049,Q512,Near-tie,42,0.17777777777777778
+gaussian_mixture,16,2049,Q512,Stable Near-tie,42,0.17777777777777778
+gaussian_mixture,16,2049,Q512,Small-gap,42,0.0125
+gaussian_mixture,16,2049,Q512,Stable Small-gap,42,0.0125
+gaussian_mixture,16,2049,Q512,Medium-gap,42,0.0001984126984126984
+gaussian_mixture,16,2049,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian_mixture,16,2049,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2049,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2050,Q512,Near-tie,42,0.2873015873015873
+gaussian_mixture,16,2050,Q512,Stable Near-tie,42,0.2873015873015873
+gaussian_mixture,16,2050,Q512,Small-gap,42,0.015674603174603174
+gaussian_mixture,16,2050,Q512,Stable Small-gap,42,0.015674603174603174
+gaussian_mixture,16,2050,Q512,Medium-gap,42,0.0011904761904761906
+gaussian_mixture,16,2050,Q512,Stable Medium-gap,42,0.0011904761904761906
+gaussian_mixture,16,2050,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2050,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2051,Q512,Near-tie,42,0.19007936507936507
+gaussian_mixture,16,2051,Q512,Stable Near-tie,42,0.19007936507936507
+gaussian_mixture,16,2051,Q512,Small-gap,42,0.013095238095238096
+gaussian_mixture,16,2051,Q512,Stable Small-gap,42,0.013095238095238096
+gaussian_mixture,16,2051,Q512,Medium-gap,42,0.0001984126984126984
+gaussian_mixture,16,2051,Q512,Stable Medium-gap,42,0.0001984126984126984
+gaussian_mixture,16,2051,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2051,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2052,Q512,Near-tie,42,0.26666666666666666
+gaussian_mixture,16,2052,Q512,Stable Near-tie,42,0.26666666666666666
+gaussian_mixture,16,2052,Q512,Small-gap,42,0.01865079365079365
+gaussian_mixture,16,2052,Q512,Stable Small-gap,42,0.01865079365079365
+gaussian_mixture,16,2052,Q512,Medium-gap,42,0.0
+gaussian_mixture,16,2052,Q512,Stable Medium-gap,42,0.0
+gaussian_mixture,16,2052,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2052,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2053,Q512,Near-tie,42,0.3621031746031746
+gaussian_mixture,16,2053,Q512,Stable Near-tie,42,0.3621031746031746
+gaussian_mixture,16,2053,Q512,Small-gap,42,0.10853174603174603
+gaussian_mixture,16,2053,Q512,Stable Small-gap,42,0.10853174603174603
+gaussian_mixture,16,2053,Q512,Medium-gap,42,0.00753968253968254
+gaussian_mixture,16,2053,Q512,Stable Medium-gap,42,0.00753968253968254
+gaussian_mixture,16,2053,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2053,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2054,Q512,Near-tie,42,0.1974206349206349
+gaussian_mixture,16,2054,Q512,Stable Near-tie,42,0.1974206349206349
+gaussian_mixture,16,2054,Q512,Small-gap,42,0.019246031746031747
+gaussian_mixture,16,2054,Q512,Stable Small-gap,42,0.019246031746031747
+gaussian_mixture,16,2054,Q512,Medium-gap,42,0.001388888888888889
+gaussian_mixture,16,2054,Q512,Stable Medium-gap,42,0.001388888888888889
+gaussian_mixture,16,2054,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2054,Q512,Stable Large-gap,42,0.0
+gaussian_mixture,16,2055,Q512,Near-tie,42,0.30992063492063493
+gaussian_mixture,16,2055,Q512,Stable Near-tie,42,0.30992063492063493
+gaussian_mixture,16,2055,Q512,Small-gap,42,0.08908730158730159
+gaussian_mixture,16,2055,Q512,Stable Small-gap,42,0.08908730158730159
+gaussian_mixture,16,2055,Q512,Medium-gap,42,0.017261904761904763
+gaussian_mixture,16,2055,Q512,Stable Medium-gap,42,0.017261904761904763
+gaussian_mixture,16,2055,Q512,Large-gap,42,0.0
+gaussian_mixture,16,2055,Q512,Stable Large-gap,42,0.0
+garch,2,2036,N32768,Near-tie,42,0.30753968253968256
+garch,2,2036,N32768,Stable Near-tie,33,0.26136363636363635
+garch,2,2036,N32768,Small-gap,42,0.06746031746031746
+garch,2,2036,N32768,Stable Small-gap,42,0.06746031746031746
+garch,2,2036,N32768,Medium-gap,42,0.0021825396825396826
+garch,2,2036,N32768,Stable Medium-gap,42,0.0021825396825396826
+garch,2,2036,N32768,Large-gap,42,0.0
+garch,2,2036,N32768,Stable Large-gap,42,0.0
+garch,2,2037,N32768,Near-tie,42,0.24047619047619048
+garch,2,2037,N32768,Stable Near-tie,40,0.22770833333333335
+garch,2,2037,N32768,Small-gap,42,0.026984126984126985
+garch,2,2037,N32768,Stable Small-gap,42,0.026984126984126985
+garch,2,2037,N32768,Medium-gap,42,0.0031746031746031746
+garch,2,2037,N32768,Stable Medium-gap,42,0.0031746031746031746
+garch,2,2037,N32768,Large-gap,42,0.0
+garch,2,2037,N32768,Stable Large-gap,42,0.0
+garch,2,2038,N32768,Near-tie,42,0.23055555555555557
+garch,2,2038,N32768,Stable Near-tie,39,0.20897435897435898
+garch,2,2038,N32768,Small-gap,42,0.024404761904761905
+garch,2,2038,N32768,Stable Small-gap,42,0.024404761904761905
+garch,2,2038,N32768,Medium-gap,42,0.0003968253968253968
+garch,2,2038,N32768,Stable Medium-gap,42,0.0003968253968253968
+garch,2,2038,N32768,Large-gap,42,0.0
+garch,2,2038,N32768,Stable Large-gap,42,0.0
+garch,2,2039,N32768,Near-tie,42,0.23511904761904762
+garch,2,2039,N32768,Stable Near-tie,37,0.20563063063063064
+garch,2,2039,N32768,Small-gap,42,0.0251984126984127
+garch,2,2039,N32768,Stable Small-gap,42,0.0251984126984127
+garch,2,2039,N32768,Medium-gap,42,0.001984126984126984
+garch,2,2039,N32768,Stable Medium-gap,42,0.001984126984126984
+garch,2,2039,N32768,Large-gap,42,0.0
+garch,2,2039,N32768,Stable Large-gap,42,0.0
+garch,2,2040,N32768,Near-tie,42,0.23472222222222222
+garch,2,2040,N32768,Stable Near-tie,40,0.21958333333333332
+garch,2,2040,N32768,Small-gap,42,0.00753968253968254
+garch,2,2040,N32768,Stable Small-gap,42,0.00753968253968254
+garch,2,2040,N32768,Medium-gap,42,0.0
+garch,2,2040,N32768,Stable Medium-gap,42,0.0
+garch,2,2040,N32768,Large-gap,42,0.0
+garch,2,2040,N32768,Stable Large-gap,42,0.0
+garch,2,2041,N32768,Near-tie,42,0.2968253968253968
+garch,2,2041,N32768,Stable Near-tie,40,0.291875
+garch,2,2041,N32768,Small-gap,42,0.04583333333333333
+garch,2,2041,N32768,Stable Small-gap,42,0.04583333333333333
+garch,2,2041,N32768,Medium-gap,42,0.002777777777777778
+garch,2,2041,N32768,Stable Medium-gap,42,0.002777777777777778
+garch,2,2041,N32768,Large-gap,42,0.0
+garch,2,2041,N32768,Stable Large-gap,42,0.0
+garch,2,2042,N32768,Near-tie,42,0.235515873015873
+garch,2,2042,N32768,Stable Near-tie,40,0.225
+garch,2,2042,N32768,Small-gap,42,0.02023809523809524
+garch,2,2042,N32768,Stable Small-gap,42,0.02023809523809524
+garch,2,2042,N32768,Medium-gap,42,0.0
+garch,2,2042,N32768,Stable Medium-gap,42,0.0
+garch,2,2042,N32768,Large-gap,42,0.0
+garch,2,2042,N32768,Stable Large-gap,42,0.0
+garch,2,2043,N32768,Near-tie,42,0.24742063492063493
+garch,2,2043,N32768,Stable Near-tie,37,0.22635135135135134
+garch,2,2043,N32768,Small-gap,42,0.022817460317460316
+garch,2,2043,N32768,Stable Small-gap,42,0.022817460317460316
+garch,2,2043,N32768,Medium-gap,42,0.0
+garch,2,2043,N32768,Stable Medium-gap,42,0.0
+garch,2,2043,N32768,Large-gap,42,0.0
+garch,2,2043,N32768,Stable Large-gap,42,0.0
+garch,2,2044,N32768,Near-tie,42,0.20515873015873015
+garch,2,2044,N32768,Stable Near-tie,39,0.18952991452991452
+garch,2,2044,N32768,Small-gap,42,0.011706349206349206
+garch,2,2044,N32768,Stable Small-gap,42,0.011706349206349206
+garch,2,2044,N32768,Medium-gap,42,0.0
+garch,2,2044,N32768,Stable Medium-gap,42,0.0
+garch,2,2044,N32768,Large-gap,42,0.0
+garch,2,2044,N32768,Stable Large-gap,42,0.0
+garch,2,2045,N32768,Near-tie,42,0.2757936507936508
+garch,2,2045,N32768,Stable Near-tie,37,0.24707207207207207
+garch,2,2045,N32768,Small-gap,42,0.016865079365079364
+garch,2,2045,N32768,Stable Small-gap,42,0.016865079365079364
+garch,2,2045,N32768,Medium-gap,42,0.001388888888888889
+garch,2,2045,N32768,Stable Medium-gap,42,0.001388888888888889
+garch,2,2045,N32768,Large-gap,42,0.0
+garch,2,2045,N32768,Stable Large-gap,42,0.0
+garch,2,2046,N32768,Near-tie,42,0.26785714285714285
+garch,2,2046,N32768,Stable Near-tie,33,0.22676767676767676
+garch,2,2046,N32768,Small-gap,42,0.014682539682539682
+garch,2,2046,N32768,Stable Small-gap,42,0.014682539682539682
+garch,2,2046,N32768,Medium-gap,42,0.0001984126984126984
+garch,2,2046,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,2,2046,N32768,Large-gap,42,0.0001984126984126984
+garch,2,2046,N32768,Stable Large-gap,42,0.0001984126984126984
+garch,2,2047,N32768,Near-tie,42,0.23432539682539683
+garch,2,2047,N32768,Stable Near-tie,39,0.21816239316239316
+garch,2,2047,N32768,Small-gap,42,0.02638888888888889
+garch,2,2047,N32768,Stable Small-gap,42,0.02638888888888889
+garch,2,2047,N32768,Medium-gap,42,0.001984126984126984
+garch,2,2047,N32768,Stable Medium-gap,42,0.001984126984126984
+garch,2,2047,N32768,Large-gap,42,0.0
+garch,2,2047,N32768,Stable Large-gap,42,0.0
+garch,2,2048,N32768,Near-tie,42,0.20912698412698413
+garch,2,2048,N32768,Stable Near-tie,40,0.19729166666666667
+garch,2,2048,N32768,Small-gap,42,0.018849206349206348
+garch,2,2048,N32768,Stable Small-gap,42,0.018849206349206348
+garch,2,2048,N32768,Medium-gap,42,0.0005952380952380953
+garch,2,2048,N32768,Stable Medium-gap,42,0.0005952380952380953
+garch,2,2048,N32768,Large-gap,42,0.0
+garch,2,2048,N32768,Stable Large-gap,42,0.0
+garch,2,2049,N32768,Near-tie,42,0.22757936507936508
+garch,2,2049,N32768,Stable Near-tie,38,0.19978070175438598
+garch,2,2049,N32768,Small-gap,42,0.012301587301587301
+garch,2,2049,N32768,Stable Small-gap,42,0.012301587301587301
+garch,2,2049,N32768,Medium-gap,42,0.0007936507936507937
+garch,2,2049,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,2,2049,N32768,Large-gap,42,0.0
+garch,2,2049,N32768,Stable Large-gap,42,0.0
+garch,2,2050,N32768,Near-tie,42,0.20892857142857144
+garch,2,2050,N32768,Stable Near-tie,40,0.19958333333333333
+garch,2,2050,N32768,Small-gap,42,0.007936507936507936
+garch,2,2050,N32768,Stable Small-gap,42,0.007936507936507936
+garch,2,2050,N32768,Medium-gap,42,0.0001984126984126984
+garch,2,2050,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,2,2050,N32768,Large-gap,42,0.0
+garch,2,2050,N32768,Stable Large-gap,42,0.0
+garch,2,2051,N32768,Near-tie,42,0.2851190476190476
+garch,2,2051,N32768,Stable Near-tie,36,0.26180555555555557
+garch,2,2051,N32768,Small-gap,42,0.05277777777777778
+garch,2,2051,N32768,Stable Small-gap,42,0.05277777777777778
+garch,2,2051,N32768,Medium-gap,42,0.001984126984126984
+garch,2,2051,N32768,Stable Medium-gap,42,0.001984126984126984
+garch,2,2051,N32768,Large-gap,42,0.0
+garch,2,2051,N32768,Stable Large-gap,42,0.0
+garch,2,2052,N32768,Near-tie,42,0.2630952380952381
+garch,2,2052,N32768,Stable Near-tie,38,0.2412280701754386
+garch,2,2052,N32768,Small-gap,42,0.03373015873015873
+garch,2,2052,N32768,Stable Small-gap,42,0.03373015873015873
+garch,2,2052,N32768,Medium-gap,42,0.0007936507936507937
+garch,2,2052,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,2,2052,N32768,Large-gap,42,0.0
+garch,2,2052,N32768,Stable Large-gap,42,0.0
+garch,2,2053,N32768,Near-tie,42,0.17123015873015873
+garch,2,2053,N32768,Stable Near-tie,42,0.17123015873015873
+garch,2,2053,N32768,Small-gap,42,0.006349206349206349
+garch,2,2053,N32768,Stable Small-gap,42,0.006349206349206349
+garch,2,2053,N32768,Medium-gap,42,0.0
+garch,2,2053,N32768,Stable Medium-gap,42,0.0
+garch,2,2053,N32768,Large-gap,42,0.0
+garch,2,2053,N32768,Stable Large-gap,42,0.0
+garch,2,2054,N32768,Near-tie,42,0.21944444444444444
+garch,2,2054,N32768,Stable Near-tie,40,0.205
+garch,2,2054,N32768,Small-gap,42,0.023214285714285715
+garch,2,2054,N32768,Stable Small-gap,42,0.023214285714285715
+garch,2,2054,N32768,Medium-gap,42,0.0001984126984126984
+garch,2,2054,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,2,2054,N32768,Large-gap,42,0.0
+garch,2,2054,N32768,Stable Large-gap,42,0.0
+garch,2,2055,N32768,Near-tie,42,0.23809523809523808
+garch,2,2055,N32768,Stable Near-tie,38,0.21271929824561403
+garch,2,2055,N32768,Small-gap,42,0.023214285714285715
+garch,2,2055,N32768,Stable Small-gap,42,0.023214285714285715
+garch,2,2055,N32768,Medium-gap,42,0.0007936507936507937
+garch,2,2055,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,2,2055,N32768,Large-gap,42,0.0
+garch,2,2055,N32768,Stable Large-gap,42,0.0
+garch,4,2036,N32768,Near-tie,42,0.298015873015873
+garch,4,2036,N32768,Stable Near-tie,37,0.2810810810810811
+garch,4,2036,N32768,Small-gap,42,0.030357142857142857
+garch,4,2036,N32768,Stable Small-gap,42,0.030357142857142857
+garch,4,2036,N32768,Medium-gap,42,0.0007936507936507937
+garch,4,2036,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,4,2036,N32768,Large-gap,42,0.0
+garch,4,2036,N32768,Stable Large-gap,42,0.0
+garch,4,2037,N32768,Near-tie,42,0.1988095238095238
+garch,4,2037,N32768,Stable Near-tie,38,0.17039473684210527
+garch,4,2037,N32768,Small-gap,42,0.0015873015873015873
+garch,4,2037,N32768,Stable Small-gap,42,0.0015873015873015873
+garch,4,2037,N32768,Medium-gap,42,0.0
+garch,4,2037,N32768,Stable Medium-gap,42,0.0
+garch,4,2037,N32768,Large-gap,42,0.0
+garch,4,2037,N32768,Stable Large-gap,42,0.0
+garch,4,2038,N32768,Near-tie,42,0.23492063492063492
+garch,4,2038,N32768,Stable Near-tie,40,0.22270833333333334
+garch,4,2038,N32768,Small-gap,42,0.020833333333333332
+garch,4,2038,N32768,Stable Small-gap,42,0.020833333333333332
+garch,4,2038,N32768,Medium-gap,42,0.000992063492063492
+garch,4,2038,N32768,Stable Medium-gap,42,0.000992063492063492
+garch,4,2038,N32768,Large-gap,42,0.0
+garch,4,2038,N32768,Stable Large-gap,42,0.0
+garch,4,2039,N32768,Near-tie,42,0.2015873015873016
+garch,4,2039,N32768,Stable Near-tie,39,0.18269230769230768
+garch,4,2039,N32768,Small-gap,42,0.004563492063492064
+garch,4,2039,N32768,Stable Small-gap,42,0.004563492063492064
+garch,4,2039,N32768,Medium-gap,42,0.0
+garch,4,2039,N32768,Stable Medium-gap,42,0.0
+garch,4,2039,N32768,Large-gap,42,0.0
+garch,4,2039,N32768,Stable Large-gap,42,0.0
+garch,4,2040,N32768,Near-tie,42,0.2837301587301587
+garch,4,2040,N32768,Stable Near-tie,39,0.272008547008547
+garch,4,2040,N32768,Small-gap,42,0.05813492063492064
+garch,4,2040,N32768,Stable Small-gap,42,0.05813492063492064
+garch,4,2040,N32768,Medium-gap,42,0.0003968253968253968
+garch,4,2040,N32768,Stable Medium-gap,42,0.0003968253968253968
+garch,4,2040,N32768,Large-gap,42,0.0
+garch,4,2040,N32768,Stable Large-gap,42,0.0
+garch,4,2041,N32768,Near-tie,42,0.2833333333333333
+garch,4,2041,N32768,Stable Near-tie,39,0.2670940170940171
+garch,4,2041,N32768,Small-gap,42,0.03670634920634921
+garch,4,2041,N32768,Stable Small-gap,42,0.03670634920634921
+garch,4,2041,N32768,Medium-gap,42,0.0007936507936507937
+garch,4,2041,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,4,2041,N32768,Large-gap,42,0.0
+garch,4,2041,N32768,Stable Large-gap,42,0.0
+garch,4,2042,N32768,Near-tie,42,0.30892857142857144
+garch,4,2042,N32768,Stable Near-tie,38,0.2914473684210526
+garch,4,2042,N32768,Small-gap,42,0.04027777777777778
+garch,4,2042,N32768,Stable Small-gap,42,0.04027777777777778
+garch,4,2042,N32768,Medium-gap,42,0.0007936507936507937
+garch,4,2042,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,4,2042,N32768,Large-gap,42,0.0
+garch,4,2042,N32768,Stable Large-gap,42,0.0
+garch,4,2043,N32768,Near-tie,42,0.2986111111111111
+garch,4,2043,N32768,Stable Near-tie,40,0.28125
+garch,4,2043,N32768,Small-gap,42,0.04742063492063492
+garch,4,2043,N32768,Stable Small-gap,42,0.04742063492063492
+garch,4,2043,N32768,Medium-gap,42,0.003373015873015873
+garch,4,2043,N32768,Stable Medium-gap,42,0.003373015873015873
+garch,4,2043,N32768,Large-gap,42,0.0
+garch,4,2043,N32768,Stable Large-gap,42,0.0
+garch,4,2044,N32768,Near-tie,42,0.21646825396825398
+garch,4,2044,N32768,Stable Near-tie,38,0.18530701754385964
+garch,4,2044,N32768,Small-gap,42,0.01488095238095238
+garch,4,2044,N32768,Stable Small-gap,42,0.01488095238095238
+garch,4,2044,N32768,Medium-gap,42,0.0003968253968253968
+garch,4,2044,N32768,Stable Medium-gap,42,0.0003968253968253968
+garch,4,2044,N32768,Large-gap,42,0.0
+garch,4,2044,N32768,Stable Large-gap,42,0.0
+garch,4,2045,N32768,Near-tie,42,0.25952380952380955
+garch,4,2045,N32768,Stable Near-tie,39,0.2452991452991453
+garch,4,2045,N32768,Small-gap,42,0.047817460317460314
+garch,4,2045,N32768,Stable Small-gap,42,0.047817460317460314
+garch,4,2045,N32768,Medium-gap,42,0.002976190476190476
+garch,4,2045,N32768,Stable Medium-gap,42,0.002976190476190476
+garch,4,2045,N32768,Large-gap,42,0.0
+garch,4,2045,N32768,Stable Large-gap,42,0.0
+garch,4,2046,N32768,Near-tie,42,0.2563492063492063
+garch,4,2046,N32768,Stable Near-tie,41,0.25101626016260165
+garch,4,2046,N32768,Small-gap,42,0.01904761904761905
+garch,4,2046,N32768,Stable Small-gap,42,0.01904761904761905
+garch,4,2046,N32768,Medium-gap,42,0.0
+garch,4,2046,N32768,Stable Medium-gap,42,0.0
+garch,4,2046,N32768,Large-gap,42,0.0
+garch,4,2046,N32768,Stable Large-gap,42,0.0
+garch,4,2047,N32768,Near-tie,42,0.2630952380952381
+garch,4,2047,N32768,Stable Near-tie,34,0.21372549019607842
+garch,4,2047,N32768,Small-gap,42,0.015476190476190477
+garch,4,2047,N32768,Stable Small-gap,42,0.015476190476190477
+garch,4,2047,N32768,Medium-gap,42,0.0005952380952380953
+garch,4,2047,N32768,Stable Medium-gap,42,0.0005952380952380953
+garch,4,2047,N32768,Large-gap,42,0.0
+garch,4,2047,N32768,Stable Large-gap,42,0.0
+garch,4,2048,N32768,Near-tie,42,0.3103174603174603
+garch,4,2048,N32768,Stable Near-tie,34,0.28308823529411764
+garch,4,2048,N32768,Small-gap,42,0.04404761904761905
+garch,4,2048,N32768,Stable Small-gap,42,0.04404761904761905
+garch,4,2048,N32768,Medium-gap,42,0.0007936507936507937
+garch,4,2048,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,4,2048,N32768,Large-gap,42,0.0
+garch,4,2048,N32768,Stable Large-gap,42,0.0
+garch,4,2049,N32768,Near-tie,42,0.24444444444444444
+garch,4,2049,N32768,Stable Near-tie,39,0.23055555555555557
+garch,4,2049,N32768,Small-gap,42,0.01765873015873016
+garch,4,2049,N32768,Stable Small-gap,42,0.01765873015873016
+garch,4,2049,N32768,Medium-gap,42,0.0011904761904761906
+garch,4,2049,N32768,Stable Medium-gap,42,0.0011904761904761906
+garch,4,2049,N32768,Large-gap,42,0.0
+garch,4,2049,N32768,Stable Large-gap,42,0.0
+garch,4,2050,N32768,Near-tie,42,0.19702380952380952
+garch,4,2050,N32768,Stable Near-tie,39,0.1814102564102564
+garch,4,2050,N32768,Small-gap,42,0.01369047619047619
+garch,4,2050,N32768,Stable Small-gap,42,0.01369047619047619
+garch,4,2050,N32768,Medium-gap,42,0.0001984126984126984
+garch,4,2050,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,4,2050,N32768,Large-gap,42,0.0
+garch,4,2050,N32768,Stable Large-gap,42,0.0
+garch,4,2051,N32768,Near-tie,42,0.24761904761904763
+garch,4,2051,N32768,Stable Near-tie,36,0.21481481481481482
+garch,4,2051,N32768,Small-gap,42,0.03015873015873016
+garch,4,2051,N32768,Stable Small-gap,42,0.03015873015873016
+garch,4,2051,N32768,Medium-gap,42,0.0007936507936507937
+garch,4,2051,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,4,2051,N32768,Large-gap,42,0.0
+garch,4,2051,N32768,Stable Large-gap,42,0.0
+garch,4,2052,N32768,Near-tie,42,0.2656746031746032
+garch,4,2052,N32768,Stable Near-tie,36,0.23125
+garch,4,2052,N32768,Small-gap,42,0.035515873015873015
+garch,4,2052,N32768,Stable Small-gap,42,0.035515873015873015
+garch,4,2052,N32768,Medium-gap,42,0.0011904761904761906
+garch,4,2052,N32768,Stable Medium-gap,42,0.0011904761904761906
+garch,4,2052,N32768,Large-gap,42,0.0
+garch,4,2052,N32768,Stable Large-gap,42,0.0
+garch,4,2053,N32768,Near-tie,42,0.21825396825396826
+garch,4,2053,N32768,Stable Near-tie,40,0.20729166666666668
+garch,4,2053,N32768,Small-gap,42,0.016666666666666666
+garch,4,2053,N32768,Stable Small-gap,42,0.016666666666666666
+garch,4,2053,N32768,Medium-gap,42,0.0001984126984126984
+garch,4,2053,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,4,2053,N32768,Large-gap,42,0.0
+garch,4,2053,N32768,Stable Large-gap,42,0.0
+garch,4,2054,N32768,Near-tie,42,0.20674603174603173
+garch,4,2054,N32768,Stable Near-tie,36,0.17546296296296296
+garch,4,2054,N32768,Small-gap,42,0.01488095238095238
+garch,4,2054,N32768,Stable Small-gap,42,0.01488095238095238
+garch,4,2054,N32768,Medium-gap,42,0.0
+garch,4,2054,N32768,Stable Medium-gap,42,0.0
+garch,4,2054,N32768,Large-gap,42,0.0
+garch,4,2054,N32768,Stable Large-gap,42,0.0
+garch,4,2055,N32768,Near-tie,42,0.3196428571428571
+garch,4,2055,N32768,Stable Near-tie,35,0.27690476190476193
+garch,4,2055,N32768,Small-gap,42,0.03968253968253968
+garch,4,2055,N32768,Stable Small-gap,42,0.03968253968253968
+garch,4,2055,N32768,Medium-gap,42,0.0001984126984126984
+garch,4,2055,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,4,2055,N32768,Large-gap,42,0.0
+garch,4,2055,N32768,Stable Large-gap,42,0.0
+garch,8,2036,N32768,Near-tie,42,0.22420634920634921
+garch,8,2036,N32768,Stable Near-tie,40,0.20916666666666667
+garch,8,2036,N32768,Small-gap,42,0.01488095238095238
+garch,8,2036,N32768,Stable Small-gap,42,0.01488095238095238
+garch,8,2036,N32768,Medium-gap,42,0.0
+garch,8,2036,N32768,Stable Medium-gap,42,0.0
+garch,8,2036,N32768,Large-gap,42,0.0
+garch,8,2036,N32768,Stable Large-gap,42,0.0
+garch,8,2037,N32768,Near-tie,42,0.3005952380952381
+garch,8,2037,N32768,Stable Near-tie,37,0.2833333333333333
+garch,8,2037,N32768,Small-gap,42,0.0496031746031746
+garch,8,2037,N32768,Stable Small-gap,42,0.0496031746031746
+garch,8,2037,N32768,Medium-gap,42,0.001984126984126984
+garch,8,2037,N32768,Stable Medium-gap,42,0.001984126984126984
+garch,8,2037,N32768,Large-gap,42,0.0
+garch,8,2037,N32768,Stable Large-gap,42,0.0
+garch,8,2038,N32768,Near-tie,42,0.2994047619047619
+garch,8,2038,N32768,Stable Near-tie,39,0.2858974358974359
+garch,8,2038,N32768,Small-gap,42,0.06746031746031746
+garch,8,2038,N32768,Stable Small-gap,42,0.06746031746031746
+garch,8,2038,N32768,Medium-gap,42,0.005753968253968254
+garch,8,2038,N32768,Stable Medium-gap,42,0.005753968253968254
+garch,8,2038,N32768,Large-gap,42,0.0001984126984126984
+garch,8,2038,N32768,Stable Large-gap,42,0.0001984126984126984
+garch,8,2039,N32768,Near-tie,42,0.29464285714285715
+garch,8,2039,N32768,Stable Near-tie,38,0.27653508771929824
+garch,8,2039,N32768,Small-gap,42,0.04186507936507936
+garch,8,2039,N32768,Stable Small-gap,42,0.04186507936507936
+garch,8,2039,N32768,Medium-gap,42,0.000992063492063492
+garch,8,2039,N32768,Stable Medium-gap,42,0.000992063492063492
+garch,8,2039,N32768,Large-gap,42,0.0
+garch,8,2039,N32768,Stable Large-gap,42,0.0
+garch,8,2040,N32768,Near-tie,42,0.2511904761904762
+garch,8,2040,N32768,Stable Near-tie,37,0.21846846846846846
+garch,8,2040,N32768,Small-gap,42,0.034126984126984124
+garch,8,2040,N32768,Stable Small-gap,42,0.034126984126984124
+garch,8,2040,N32768,Medium-gap,42,0.0001984126984126984
+garch,8,2040,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,8,2040,N32768,Large-gap,42,0.0
+garch,8,2040,N32768,Stable Large-gap,42,0.0
+garch,8,2041,N32768,Near-tie,42,0.22083333333333333
+garch,8,2041,N32768,Stable Near-tie,40,0.203125
+garch,8,2041,N32768,Small-gap,42,0.01626984126984127
+garch,8,2041,N32768,Stable Small-gap,42,0.01626984126984127
+garch,8,2041,N32768,Medium-gap,42,0.0003968253968253968
+garch,8,2041,N32768,Stable Medium-gap,42,0.0003968253968253968
+garch,8,2041,N32768,Large-gap,42,0.0001984126984126984
+garch,8,2041,N32768,Stable Large-gap,42,0.0001984126984126984
+garch,8,2042,N32768,Near-tie,42,0.25575396825396823
+garch,8,2042,N32768,Stable Near-tie,39,0.227991452991453
+garch,8,2042,N32768,Small-gap,42,0.010714285714285714
+garch,8,2042,N32768,Stable Small-gap,42,0.010714285714285714
+garch,8,2042,N32768,Medium-gap,42,0.0
+garch,8,2042,N32768,Stable Medium-gap,42,0.0
+garch,8,2042,N32768,Large-gap,42,0.0
+garch,8,2042,N32768,Stable Large-gap,42,0.0
+garch,8,2043,N32768,Near-tie,42,0.26746031746031745
+garch,8,2043,N32768,Stable Near-tie,40,0.25708333333333333
+garch,8,2043,N32768,Small-gap,42,0.024603174603174603
+garch,8,2043,N32768,Stable Small-gap,42,0.024603174603174603
+garch,8,2043,N32768,Medium-gap,42,0.0001984126984126984
+garch,8,2043,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,8,2043,N32768,Large-gap,42,0.0
+garch,8,2043,N32768,Stable Large-gap,42,0.0
+garch,8,2044,N32768,Near-tie,42,0.3051587301587302
+garch,8,2044,N32768,Stable Near-tie,42,0.3051587301587302
+garch,8,2044,N32768,Small-gap,42,0.08472222222222223
+garch,8,2044,N32768,Stable Small-gap,42,0.08472222222222223
+garch,8,2044,N32768,Medium-gap,42,0.004761904761904762
+garch,8,2044,N32768,Stable Medium-gap,42,0.004761904761904762
+garch,8,2044,N32768,Large-gap,42,0.0
+garch,8,2044,N32768,Stable Large-gap,42,0.0
+garch,8,2045,N32768,Near-tie,42,0.2734126984126984
+garch,8,2045,N32768,Stable Near-tie,38,0.25109649122807015
+garch,8,2045,N32768,Small-gap,42,0.038492063492063494
+garch,8,2045,N32768,Stable Small-gap,42,0.038492063492063494
+garch,8,2045,N32768,Medium-gap,42,0.0007936507936507937
+garch,8,2045,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,8,2045,N32768,Large-gap,42,0.0
+garch,8,2045,N32768,Stable Large-gap,42,0.0
+garch,8,2046,N32768,Near-tie,42,0.20615079365079364
+garch,8,2046,N32768,Stable Near-tie,39,0.17884615384615385
+garch,8,2046,N32768,Small-gap,42,0.003373015873015873
+garch,8,2046,N32768,Stable Small-gap,42,0.003373015873015873
+garch,8,2046,N32768,Medium-gap,42,0.0
+garch,8,2046,N32768,Stable Medium-gap,42,0.0
+garch,8,2046,N32768,Large-gap,42,0.0
+garch,8,2046,N32768,Stable Large-gap,42,0.0
+garch,8,2047,N32768,Near-tie,42,0.1986111111111111
+garch,8,2047,N32768,Stable Near-tie,41,0.19308943089430894
+garch,8,2047,N32768,Small-gap,42,0.004761904761904762
+garch,8,2047,N32768,Stable Small-gap,42,0.004761904761904762
+garch,8,2047,N32768,Medium-gap,42,0.0
+garch,8,2047,N32768,Stable Medium-gap,42,0.0
+garch,8,2047,N32768,Large-gap,42,0.0
+garch,8,2047,N32768,Stable Large-gap,42,0.0
+garch,8,2048,N32768,Near-tie,42,0.2918650793650794
+garch,8,2048,N32768,Stable Near-tie,38,0.2767543859649123
+garch,8,2048,N32768,Small-gap,42,0.0503968253968254
+garch,8,2048,N32768,Stable Small-gap,42,0.0503968253968254
+garch,8,2048,N32768,Medium-gap,42,0.004166666666666667
+garch,8,2048,N32768,Stable Medium-gap,42,0.004166666666666667
+garch,8,2048,N32768,Large-gap,42,0.0
+garch,8,2048,N32768,Stable Large-gap,42,0.0
+garch,8,2049,N32768,Near-tie,42,0.235515873015873
+garch,8,2049,N32768,Stable Near-tie,39,0.21517094017094018
+garch,8,2049,N32768,Small-gap,42,0.02261904761904762
+garch,8,2049,N32768,Stable Small-gap,42,0.02261904761904762
+garch,8,2049,N32768,Medium-gap,42,0.0005952380952380953
+garch,8,2049,N32768,Stable Medium-gap,42,0.0005952380952380953
+garch,8,2049,N32768,Large-gap,42,0.0
+garch,8,2049,N32768,Stable Large-gap,42,0.0
+garch,8,2050,N32768,Near-tie,42,0.2873015873015873
+garch,8,2050,N32768,Stable Near-tie,38,0.26644736842105265
+garch,8,2050,N32768,Small-gap,42,0.01646825396825397
+garch,8,2050,N32768,Stable Small-gap,42,0.01646825396825397
+garch,8,2050,N32768,Medium-gap,42,0.0001984126984126984
+garch,8,2050,N32768,Stable Medium-gap,42,0.0001984126984126984
+garch,8,2050,N32768,Large-gap,42,0.0
+garch,8,2050,N32768,Stable Large-gap,42,0.0
+garch,8,2051,N32768,Near-tie,42,0.3738095238095238
+garch,8,2051,N32768,Stable Near-tie,37,0.3599099099099099
+garch,8,2051,N32768,Small-gap,42,0.06746031746031746
+garch,8,2051,N32768,Stable Small-gap,42,0.06746031746031746
+garch,8,2051,N32768,Medium-gap,42,0.0007936507936507937
+garch,8,2051,N32768,Stable Medium-gap,42,0.0007936507936507937
+garch,8,2051,N32768,Large-gap,42,0.0
+garch,8,2051,N32768,Stable Large-gap,42,0.0
+garch,8,2052,N32768,Near-tie,42,0.2265873015873016
+garch,8,2052,N32768,Stable Near-tie,38,0.21118421052631578
+garch,8,2052,N32768,Small-gap,42,0.024206349206349207
+garch,8,2052,N32768,Stable Small-gap,42,0.024206349206349207
+garch,8,2052,N32768,Medium-gap,42,0.0
+garch,8,2052,N32768,Stable Medium-gap,42,0.0
+garch,8,2052,N32768,Large-gap,42,0.0
+garch,8,2052,N32768,Stable Large-gap,42,0.0
+garch,8,2053,N32768,Near-tie,42,0.21408730158730158
+garch,8,2053,N32768,Stable Near-tie,39,0.20448717948717948
+garch,8,2053,N32768,Small-gap,42,0.006746031746031746
+garch,8,2053,N32768,Stable Small-gap,42,0.006746031746031746
+garch,8,2053,N32768,Medium-gap,42,0.0
+garch,8,2053,N32768,Stable Medium-gap,42,0.0
+garch,8,2053,N32768,Large-gap,42,0.0
+garch,8,2053,N32768,Stable Large-gap,42,0.0
+garch,8,2054,N32768,Near-tie,42,0.31706349206349205
+garch,8,2054,N32768,Stable Near-tie,35,0.2835714285714286
+garch,8,2054,N32768,Small-gap,42,0.04702380952380952
+garch,8,2054,N32768,Stable Small-gap,42,0.04702380952380952
+garch,8,2054,N32768,Medium-gap,42,0.003373015873015873
+garch,8,2054,N32768,Stable Medium-gap,42,0.003373015873015873
+garch,8,2054,N32768,Large-gap,42,0.0
+garch,8,2054,N32768,Stable Large-gap,42,0.0
+garch,8,2055,N32768,Near-tie,42,0.25972222222222224
+garch,8,2055,N32768,Stable Near-tie,41,0.25345528455284555
+garch,8,2055,N32768,Small-gap,42,0.006150793650793651
+garch,8,2055,N32768,Stable Small-gap,42,0.006150793650793651
+garch,8,2055,N32768,Medium-gap,42,0.0005952380952380953
+garch,8,2055,N32768,Stable Medium-gap,42,0.0005952380952380953
+garch,8,2055,N32768,Large-gap,42,0.0
+garch,8,2055,N32768,Stable Large-gap,42,0.0
+garch,16,2036,N32768,Near-tie,42,0.2392857142857143
+garch,16,2036,N32768,Stable Near-tie,39,0.2170940170940171
+garch,16,2036,N32768,Small-gap,42,0.03154761904761905
+garch,16,2036,N32768,Stable Small-gap,42,0.03154761904761905
+garch,16,2036,N32768,Medium-gap,42,0.0
+garch,16,2036,N32768,Stable Medium-gap,42,0.0
+garch,16,2036,N32768,Large-gap,42,0.0
+garch,16,2036,N32768,Stable Large-gap,42,0.0
+garch,16,2037,N32768,Near-tie,42,0.2783730158730159
+garch,16,2037,N32768,Stable Near-tie,40,0.2652083333333333
+garch,16,2037,N32768,Small-gap,42,0.04246031746031746
+garch,16,2037,N32768,Stable Small-gap,42,0.04246031746031746
+garch,16,2037,N32768,Medium-gap,42,0.0
+garch,16,2037,N32768,Stable Medium-gap,42,0.0
+garch,16,2037,N32768,Large-gap,42,0.0
+garch,16,2037,N32768,Stable Large-gap,42,0.0
+garch,16,2038,N32768,Near-tie,42,0.23154761904761906
+garch,16,2038,N32768,Stable Near-tie,36,0.18518518518518517
+garch,16,2038,N32768,Small-gap,42,0.012301587301587301
+garch,16,2038,N32768,Stable Small-gap,42,0.012301587301587301
+garch,16,2038,N32768,Medium-gap,42,0.0
+garch,16,2038,N32768,Stable Medium-gap,42,0.0
+garch,16,2038,N32768,Large-gap,42,0.0
+garch,16,2038,N32768,Stable Large-gap,42,0.0
+garch,16,2039,N32768,Near-tie,42,0.28194444444444444
+garch,16,2039,N32768,Stable Near-tie,38,0.2581140350877193
+garch,16,2039,N32768,Small-gap,42,0.051587301587301584
+garch,16,2039,N32768,Stable Small-gap,42,0.051587301587301584
+garch,16,2039,N32768,Medium-gap,42,0.003373015873015873
+garch,16,2039,N32768,Stable Medium-gap,42,0.003373015873015873
+garch,16,2039,N32768,Large-gap,42,0.0
+garch,16,2039,N32768,Stable Large-gap,42,0.0
+garch,16,2040,N32768,Near-tie,42,0.30436507936507934
+garch,16,2040,N32768,Stable Near-tie,38,0.2822368421052632
+garch,16,2040,N32768,Small-gap,42,0.07380952380952381
+garch,16,2040,N32768,Stable Small-gap,42,0.07380952380952381
+garch,16,2040,N32768,Medium-gap,42,0.002380952380952381
+garch,16,2040,N32768,Stable Medium-gap,42,0.002380952380952381
+garch,16,2040,N32768,Large-gap,42,0.0001984126984126984
+garch,16,2040,N32768,Stable Large-gap,42,0.0001984126984126984
+garch,16,2041,N32768,Near-tie,42,0.3396825396825397
+garch,16,2041,N32768,Stable Near-tie,38,0.3293859649122807
+garch,16,2041,N32768,Small-gap,42,0.06170634920634921
+garch,16,2041,N32768,Stable Small-gap,42,0.06170634920634921
+garch,16,2041,N32768,Medium-gap,42,0.004761904761904762
+garch,16,2041,N32768,Stable Medium-gap,42,0.004761904761904762
+garch,16,2041,N32768,Large-gap,42,0.0001984126984126984
+garch,16,2041,N32768,Stable Large-gap,42,0.0001984126984126984
+garch,16,2042,N32768,Near-tie,42,0.256547619047619
+garch,16,2042,N32768,Stable Near-tie,40,0.25
+garch,16,2042,N32768,Small-gap,42,0.030357142857142857
+garch,16,2042,N32768,Stable Small-gap,42,0.030357142857142857
+garch,16,2042,N32768,Medium-gap,42,0.0005952380952380953
+garch,16,2042,N32768,Stable Medium-gap,42,0.0005952380952380953
+garch,16,2042,N32768,Large-gap,42,0.0
+garch,16,2042,N32768,Stable Large-gap,42,0.0
+garch,16,2043,N32768,Near-tie,42,0.30912698412698414
+garch,16,2043,N32768,Stable Near-tie,35,0.2604761904761905
+garch,16,2043,N32768,Small-gap,42,0.05714285714285714
+garch,16,2043,N32768,Stable Small-gap,42,0.05714285714285714
+garch,16,2043,N32768,Medium-gap,42,0.001388888888888889
+garch,16,2043,N32768,Stable Medium-gap,42,0.001388888888888889
+garch,16,2043,N32768,Large-gap,42,0.0
+garch,16,2043,N32768,Stable Large-gap,42,0.0
+garch,16,2044,N32768,Near-tie,42,0.20734126984126985
+garch,16,2044,N32768,Stable Near-tie,40,0.19895833333333332
+garch,16,2044,N32768,Small-gap,42,0.01865079365079365
+garch,16,2044,N32768,Stable Small-gap,42,0.01865079365079365
+garch,16,2044,N32768,Medium-gap,42,0.0
+garch,16,2044,N32768,Stable Medium-gap,42,0.0
+garch,16,2044,N32768,Large-gap,42,0.0
+garch,16,2044,N32768,Stable Large-gap,42,0.0
+garch,16,2045,N32768,Near-tie,42,0.23035714285714284
+garch,16,2045,N32768,Stable Near-tie,41,0.22865853658536586
+garch,16,2045,N32768,Small-gap,42,0.03134920634920635
+garch,16,2045,N32768,Stable Small-gap,42,0.03134920634920635
+garch,16,2045,N32768,Medium-gap,42,0.0005952380952380953
+garch,16,2045,N32768,Stable Medium-gap,42,0.0005952380952380953
+garch,16,2045,N32768,Large-gap,42,0.0
+garch,16,2045,N32768,Stable Large-gap,42,0.0
+garch,16,2046,N32768,Near-tie,42,0.2968253968253968
+garch,16,2046,N32768,Stable Near-tie,35,0.2569047619047619
+garch,16,2046,N32768,Small-gap,42,0.05138888888888889
+garch,16,2046,N32768,Stable Small-gap,42,0.05138888888888889
+garch,16,2046,N32768,Medium-gap,42,0.0017857142857142857
+garch,16,2046,N32768,Stable Medium-gap,42,0.0017857142857142857
+garch,16,2046,N32768,Large-gap,42,0.0
+garch,16,2046,N32768,Stable Large-gap,42,0.0
+garch,16,2047,N32768,Near-tie,42,0.24444444444444444
+garch,16,2047,N32768,Stable Near-tie,38,0.22828947368421051
+garch,16,2047,N32768,Small-gap,42,0.04325396825396825
+garch,16,2047,N32768,Stable Small-gap,42,0.04325396825396825
+garch,16,2047,N32768,Medium-gap,42,0.0017857142857142857
+garch,16,2047,N32768,Stable Medium-gap,42,0.0017857142857142857
+garch,16,2047,N32768,Large-gap,42,0.0
+garch,16,2047,N32768,Stable Large-gap,42,0.0
+garch,16,2048,N32768,Near-tie,42,0.2513888888888889
+garch,16,2048,N32768,Stable Near-tie,40,0.23458333333333334
+garch,16,2048,N32768,Small-gap,42,0.025396825396825397
+garch,16,2048,N32768,Stable Small-gap,42,0.025396825396825397
+garch,16,2048,N32768,Medium-gap,42,0.0003968253968253968
+garch,16,2048,N32768,Stable Medium-gap,42,0.0003968253968253968
+garch,16,2048,N32768,Large-gap,42,0.0
+garch,16,2048,N32768,Stable Large-gap,42,0.0
+garch,16,2049,N32768,Near-tie,42,0.25496031746031744
+garch,16,2049,N32768,Stable Near-tie,40,0.24958333333333332
+garch,16,2049,N32768,Small-gap,42,0.04325396825396825
+garch,16,2049,N32768,Stable Small-gap,42,0.04325396825396825
+garch,16,2049,N32768,Medium-gap,42,0.0005952380952380953
+garch,16,2049,N32768,Stable Medium-gap,42,0.0005952380952380953
+garch,16,2049,N32768,Large-gap,42,0.0
+garch,16,2049,N32768,Stable Large-gap,42,0.0
+garch,16,2050,N32768,Near-tie,42,0.2785714285714286
+garch,16,2050,N32768,Stable Near-tie,36,0.23541666666666666
+garch,16,2050,N32768,Small-gap,42,0.033134920634920635
+garch,16,2050,N32768,Stable Small-gap,42,0.033134920634920635
+garch,16,2050,N32768,Medium-gap,42,0.001388888888888889
+garch,16,2050,N32768,Stable Medium-gap,42,0.001388888888888889
+garch,16,2050,N32768,Large-gap,42,0.0
+garch,16,2050,N32768,Stable Large-gap,42,0.0
+garch,16,2051,N32768,Near-tie,42,0.24722222222222223
+garch,16,2051,N32768,Stable Near-tie,39,0.23076923076923078
+garch,16,2051,N32768,Small-gap,42,0.02996031746031746
+garch,16,2051,N32768,Stable Small-gap,42,0.02996031746031746
+garch,16,2051,N32768,Medium-gap,42,0.0
+garch,16,2051,N32768,Stable Medium-gap,42,0.0
+garch,16,2051,N32768,Large-gap,42,0.0
+garch,16,2051,N32768,Stable Large-gap,42,0.0
+garch,16,2052,N32768,Near-tie,42,0.20218253968253969
+garch,16,2052,N32768,Stable Near-tie,39,0.18354700854700853
+garch,16,2052,N32768,Small-gap,42,0.01011904761904762
+garch,16,2052,N32768,Stable Small-gap,42,0.01011904761904762
+garch,16,2052,N32768,Medium-gap,42,0.0003968253968253968
+garch,16,2052,N32768,Stable Medium-gap,42,0.0003968253968253968
+garch,16,2052,N32768,Large-gap,42,0.0
+garch,16,2052,N32768,Stable Large-gap,42,0.0
+garch,16,2053,N32768,Near-tie,42,0.2152777777777778
+garch,16,2053,N32768,Stable Near-tie,35,0.18285714285714286
+garch,16,2053,N32768,Small-gap,42,0.02638888888888889
+garch,16,2053,N32768,Stable Small-gap,42,0.02638888888888889
+garch,16,2053,N32768,Medium-gap,42,0.0
+garch,16,2053,N32768,Stable Medium-gap,42,0.0
+garch,16,2053,N32768,Large-gap,42,0.0
+garch,16,2053,N32768,Stable Large-gap,42,0.0
+garch,16,2054,N32768,Near-tie,42,0.3103174603174603
+garch,16,2054,N32768,Stable Near-tie,39,0.2965811965811966
+garch,16,2054,N32768,Small-gap,42,0.02996031746031746
+garch,16,2054,N32768,Stable Small-gap,42,0.02996031746031746
+garch,16,2054,N32768,Medium-gap,42,0.0005952380952380953
+garch,16,2054,N32768,Stable Medium-gap,42,0.0005952380952380953
+garch,16,2054,N32768,Large-gap,42,0.0
+garch,16,2054,N32768,Stable Large-gap,42,0.0
+garch,16,2055,N32768,Near-tie,42,0.34246031746031746
+garch,16,2055,N32768,Stable Near-tie,33,0.3285353535353535
+garch,16,2055,N32768,Small-gap,42,0.11785714285714285
+garch,16,2055,N32768,Stable Small-gap,42,0.11785714285714285
+garch,16,2055,N32768,Medium-gap,42,0.01011904761904762
+garch,16,2055,N32768,Stable Medium-gap,42,0.01011904761904762
+garch,16,2055,N32768,Large-gap,42,0.0001984126984126984
+garch,16,2055,N32768,Stable Large-gap,42,0.0001984126984126984
+rs_var,2,2036,N32768,Near-tie,42,0.20277777777777778
+rs_var,2,2036,N32768,Stable Near-tie,39,0.18098290598290598
+rs_var,2,2036,N32768,Small-gap,42,0.006944444444444444
+rs_var,2,2036,N32768,Stable Small-gap,42,0.006944444444444444
+rs_var,2,2036,N32768,Medium-gap,42,0.0
+rs_var,2,2036,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2036,N32768,Large-gap,42,0.0
+rs_var,2,2036,N32768,Stable Large-gap,42,0.0
+rs_var,2,2037,N32768,Near-tie,42,0.19166666666666668
+rs_var,2,2037,N32768,Stable Near-tie,40,0.17916666666666667
+rs_var,2,2037,N32768,Small-gap,42,0.015873015873015872
+rs_var,2,2037,N32768,Stable Small-gap,42,0.015873015873015872
+rs_var,2,2037,N32768,Medium-gap,42,0.0
+rs_var,2,2037,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2037,N32768,Large-gap,42,0.0
+rs_var,2,2037,N32768,Stable Large-gap,42,0.0
+rs_var,2,2038,N32768,Near-tie,42,0.2521825396825397
+rs_var,2,2038,N32768,Stable Near-tie,38,0.2243421052631579
+rs_var,2,2038,N32768,Small-gap,42,0.027777777777777776
+rs_var,2,2038,N32768,Stable Small-gap,42,0.027777777777777776
+rs_var,2,2038,N32768,Medium-gap,42,0.0001984126984126984
+rs_var,2,2038,N32768,Stable Medium-gap,42,0.0001984126984126984
+rs_var,2,2038,N32768,Large-gap,42,0.0
+rs_var,2,2038,N32768,Stable Large-gap,42,0.0
+rs_var,2,2039,N32768,Near-tie,42,0.28015873015873016
+rs_var,2,2039,N32768,Stable Near-tie,38,0.26710526315789473
+rs_var,2,2039,N32768,Small-gap,42,0.040674603174603176
+rs_var,2,2039,N32768,Stable Small-gap,42,0.040674603174603176
+rs_var,2,2039,N32768,Medium-gap,42,0.004761904761904762
+rs_var,2,2039,N32768,Stable Medium-gap,42,0.004761904761904762
+rs_var,2,2039,N32768,Large-gap,42,0.0
+rs_var,2,2039,N32768,Stable Large-gap,42,0.0
+rs_var,2,2040,N32768,Near-tie,42,0.11964285714285715
+rs_var,2,2040,N32768,Stable Near-tie,41,0.10934959349593495
+rs_var,2,2040,N32768,Small-gap,42,0.0001984126984126984
+rs_var,2,2040,N32768,Stable Small-gap,42,0.0001984126984126984
+rs_var,2,2040,N32768,Medium-gap,42,0.0
+rs_var,2,2040,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2040,N32768,Large-gap,42,0.0
+rs_var,2,2040,N32768,Stable Large-gap,42,0.0
+rs_var,2,2041,N32768,Near-tie,42,0.25972222222222224
+rs_var,2,2041,N32768,Stable Near-tie,38,0.24078947368421053
+rs_var,2,2041,N32768,Small-gap,42,0.023214285714285715
+rs_var,2,2041,N32768,Stable Small-gap,42,0.023214285714285715
+rs_var,2,2041,N32768,Medium-gap,42,0.0017857142857142857
+rs_var,2,2041,N32768,Stable Medium-gap,42,0.0017857142857142857
+rs_var,2,2041,N32768,Large-gap,42,0.0
+rs_var,2,2041,N32768,Stable Large-gap,42,0.0
+rs_var,2,2042,N32768,Near-tie,42,0.3823412698412698
+rs_var,2,2042,N32768,Stable Near-tie,34,0.3495098039215686
+rs_var,2,2042,N32768,Small-gap,42,0.13472222222222222
+rs_var,2,2042,N32768,Stable Small-gap,42,0.13472222222222222
+rs_var,2,2042,N32768,Medium-gap,42,0.01626984126984127
+rs_var,2,2042,N32768,Stable Medium-gap,42,0.01626984126984127
+rs_var,2,2042,N32768,Large-gap,42,0.0
+rs_var,2,2042,N32768,Stable Large-gap,42,0.0
+rs_var,2,2043,N32768,Near-tie,42,0.2257936507936508
+rs_var,2,2043,N32768,Stable Near-tie,41,0.21788617886178863
+rs_var,2,2043,N32768,Small-gap,42,0.005357142857142857
+rs_var,2,2043,N32768,Stable Small-gap,42,0.005357142857142857
+rs_var,2,2043,N32768,Medium-gap,42,0.0
+rs_var,2,2043,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2043,N32768,Large-gap,42,0.0
+rs_var,2,2043,N32768,Stable Large-gap,42,0.0
+rs_var,2,2044,N32768,Near-tie,42,0.19603174603174603
+rs_var,2,2044,N32768,Stable Near-tie,39,0.17777777777777778
+rs_var,2,2044,N32768,Small-gap,42,0.013095238095238096
+rs_var,2,2044,N32768,Stable Small-gap,42,0.013095238095238096
+rs_var,2,2044,N32768,Medium-gap,42,0.0
+rs_var,2,2044,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2044,N32768,Large-gap,42,0.0
+rs_var,2,2044,N32768,Stable Large-gap,42,0.0
+rs_var,2,2045,N32768,Near-tie,42,0.24484126984126983
+rs_var,2,2045,N32768,Stable Near-tie,38,0.22083333333333333
+rs_var,2,2045,N32768,Small-gap,42,0.019246031746031747
+rs_var,2,2045,N32768,Stable Small-gap,42,0.019246031746031747
+rs_var,2,2045,N32768,Medium-gap,42,0.000992063492063492
+rs_var,2,2045,N32768,Stable Medium-gap,42,0.000992063492063492
+rs_var,2,2045,N32768,Large-gap,42,0.0
+rs_var,2,2045,N32768,Stable Large-gap,42,0.0
+rs_var,2,2046,N32768,Near-tie,42,0.1632936507936508
+rs_var,2,2046,N32768,Stable Near-tie,42,0.1632936507936508
+rs_var,2,2046,N32768,Small-gap,42,0.0035714285714285713
+rs_var,2,2046,N32768,Stable Small-gap,42,0.0035714285714285713
+rs_var,2,2046,N32768,Medium-gap,42,0.0
+rs_var,2,2046,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2046,N32768,Large-gap,42,0.0
+rs_var,2,2046,N32768,Stable Large-gap,42,0.0
+rs_var,2,2047,N32768,Near-tie,42,0.28035714285714286
+rs_var,2,2047,N32768,Stable Near-tie,40,0.27125
+rs_var,2,2047,N32768,Small-gap,42,0.03293650793650794
+rs_var,2,2047,N32768,Stable Small-gap,42,0.03293650793650794
+rs_var,2,2047,N32768,Medium-gap,42,0.0
+rs_var,2,2047,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2047,N32768,Large-gap,42,0.0
+rs_var,2,2047,N32768,Stable Large-gap,42,0.0
+rs_var,2,2048,N32768,Near-tie,42,0.20317460317460317
+rs_var,2,2048,N32768,Stable Near-tie,39,0.18333333333333332
+rs_var,2,2048,N32768,Small-gap,42,0.00376984126984127
+rs_var,2,2048,N32768,Stable Small-gap,42,0.00376984126984127
+rs_var,2,2048,N32768,Medium-gap,42,0.0
+rs_var,2,2048,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2048,N32768,Large-gap,42,0.0
+rs_var,2,2048,N32768,Stable Large-gap,42,0.0
+rs_var,2,2049,N32768,Near-tie,42,0.22123015873015872
+rs_var,2,2049,N32768,Stable Near-tie,38,0.20657894736842106
+rs_var,2,2049,N32768,Small-gap,42,0.021031746031746033
+rs_var,2,2049,N32768,Stable Small-gap,42,0.021031746031746033
+rs_var,2,2049,N32768,Medium-gap,42,0.0005952380952380953
+rs_var,2,2049,N32768,Stable Medium-gap,42,0.0005952380952380953
+rs_var,2,2049,N32768,Large-gap,42,0.0
+rs_var,2,2049,N32768,Stable Large-gap,42,0.0
+rs_var,2,2050,N32768,Near-tie,42,0.2371031746031746
+rs_var,2,2050,N32768,Stable Near-tie,37,0.21463963963963964
+rs_var,2,2050,N32768,Small-gap,42,0.04107142857142857
+rs_var,2,2050,N32768,Stable Small-gap,42,0.04107142857142857
+rs_var,2,2050,N32768,Medium-gap,42,0.0007936507936507937
+rs_var,2,2050,N32768,Stable Medium-gap,42,0.0007936507936507937
+rs_var,2,2050,N32768,Large-gap,42,0.0
+rs_var,2,2050,N32768,Stable Large-gap,42,0.0
+rs_var,2,2051,N32768,Near-tie,42,0.18591269841269842
+rs_var,2,2051,N32768,Stable Near-tie,40,0.17125
+rs_var,2,2051,N32768,Small-gap,42,0.004761904761904762
+rs_var,2,2051,N32768,Stable Small-gap,42,0.004761904761904762
+rs_var,2,2051,N32768,Medium-gap,42,0.0
+rs_var,2,2051,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2051,N32768,Large-gap,42,0.0
+rs_var,2,2051,N32768,Stable Large-gap,42,0.0
+rs_var,2,2052,N32768,Near-tie,42,0.22678571428571428
+rs_var,2,2052,N32768,Stable Near-tie,41,0.22113821138211381
+rs_var,2,2052,N32768,Small-gap,42,0.009325396825396825
+rs_var,2,2052,N32768,Stable Small-gap,42,0.009325396825396825
+rs_var,2,2052,N32768,Medium-gap,42,0.0
+rs_var,2,2052,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2052,N32768,Large-gap,42,0.0
+rs_var,2,2052,N32768,Stable Large-gap,42,0.0
+rs_var,2,2053,N32768,Near-tie,42,0.21666666666666667
+rs_var,2,2053,N32768,Stable Near-tie,40,0.20583333333333334
+rs_var,2,2053,N32768,Small-gap,42,0.030555555555555555
+rs_var,2,2053,N32768,Stable Small-gap,42,0.030555555555555555
+rs_var,2,2053,N32768,Medium-gap,42,0.0007936507936507937
+rs_var,2,2053,N32768,Stable Medium-gap,42,0.0007936507936507937
+rs_var,2,2053,N32768,Large-gap,42,0.0
+rs_var,2,2053,N32768,Stable Large-gap,42,0.0
+rs_var,2,2054,N32768,Near-tie,42,0.18531746031746033
+rs_var,2,2054,N32768,Stable Near-tie,40,0.176875
+rs_var,2,2054,N32768,Small-gap,42,0.006150793650793651
+rs_var,2,2054,N32768,Stable Small-gap,42,0.006150793650793651
+rs_var,2,2054,N32768,Medium-gap,42,0.0
+rs_var,2,2054,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2054,N32768,Large-gap,42,0.0
+rs_var,2,2054,N32768,Stable Large-gap,42,0.0
+rs_var,2,2055,N32768,Near-tie,42,0.19246031746031747
+rs_var,2,2055,N32768,Stable Near-tie,39,0.17564102564102563
+rs_var,2,2055,N32768,Small-gap,42,0.002976190476190476
+rs_var,2,2055,N32768,Stable Small-gap,42,0.002976190476190476
+rs_var,2,2055,N32768,Medium-gap,42,0.0
+rs_var,2,2055,N32768,Stable Medium-gap,42,0.0
+rs_var,2,2055,N32768,Large-gap,42,0.0
+rs_var,2,2055,N32768,Stable Large-gap,42,0.0
+rs_var,4,2036,N32768,Near-tie,42,0.28174603174603174
+rs_var,4,2036,N32768,Stable Near-tie,37,0.26328828828828826
+rs_var,4,2036,N32768,Small-gap,42,0.023214285714285715
+rs_var,4,2036,N32768,Stable Small-gap,42,0.023214285714285715
+rs_var,4,2036,N32768,Medium-gap,42,0.0005952380952380953
+rs_var,4,2036,N32768,Stable Medium-gap,42,0.0005952380952380953
+rs_var,4,2036,N32768,Large-gap,42,0.0
+rs_var,4,2036,N32768,Stable Large-gap,42,0.0
+rs_var,4,2037,N32768,Near-tie,42,0.21924603174603174
+rs_var,4,2037,N32768,Stable Near-tie,36,0.1752314814814815
+rs_var,4,2037,N32768,Small-gap,42,0.002380952380952381
+rs_var,4,2037,N32768,Stable Small-gap,42,0.002380952380952381
+rs_var,4,2037,N32768,Medium-gap,42,0.0
+rs_var,4,2037,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2037,N32768,Large-gap,42,0.0
+rs_var,4,2037,N32768,Stable Large-gap,42,0.0
+rs_var,4,2038,N32768,Near-tie,42,0.2392857142857143
+rs_var,4,2038,N32768,Stable Near-tie,40,0.22645833333333334
+rs_var,4,2038,N32768,Small-gap,42,0.024404761904761905
+rs_var,4,2038,N32768,Stable Small-gap,42,0.024404761904761905
+rs_var,4,2038,N32768,Medium-gap,42,0.001984126984126984
+rs_var,4,2038,N32768,Stable Medium-gap,42,0.001984126984126984
+rs_var,4,2038,N32768,Large-gap,42,0.0
+rs_var,4,2038,N32768,Stable Large-gap,42,0.0
+rs_var,4,2039,N32768,Near-tie,42,0.2611111111111111
+rs_var,4,2039,N32768,Stable Near-tie,38,0.23596491228070177
+rs_var,4,2039,N32768,Small-gap,42,0.021626984126984126
+rs_var,4,2039,N32768,Stable Small-gap,42,0.021626984126984126
+rs_var,4,2039,N32768,Medium-gap,42,0.0
+rs_var,4,2039,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2039,N32768,Large-gap,42,0.0
+rs_var,4,2039,N32768,Stable Large-gap,42,0.0
+rs_var,4,2040,N32768,Near-tie,42,0.22142857142857142
+rs_var,4,2040,N32768,Stable Near-tie,39,0.20384615384615384
+rs_var,4,2040,N32768,Small-gap,42,0.03373015873015873
+rs_var,4,2040,N32768,Stable Small-gap,42,0.03373015873015873
+rs_var,4,2040,N32768,Medium-gap,42,0.0035714285714285713
+rs_var,4,2040,N32768,Stable Medium-gap,42,0.0035714285714285713
+rs_var,4,2040,N32768,Large-gap,42,0.0
+rs_var,4,2040,N32768,Stable Large-gap,42,0.0
+rs_var,4,2041,N32768,Near-tie,42,0.27976190476190477
+rs_var,4,2041,N32768,Stable Near-tie,40,0.27020833333333333
+rs_var,4,2041,N32768,Small-gap,42,0.024206349206349207
+rs_var,4,2041,N32768,Stable Small-gap,42,0.024206349206349207
+rs_var,4,2041,N32768,Medium-gap,42,0.0
+rs_var,4,2041,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2041,N32768,Large-gap,42,0.0
+rs_var,4,2041,N32768,Stable Large-gap,42,0.0
+rs_var,4,2042,N32768,Near-tie,42,0.2257936507936508
+rs_var,4,2042,N32768,Stable Near-tie,37,0.19369369369369369
+rs_var,4,2042,N32768,Small-gap,42,0.015674603174603174
+rs_var,4,2042,N32768,Stable Small-gap,42,0.015674603174603174
+rs_var,4,2042,N32768,Medium-gap,42,0.0
+rs_var,4,2042,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2042,N32768,Large-gap,42,0.0
+rs_var,4,2042,N32768,Stable Large-gap,42,0.0
+rs_var,4,2043,N32768,Near-tie,42,0.22738095238095238
+rs_var,4,2043,N32768,Stable Near-tie,41,0.22276422764227644
+rs_var,4,2043,N32768,Small-gap,42,0.019444444444444445
+rs_var,4,2043,N32768,Stable Small-gap,42,0.019444444444444445
+rs_var,4,2043,N32768,Medium-gap,42,0.0003968253968253968
+rs_var,4,2043,N32768,Stable Medium-gap,42,0.0003968253968253968
+rs_var,4,2043,N32768,Large-gap,42,0.0
+rs_var,4,2043,N32768,Stable Large-gap,42,0.0
+rs_var,4,2044,N32768,Near-tie,42,0.21726190476190477
+rs_var,4,2044,N32768,Stable Near-tie,39,0.1938034188034188
+rs_var,4,2044,N32768,Small-gap,42,0.005555555555555556
+rs_var,4,2044,N32768,Stable Small-gap,42,0.005555555555555556
+rs_var,4,2044,N32768,Medium-gap,42,0.0001984126984126984
+rs_var,4,2044,N32768,Stable Medium-gap,42,0.0001984126984126984
+rs_var,4,2044,N32768,Large-gap,42,0.0
+rs_var,4,2044,N32768,Stable Large-gap,42,0.0
+rs_var,4,2045,N32768,Near-tie,42,0.23333333333333334
+rs_var,4,2045,N32768,Stable Near-tie,40,0.22104166666666666
+rs_var,4,2045,N32768,Small-gap,42,0.00496031746031746
+rs_var,4,2045,N32768,Stable Small-gap,42,0.00496031746031746
+rs_var,4,2045,N32768,Medium-gap,42,0.0
+rs_var,4,2045,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2045,N32768,Large-gap,42,0.0
+rs_var,4,2045,N32768,Stable Large-gap,42,0.0
+rs_var,4,2046,N32768,Near-tie,42,0.23313492063492064
+rs_var,4,2046,N32768,Stable Near-tie,36,0.19652777777777777
+rs_var,4,2046,N32768,Small-gap,42,0.01607142857142857
+rs_var,4,2046,N32768,Stable Small-gap,42,0.01607142857142857
+rs_var,4,2046,N32768,Medium-gap,42,0.0001984126984126984
+rs_var,4,2046,N32768,Stable Medium-gap,42,0.0001984126984126984
+rs_var,4,2046,N32768,Large-gap,42,0.0
+rs_var,4,2046,N32768,Stable Large-gap,42,0.0
+rs_var,4,2047,N32768,Near-tie,42,0.14821428571428572
+rs_var,4,2047,N32768,Stable Near-tie,39,0.12991452991452992
+rs_var,4,2047,N32768,Small-gap,42,0.000992063492063492
+rs_var,4,2047,N32768,Stable Small-gap,42,0.000992063492063492
+rs_var,4,2047,N32768,Medium-gap,42,0.0
+rs_var,4,2047,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2047,N32768,Large-gap,42,0.0
+rs_var,4,2047,N32768,Stable Large-gap,42,0.0
+rs_var,4,2048,N32768,Near-tie,42,0.2753968253968254
+rs_var,4,2048,N32768,Stable Near-tie,38,0.25526315789473686
+rs_var,4,2048,N32768,Small-gap,42,0.02976190476190476
+rs_var,4,2048,N32768,Stable Small-gap,42,0.02976190476190476
+rs_var,4,2048,N32768,Medium-gap,42,0.0
+rs_var,4,2048,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2048,N32768,Large-gap,42,0.0
+rs_var,4,2048,N32768,Stable Large-gap,42,0.0
+rs_var,4,2049,N32768,Near-tie,42,0.22797619047619047
+rs_var,4,2049,N32768,Stable Near-tie,40,0.218125
+rs_var,4,2049,N32768,Small-gap,42,0.04246031746031746
+rs_var,4,2049,N32768,Stable Small-gap,42,0.04246031746031746
+rs_var,4,2049,N32768,Medium-gap,42,0.0005952380952380953
+rs_var,4,2049,N32768,Stable Medium-gap,42,0.0005952380952380953
+rs_var,4,2049,N32768,Large-gap,42,0.0
+rs_var,4,2049,N32768,Stable Large-gap,42,0.0
+rs_var,4,2050,N32768,Near-tie,42,0.1986111111111111
+rs_var,4,2050,N32768,Stable Near-tie,39,0.17329059829059829
+rs_var,4,2050,N32768,Small-gap,42,0.008134920634920636
+rs_var,4,2050,N32768,Stable Small-gap,42,0.008134920634920636
+rs_var,4,2050,N32768,Medium-gap,42,0.0001984126984126984
+rs_var,4,2050,N32768,Stable Medium-gap,42,0.0001984126984126984
+rs_var,4,2050,N32768,Large-gap,42,0.0
+rs_var,4,2050,N32768,Stable Large-gap,42,0.0
+rs_var,4,2051,N32768,Near-tie,42,0.22996031746031745
+rs_var,4,2051,N32768,Stable Near-tie,41,0.22764227642276422
+rs_var,4,2051,N32768,Small-gap,42,0.013293650793650793
+rs_var,4,2051,N32768,Stable Small-gap,42,0.013293650793650793
+rs_var,4,2051,N32768,Medium-gap,42,0.0
+rs_var,4,2051,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2051,N32768,Large-gap,42,0.0
+rs_var,4,2051,N32768,Stable Large-gap,42,0.0
+rs_var,4,2052,N32768,Near-tie,42,0.20496031746031745
+rs_var,4,2052,N32768,Stable Near-tie,37,0.17184684684684684
+rs_var,4,2052,N32768,Small-gap,42,0.008928571428571428
+rs_var,4,2052,N32768,Stable Small-gap,42,0.008928571428571428
+rs_var,4,2052,N32768,Medium-gap,42,0.0
+rs_var,4,2052,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2052,N32768,Large-gap,42,0.0
+rs_var,4,2052,N32768,Stable Large-gap,42,0.0
+rs_var,4,2053,N32768,Near-tie,42,0.19384920634920635
+rs_var,4,2053,N32768,Stable Near-tie,41,0.18963414634146342
+rs_var,4,2053,N32768,Small-gap,42,0.013293650793650793
+rs_var,4,2053,N32768,Stable Small-gap,42,0.013293650793650793
+rs_var,4,2053,N32768,Medium-gap,42,0.0
+rs_var,4,2053,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2053,N32768,Large-gap,42,0.0
+rs_var,4,2053,N32768,Stable Large-gap,42,0.0
+rs_var,4,2054,N32768,Near-tie,42,0.19007936507936507
+rs_var,4,2054,N32768,Stable Near-tie,38,0.16228070175438597
+rs_var,4,2054,N32768,Small-gap,42,0.003373015873015873
+rs_var,4,2054,N32768,Stable Small-gap,42,0.003373015873015873
+rs_var,4,2054,N32768,Medium-gap,42,0.0
+rs_var,4,2054,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2054,N32768,Large-gap,42,0.0
+rs_var,4,2054,N32768,Stable Large-gap,42,0.0
+rs_var,4,2055,N32768,Near-tie,42,0.26924603174603173
+rs_var,4,2055,N32768,Stable Near-tie,36,0.24282407407407408
+rs_var,4,2055,N32768,Small-gap,42,0.010515873015873017
+rs_var,4,2055,N32768,Stable Small-gap,42,0.010515873015873017
+rs_var,4,2055,N32768,Medium-gap,42,0.0
+rs_var,4,2055,N32768,Stable Medium-gap,42,0.0
+rs_var,4,2055,N32768,Large-gap,42,0.0
+rs_var,4,2055,N32768,Stable Large-gap,42,0.0
+rs_var,8,2036,N32768,Near-tie,42,0.2251984126984127
+rs_var,8,2036,N32768,Stable Near-tie,39,0.21517094017094018
+rs_var,8,2036,N32768,Small-gap,42,0.010515873015873017
+rs_var,8,2036,N32768,Stable Small-gap,42,0.010515873015873017
+rs_var,8,2036,N32768,Medium-gap,42,0.0
+rs_var,8,2036,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2036,N32768,Large-gap,42,0.0
+rs_var,8,2036,N32768,Stable Large-gap,42,0.0
+rs_var,8,2037,N32768,Near-tie,42,0.2613095238095238
+rs_var,8,2037,N32768,Stable Near-tie,36,0.2363425925925926
+rs_var,8,2037,N32768,Small-gap,42,0.012698412698412698
+rs_var,8,2037,N32768,Stable Small-gap,42,0.012698412698412698
+rs_var,8,2037,N32768,Medium-gap,42,0.0
+rs_var,8,2037,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2037,N32768,Large-gap,42,0.0
+rs_var,8,2037,N32768,Stable Large-gap,42,0.0
+rs_var,8,2038,N32768,Near-tie,42,0.20595238095238094
+rs_var,8,2038,N32768,Stable Near-tie,40,0.195625
+rs_var,8,2038,N32768,Small-gap,42,0.005158730158730159
+rs_var,8,2038,N32768,Stable Small-gap,42,0.005158730158730159
+rs_var,8,2038,N32768,Medium-gap,42,0.0
+rs_var,8,2038,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2038,N32768,Large-gap,42,0.0
+rs_var,8,2038,N32768,Stable Large-gap,42,0.0
+rs_var,8,2039,N32768,Near-tie,42,0.21805555555555556
+rs_var,8,2039,N32768,Stable Near-tie,39,0.19615384615384615
+rs_var,8,2039,N32768,Small-gap,42,0.008531746031746031
+rs_var,8,2039,N32768,Stable Small-gap,42,0.008531746031746031
+rs_var,8,2039,N32768,Medium-gap,42,0.0
+rs_var,8,2039,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2039,N32768,Large-gap,42,0.0
+rs_var,8,2039,N32768,Stable Large-gap,42,0.0
+rs_var,8,2040,N32768,Near-tie,42,0.2109126984126984
+rs_var,8,2040,N32768,Stable Near-tie,40,0.19791666666666666
+rs_var,8,2040,N32768,Small-gap,42,0.020634920634920634
+rs_var,8,2040,N32768,Stable Small-gap,42,0.020634920634920634
+rs_var,8,2040,N32768,Medium-gap,42,0.0
+rs_var,8,2040,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2040,N32768,Large-gap,42,0.0
+rs_var,8,2040,N32768,Stable Large-gap,42,0.0
+rs_var,8,2041,N32768,Near-tie,42,0.19940476190476192
+rs_var,8,2041,N32768,Stable Near-tie,39,0.1844017094017094
+rs_var,8,2041,N32768,Small-gap,42,0.018055555555555554
+rs_var,8,2041,N32768,Stable Small-gap,42,0.018055555555555554
+rs_var,8,2041,N32768,Medium-gap,42,0.0
+rs_var,8,2041,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2041,N32768,Large-gap,42,0.0
+rs_var,8,2041,N32768,Stable Large-gap,42,0.0
+rs_var,8,2042,N32768,Near-tie,42,0.18948412698412698
+rs_var,8,2042,N32768,Stable Near-tie,42,0.18948412698412698
+rs_var,8,2042,N32768,Small-gap,42,0.003968253968253968
+rs_var,8,2042,N32768,Stable Small-gap,42,0.003968253968253968
+rs_var,8,2042,N32768,Medium-gap,42,0.0
+rs_var,8,2042,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2042,N32768,Large-gap,42,0.0
+rs_var,8,2042,N32768,Stable Large-gap,42,0.0
+rs_var,8,2043,N32768,Near-tie,42,0.1976190476190476
+rs_var,8,2043,N32768,Stable Near-tie,39,0.17884615384615385
+rs_var,8,2043,N32768,Small-gap,42,0.013293650793650793
+rs_var,8,2043,N32768,Stable Small-gap,42,0.013293650793650793
+rs_var,8,2043,N32768,Medium-gap,42,0.0005952380952380953
+rs_var,8,2043,N32768,Stable Medium-gap,42,0.0005952380952380953
+rs_var,8,2043,N32768,Large-gap,42,0.0
+rs_var,8,2043,N32768,Stable Large-gap,42,0.0
+rs_var,8,2044,N32768,Near-tie,42,0.2222222222222222
+rs_var,8,2044,N32768,Stable Near-tie,39,0.2111111111111111
+rs_var,8,2044,N32768,Small-gap,42,0.014484126984126985
+rs_var,8,2044,N32768,Stable Small-gap,42,0.014484126984126985
+rs_var,8,2044,N32768,Medium-gap,42,0.0005952380952380953
+rs_var,8,2044,N32768,Stable Medium-gap,42,0.0005952380952380953
+rs_var,8,2044,N32768,Large-gap,42,0.0
+rs_var,8,2044,N32768,Stable Large-gap,42,0.0
+rs_var,8,2045,N32768,Near-tie,42,0.20337301587301587
+rs_var,8,2045,N32768,Stable Near-tie,41,0.19654471544715446
+rs_var,8,2045,N32768,Small-gap,42,0.0005952380952380953
+rs_var,8,2045,N32768,Stable Small-gap,42,0.0005952380952380953
+rs_var,8,2045,N32768,Medium-gap,42,0.0
+rs_var,8,2045,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2045,N32768,Large-gap,42,0.0
+rs_var,8,2045,N32768,Stable Large-gap,42,0.0
+rs_var,8,2046,N32768,Near-tie,42,0.22103174603174602
+rs_var,8,2046,N32768,Stable Near-tie,40,0.20729166666666668
+rs_var,8,2046,N32768,Small-gap,42,0.01507936507936508
+rs_var,8,2046,N32768,Stable Small-gap,42,0.01507936507936508
+rs_var,8,2046,N32768,Medium-gap,42,0.0
+rs_var,8,2046,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2046,N32768,Large-gap,42,0.0
+rs_var,8,2046,N32768,Stable Large-gap,42,0.0
+rs_var,8,2047,N32768,Near-tie,42,0.16111111111111112
+rs_var,8,2047,N32768,Stable Near-tie,39,0.13418803418803418
+rs_var,8,2047,N32768,Small-gap,42,0.0035714285714285713
+rs_var,8,2047,N32768,Stable Small-gap,42,0.0035714285714285713
+rs_var,8,2047,N32768,Medium-gap,42,0.0
+rs_var,8,2047,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2047,N32768,Large-gap,42,0.0
+rs_var,8,2047,N32768,Stable Large-gap,42,0.0
+rs_var,8,2048,N32768,Near-tie,42,0.17797619047619048
+rs_var,8,2048,N32768,Stable Near-tie,42,0.17797619047619048
+rs_var,8,2048,N32768,Small-gap,42,0.003373015873015873
+rs_var,8,2048,N32768,Stable Small-gap,42,0.003373015873015873
+rs_var,8,2048,N32768,Medium-gap,42,0.0
+rs_var,8,2048,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2048,N32768,Large-gap,42,0.0
+rs_var,8,2048,N32768,Stable Large-gap,42,0.0
+rs_var,8,2049,N32768,Near-tie,42,0.2388888888888889
+rs_var,8,2049,N32768,Stable Near-tie,39,0.21923076923076923
+rs_var,8,2049,N32768,Small-gap,42,0.011706349206349206
+rs_var,8,2049,N32768,Stable Small-gap,42,0.011706349206349206
+rs_var,8,2049,N32768,Medium-gap,42,0.0
+rs_var,8,2049,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2049,N32768,Large-gap,42,0.0
+rs_var,8,2049,N32768,Stable Large-gap,42,0.0
+rs_var,8,2050,N32768,Near-tie,42,0.14305555555555555
+rs_var,8,2050,N32768,Stable Near-tie,38,0.10833333333333334
+rs_var,8,2050,N32768,Small-gap,42,0.0017857142857142857
+rs_var,8,2050,N32768,Stable Small-gap,42,0.0017857142857142857
+rs_var,8,2050,N32768,Medium-gap,42,0.0
+rs_var,8,2050,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2050,N32768,Large-gap,42,0.0
+rs_var,8,2050,N32768,Stable Large-gap,42,0.0
+rs_var,8,2051,N32768,Near-tie,42,0.22797619047619047
+rs_var,8,2051,N32768,Stable Near-tie,37,0.19887387387387387
+rs_var,8,2051,N32768,Small-gap,42,0.000992063492063492
+rs_var,8,2051,N32768,Stable Small-gap,42,0.000992063492063492
+rs_var,8,2051,N32768,Medium-gap,42,0.0
+rs_var,8,2051,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2051,N32768,Large-gap,42,0.0
+rs_var,8,2051,N32768,Stable Large-gap,42,0.0
+rs_var,8,2052,N32768,Near-tie,42,0.31825396825396823
+rs_var,8,2052,N32768,Stable Near-tie,34,0.28455882352941175
+rs_var,8,2052,N32768,Small-gap,42,0.01646825396825397
+rs_var,8,2052,N32768,Stable Small-gap,42,0.01646825396825397
+rs_var,8,2052,N32768,Medium-gap,42,0.0
+rs_var,8,2052,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2052,N32768,Large-gap,42,0.0
+rs_var,8,2052,N32768,Stable Large-gap,42,0.0
+rs_var,8,2053,N32768,Near-tie,42,0.1886904761904762
+rs_var,8,2053,N32768,Stable Near-tie,38,0.15964912280701754
+rs_var,8,2053,N32768,Small-gap,42,0.017857142857142856
+rs_var,8,2053,N32768,Stable Small-gap,42,0.017857142857142856
+rs_var,8,2053,N32768,Medium-gap,42,0.0
+rs_var,8,2053,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2053,N32768,Large-gap,42,0.0
+rs_var,8,2053,N32768,Stable Large-gap,42,0.0
+rs_var,8,2054,N32768,Near-tie,42,0.18511904761904763
+rs_var,8,2054,N32768,Stable Near-tie,40,0.17125
+rs_var,8,2054,N32768,Small-gap,42,0.00376984126984127
+rs_var,8,2054,N32768,Stable Small-gap,42,0.00376984126984127
+rs_var,8,2054,N32768,Medium-gap,42,0.0
+rs_var,8,2054,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2054,N32768,Large-gap,42,0.0
+rs_var,8,2054,N32768,Stable Large-gap,42,0.0
+rs_var,8,2055,N32768,Near-tie,42,0.13194444444444445
+rs_var,8,2055,N32768,Stable Near-tie,42,0.13194444444444445
+rs_var,8,2055,N32768,Small-gap,42,0.001984126984126984
+rs_var,8,2055,N32768,Stable Small-gap,42,0.001984126984126984
+rs_var,8,2055,N32768,Medium-gap,42,0.0
+rs_var,8,2055,N32768,Stable Medium-gap,42,0.0
+rs_var,8,2055,N32768,Large-gap,42,0.0
+rs_var,8,2055,N32768,Stable Large-gap,42,0.0
+rs_var,16,2036,N32768,Near-tie,42,0.1529761904761905
+rs_var,16,2036,N32768,Stable Near-tie,42,0.1529761904761905
+rs_var,16,2036,N32768,Small-gap,42,0.007142857142857143
+rs_var,16,2036,N32768,Stable Small-gap,42,0.007142857142857143
+rs_var,16,2036,N32768,Medium-gap,42,0.0
+rs_var,16,2036,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2036,N32768,Large-gap,42,0.0
+rs_var,16,2036,N32768,Stable Large-gap,42,0.0
+rs_var,16,2037,N32768,Near-tie,42,0.20873015873015874
+rs_var,16,2037,N32768,Stable Near-tie,38,0.1899122807017544
+rs_var,16,2037,N32768,Small-gap,42,0.01507936507936508
+rs_var,16,2037,N32768,Stable Small-gap,42,0.01507936507936508
+rs_var,16,2037,N32768,Medium-gap,42,0.0
+rs_var,16,2037,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2037,N32768,Large-gap,42,0.0
+rs_var,16,2037,N32768,Stable Large-gap,42,0.0
+rs_var,16,2038,N32768,Near-tie,42,0.25873015873015875
+rs_var,16,2038,N32768,Stable Near-tie,39,0.244017094017094
+rs_var,16,2038,N32768,Small-gap,42,0.01626984126984127
+rs_var,16,2038,N32768,Stable Small-gap,42,0.01626984126984127
+rs_var,16,2038,N32768,Medium-gap,42,0.0003968253968253968
+rs_var,16,2038,N32768,Stable Medium-gap,42,0.0003968253968253968
+rs_var,16,2038,N32768,Large-gap,42,0.0
+rs_var,16,2038,N32768,Stable Large-gap,42,0.0
+rs_var,16,2039,N32768,Near-tie,42,0.24841269841269842
+rs_var,16,2039,N32768,Stable Near-tie,39,0.23162393162393163
+rs_var,16,2039,N32768,Small-gap,42,0.014285714285714285
+rs_var,16,2039,N32768,Stable Small-gap,42,0.014285714285714285
+rs_var,16,2039,N32768,Medium-gap,42,0.0
+rs_var,16,2039,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2039,N32768,Large-gap,42,0.0
+rs_var,16,2039,N32768,Stable Large-gap,42,0.0
+rs_var,16,2040,N32768,Near-tie,42,0.22916666666666666
+rs_var,16,2040,N32768,Stable Near-tie,38,0.2
+rs_var,16,2040,N32768,Small-gap,42,0.012896825396825396
+rs_var,16,2040,N32768,Stable Small-gap,42,0.012896825396825396
+rs_var,16,2040,N32768,Medium-gap,42,0.0
+rs_var,16,2040,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2040,N32768,Large-gap,42,0.0
+rs_var,16,2040,N32768,Stable Large-gap,42,0.0
+rs_var,16,2041,N32768,Near-tie,42,0.1634920634920635
+rs_var,16,2041,N32768,Stable Near-tie,40,0.145625
+rs_var,16,2041,N32768,Small-gap,42,0.006746031746031746
+rs_var,16,2041,N32768,Stable Small-gap,42,0.006746031746031746
+rs_var,16,2041,N32768,Medium-gap,42,0.0
+rs_var,16,2041,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2041,N32768,Large-gap,42,0.0
+rs_var,16,2041,N32768,Stable Large-gap,42,0.0
+rs_var,16,2042,N32768,Near-tie,42,0.19345238095238096
+rs_var,16,2042,N32768,Stable Near-tie,40,0.17708333333333334
+rs_var,16,2042,N32768,Small-gap,42,0.0031746031746031746
+rs_var,16,2042,N32768,Stable Small-gap,42,0.0031746031746031746
+rs_var,16,2042,N32768,Medium-gap,42,0.0
+rs_var,16,2042,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2042,N32768,Large-gap,42,0.0
+rs_var,16,2042,N32768,Stable Large-gap,42,0.0
+rs_var,16,2043,N32768,Near-tie,42,0.23313492063492064
+rs_var,16,2043,N32768,Stable Near-tie,40,0.219375
+rs_var,16,2043,N32768,Small-gap,42,0.020833333333333332
+rs_var,16,2043,N32768,Stable Small-gap,42,0.020833333333333332
+rs_var,16,2043,N32768,Medium-gap,42,0.0
+rs_var,16,2043,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2043,N32768,Large-gap,42,0.0
+rs_var,16,2043,N32768,Stable Large-gap,42,0.0
+rs_var,16,2044,N32768,Near-tie,42,0.30654761904761907
+rs_var,16,2044,N32768,Stable Near-tie,34,0.2661764705882353
+rs_var,16,2044,N32768,Small-gap,42,0.024603174603174603
+rs_var,16,2044,N32768,Stable Small-gap,42,0.024603174603174603
+rs_var,16,2044,N32768,Medium-gap,42,0.0
+rs_var,16,2044,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2044,N32768,Large-gap,42,0.0
+rs_var,16,2044,N32768,Stable Large-gap,42,0.0
+rs_var,16,2045,N32768,Near-tie,42,0.1875
+rs_var,16,2045,N32768,Stable Near-tie,40,0.17666666666666667
+rs_var,16,2045,N32768,Small-gap,42,0.00992063492063492
+rs_var,16,2045,N32768,Stable Small-gap,42,0.00992063492063492
+rs_var,16,2045,N32768,Medium-gap,42,0.0
+rs_var,16,2045,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2045,N32768,Large-gap,42,0.0
+rs_var,16,2045,N32768,Stable Large-gap,42,0.0
+rs_var,16,2046,N32768,Near-tie,42,0.25297619047619047
+rs_var,16,2046,N32768,Stable Near-tie,39,0.24102564102564103
+rs_var,16,2046,N32768,Small-gap,42,0.010912698412698412
+rs_var,16,2046,N32768,Stable Small-gap,42,0.010912698412698412
+rs_var,16,2046,N32768,Medium-gap,42,0.0
+rs_var,16,2046,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2046,N32768,Large-gap,42,0.0
+rs_var,16,2046,N32768,Stable Large-gap,42,0.0
+rs_var,16,2047,N32768,Near-tie,42,0.1625
+rs_var,16,2047,N32768,Stable Near-tie,40,0.14854166666666666
+rs_var,16,2047,N32768,Small-gap,42,0.01626984126984127
+rs_var,16,2047,N32768,Stable Small-gap,42,0.01626984126984127
+rs_var,16,2047,N32768,Medium-gap,42,0.0005952380952380953
+rs_var,16,2047,N32768,Stable Medium-gap,42,0.0005952380952380953
+rs_var,16,2047,N32768,Large-gap,42,0.0
+rs_var,16,2047,N32768,Stable Large-gap,42,0.0
+rs_var,16,2048,N32768,Near-tie,42,0.19325396825396826
+rs_var,16,2048,N32768,Stable Near-tie,37,0.16756756756756758
+rs_var,16,2048,N32768,Small-gap,42,0.012103174603174604
+rs_var,16,2048,N32768,Stable Small-gap,42,0.012103174603174604
+rs_var,16,2048,N32768,Medium-gap,42,0.0
+rs_var,16,2048,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2048,N32768,Large-gap,42,0.0
+rs_var,16,2048,N32768,Stable Large-gap,42,0.0
+rs_var,16,2049,N32768,Near-tie,42,0.20277777777777778
+rs_var,16,2049,N32768,Stable Near-tie,39,0.18653846153846154
+rs_var,16,2049,N32768,Small-gap,42,0.009325396825396825
+rs_var,16,2049,N32768,Stable Small-gap,42,0.009325396825396825
+rs_var,16,2049,N32768,Medium-gap,42,0.0003968253968253968
+rs_var,16,2049,N32768,Stable Medium-gap,42,0.0003968253968253968
+rs_var,16,2049,N32768,Large-gap,42,0.0
+rs_var,16,2049,N32768,Stable Large-gap,42,0.0
+rs_var,16,2050,N32768,Near-tie,42,0.20892857142857144
+rs_var,16,2050,N32768,Stable Near-tie,41,0.2030487804878049
+rs_var,16,2050,N32768,Small-gap,42,0.00376984126984127
+rs_var,16,2050,N32768,Stable Small-gap,42,0.00376984126984127
+rs_var,16,2050,N32768,Medium-gap,42,0.0
+rs_var,16,2050,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2050,N32768,Large-gap,42,0.0
+rs_var,16,2050,N32768,Stable Large-gap,42,0.0
+rs_var,16,2051,N32768,Near-tie,42,0.173015873015873
+rs_var,16,2051,N32768,Stable Near-tie,41,0.16341463414634147
+rs_var,16,2051,N32768,Small-gap,42,0.001984126984126984
+rs_var,16,2051,N32768,Stable Small-gap,42,0.001984126984126984
+rs_var,16,2051,N32768,Medium-gap,42,0.0
+rs_var,16,2051,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2051,N32768,Large-gap,42,0.0
+rs_var,16,2051,N32768,Stable Large-gap,42,0.0
+rs_var,16,2052,N32768,Near-tie,42,0.27400793650793653
+rs_var,16,2052,N32768,Stable Near-tie,37,0.24279279279279278
+rs_var,16,2052,N32768,Small-gap,42,0.02003968253968254
+rs_var,16,2052,N32768,Stable Small-gap,42,0.02003968253968254
+rs_var,16,2052,N32768,Medium-gap,42,0.0003968253968253968
+rs_var,16,2052,N32768,Stable Medium-gap,42,0.0003968253968253968
+rs_var,16,2052,N32768,Large-gap,42,0.0
+rs_var,16,2052,N32768,Stable Large-gap,42,0.0
+rs_var,16,2053,N32768,Near-tie,42,0.19642857142857142
+rs_var,16,2053,N32768,Stable Near-tie,40,0.18375
+rs_var,16,2053,N32768,Small-gap,42,0.005952380952380952
+rs_var,16,2053,N32768,Stable Small-gap,42,0.005952380952380952
+rs_var,16,2053,N32768,Medium-gap,42,0.0
+rs_var,16,2053,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2053,N32768,Large-gap,42,0.0
+rs_var,16,2053,N32768,Stable Large-gap,42,0.0
+rs_var,16,2054,N32768,Near-tie,42,0.22916666666666666
+rs_var,16,2054,N32768,Stable Near-tie,38,0.20526315789473684
+rs_var,16,2054,N32768,Small-gap,42,0.005952380952380952
+rs_var,16,2054,N32768,Stable Small-gap,42,0.005952380952380952
+rs_var,16,2054,N32768,Medium-gap,42,0.001388888888888889
+rs_var,16,2054,N32768,Stable Medium-gap,42,0.001388888888888889
+rs_var,16,2054,N32768,Large-gap,42,0.0
+rs_var,16,2054,N32768,Stable Large-gap,42,0.0
+rs_var,16,2055,N32768,Near-tie,42,0.21626984126984128
+rs_var,16,2055,N32768,Stable Near-tie,39,0.1985042735042735
+rs_var,16,2055,N32768,Small-gap,42,0.003968253968253968
+rs_var,16,2055,N32768,Stable Small-gap,42,0.003968253968253968
+rs_var,16,2055,N32768,Medium-gap,42,0.0
+rs_var,16,2055,N32768,Stable Medium-gap,42,0.0
+rs_var,16,2055,N32768,Large-gap,42,0.0
+rs_var,16,2055,N32768,Stable Large-gap,42,0.0

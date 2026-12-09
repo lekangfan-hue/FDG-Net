@@ -1,0 +1,39 @@
+{
+  "gaussian": {
+    "tail": "finite state mixture of Gaussian AR trajectories",
+    "finite_second_moment": true,
+    "projection_subgaussian": true
+  },
+  "gaussian_mixture": {
+    "tail": "finite three-mode Gaussian mixture",
+    "finite_second_moment": true,
+    "projection_subgaussian": true
+  },
+  "rs_var": {
+    "tail": "bounded finite horizon with exogenous Markov switching; finite Gaussian mixture",
+    "finite_second_moment": true,
+    "projection_subgaussian": true
+  },
+  "garch": {
+    "tail": "predictable Gaussian innovation scale with variance capped at 1e4",
+    "finite_second_moment": true,
+    "projection_subgaussian": true,
+    "conditional_variance_cap": 10000.0
+  },
+  "student_t": {
+    "tail": "polynomial in the ideal t law; numerical Gaussian scale capped by the denominator floor",
+    "finite_second_moment": true,
+    "projection_subgaussian": "only for literal floored simulator; loose bound",
+    "degrees_of_freedom": [
+      4.5,
+      8.0,
+      25.0
+    ],
+    "denominator_square_floor": 1e-12,
+    "probability_floor_activation": [
+      2.432187493201739e-27,
+      1.0666666666632659e-47,
+      3.0077476981374594e-146
+    ]
+  }
+}

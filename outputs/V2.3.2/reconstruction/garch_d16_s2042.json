@@ -1,0 +1,10 @@
+{
+  "mechanism": "garch",
+  "dimension": 16,
+  "data_seed": 2042,
+  "elapsed_seconds": 3.6722909179516137,
+  "device": "cuda:0",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "max_abs_error": 2.9801145329244605e-08,
+  "max_relative_error": 5.92756379902293e-08
+}

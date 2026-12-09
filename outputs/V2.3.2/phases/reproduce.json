@@ -1,0 +1,19 @@
+{
+  "phase": "reproduce",
+  "completed": true,
+  "utc": "2026-12-09T15:28:14.688715+00:00",
+  "metrics": [
+    {
+      "gap": "Near-tie",
+      "error_percent": 25.037946428571427
+    },
+    {
+      "gap": "Stable Near-tie",
+      "error_percent": 23.877318467725857
+    },
+    {
+      "gap": "Small-gap",
+      "error_percent": 3.486904761904762
+    }
+  ]
+}

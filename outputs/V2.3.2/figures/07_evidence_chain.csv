@@ -1,0 +1,12 @@
+source,target
+Finite history M,Fitted mixture and conditional geometry
+Future samples R,Finite-R V bias
+Future samples R,Future variance
+Fitted mixture and conditional geometry,History variance
+Fitted mixture and conditional geometry,Oriented effective gap and total variance
+Finite-R V bias,Oriented effective gap and total variance
+History variance,Oriented effective gap and total variance
+Future variance,Oriented effective gap and total variance
+Oriented effective gap and total variance,Cantelli ranking-error bound
+Cantelli ranking-error bound,Five archived trajectory laws
+Five archived trajectory laws,Light- and heavy-tail applicability
