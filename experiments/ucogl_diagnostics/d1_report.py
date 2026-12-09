@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+from pathlib import Path
 import platform
 
 import matplotlib
@@ -71,11 +72,16 @@ def manifest(stage, expected, raw):
     workers=[json.loads(p.read_text()) for p in sorted(folder.glob("worker_*.json"))]
     source_paths=[CONFIG,*sorted((ROOT/"experiments/ucogl_diagnostics").glob("*.py"))]
     fingerprints={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in source_paths}
+    cpu_info=Path("/proc/cpuinfo")
+    cpu_names=(ln.split(":",1)[1].strip() for ln in cpu_info.read_text().splitlines()
+               if ln.startswith("model name")) if cpu_info.is_file() else iter(())
     save_json(folder/"manifest.json",dict(experiment_id=f"UCOGL-D1-{stage}",git_commit=git("rev-parse","HEAD"),
              branch=git("branch","--show-current"),config_path=str(CONFIG.relative_to(ROOT)),runtime=workers,
              data_split=E5["dataset"],random_seeds={k:PLAN[k] for k in (f"{stage}_seeds",f"{stage}_train_seeds","permutation_seeds")},
              model_config=BASE["model"],oracle_config=dict(mechanisms=PLAN["mechanisms_by_seed"],hyperparameters=HP,reference=E5["dataset"]["mc_test_ref"]),
-             device=raw.device.unique().tolist() if len(raw) else [],environment=dict(python=platform.python_version(),torch=torch.__version__,numpy=np.__version__),
+             device=raw.device.unique().tolist() if len(raw) else [],environment=dict(python=platform.python_version(),
+                 torch=torch.__version__,numpy=np.__version__,pandas=pd.__version__,cuda=torch.version.cuda,
+                 machine=platform.machine(),cpu_model=next(cpu_names,platform.processor())),
              completed=len(raw)==len(expected),completed_runs=len(raw),expected_runs=len(expected),failed_runs=[str(p) for p in failures],
              output_files=[str(p.relative_to(folder)) for p in sorted(folder.rglob("*")) if p.is_file()],
              sha256=fingerprints))
@@ -83,11 +89,11 @@ def manifest(stage, expected, raw):
 
 def main(stage):
     expected,raw,history=completed(stage)
-    manifest(stage,expected,raw)
     folder=D1/stage
     raw.to_csv(folder/"raw_metrics.csv",index=False)
     history.to_csv(folder/"epoch_telemetry.csv.gz",index=False)
     if len(raw)!=len(expected):
+        manifest(stage,expected,raw)
         raise RuntimeError(f"{stage}: completed {len(raw)} of {len(expected)} runs")
     assert raw.groupby(["data_seed","task_mode","train_seed"]).size().eq(10).all()
     ref=raw.groupby(["data_seed","task_mode"]).dataset_hash.nunique()
@@ -95,6 +101,7 @@ def main(stage):
     if stage=="pilot":
         pilot=raw.groupby(["method","task_mode"])[["runtime",*PRIMARY]].agg(["mean","std","median"])
         pilot.to_csv(folder/"pilot_cost_and_variance.csv")
+        manifest(stage,expected,raw)
         return
     REPORT.mkdir(parents=True,exist_ok=True)
     keys=["data_seed","task_mode","train_seed","method"]
@@ -137,6 +144,7 @@ def main(stage):
     early.groupby(["data_seed","task_mode","train_seed","method","period"],observed=True)[
         ["active_fraction","mean_weight","weight_variance","ess","loss","grad_norm","validation_loss","runtime","gpu_memory"]
     ].mean().to_csv(REPORT/"D1_SUPERVISION_STRENGTH.csv")
+    manifest(stage,expected,raw)
 
 
 if __name__=="__main__":
