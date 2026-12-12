@@ -62,6 +62,7 @@ def capture(family, dimension, seed, cfg, allocations, device, out, *, calibrati
                        "design_sha256": fingerprint, "fixture": bank.oracle.spec.to_dict(),
                        "reference_attempts": attempts, "analytic_crosscheck_mae": check,
                        "EM_above_tolerance": int((data["em_last_change"] > cfg["EM"]["tolerance"]).sum()),
+                       "EM_unconverged_replicates": int((~data["em_converged"]).sum()),
                        "device": str(device), "gpu": torch.cuda.get_device_name(device) if device.type == "cuda" else None,
                        "cuda_peak_allocated_bytes": torch.cuda.max_memory_allocated(device) if device.type == "cuda" else None,
                        "torch": torch.__version__, "python": platform.python_version(), "numpy": np.__version__})

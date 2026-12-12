@@ -7,7 +7,9 @@ import torch
 
 from fdgnet.mc_pos.distances import TRAJECTORY
 from fdgnet.ucogl.distances import transform_trajectories
-from experiments.v2_3_finite_sample_geometry.estimation import _many_distances, fit_weights, historical_likelihoods
+from experiments.v2_3_finite_sample_geometry.estimation import (
+    _many_distances, fit_weights_legacy_global, historical_likelihoods,
+)
 from experiments.v2_3_finite_sample_geometry.oracle import panel
 from .common import ALLOCATIONS, KEY, OLD_CONFIG, PLAN, destination, json_write, metadata, run_entry, save_archive
 
@@ -53,7 +55,7 @@ def capture(path, device):
     record, runs = {}, {}
     cache = {}
     for j, m in enumerate(OLD_CONFIG["M"]):
-        weight, change, steps = fit_weights(likelihood[:, :, :m], OLD_CONFIG["EM"])
+        weight, change, steps = fit_weights_legacy_global(likelihood[:, :, :m], OLD_CONFIG["EM"])
         if not (np.array_equal(weight, baseline_weight[j]) and np.array_equal(change, baseline_change[j])
                 and steps == original_steps[j]):
             raise RuntimeError(f"Baseline EM weights or residual were not regenerated exactly: {path.stem}, M={m}")
@@ -66,7 +68,7 @@ def capture(path, device):
                     and baseline_change[j].max() <= settings["tolerance"]):
                 fit = (baseline_weight[j], baseline_change[j], original_steps[j])
             else:
-                fit = fit_weights(likelihood[:, :, :m], settings)
+                fit = fit_weights_legacy_global(likelihood[:, :, :m], settings)
             w, delta, step = fit
             weight.append(w)
             change.append(delta)

@@ -1,0 +1,778 @@
+{
+  "baseline": "4dfa3b3d781ce34ba93564cb93dfdbcb3ebf87c2",
+  "tests": 146,
+  "passed": 146,
+  "skipped": 0,
+  "new_tests": 18,
+  "cases": [
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_probability_range_and_half_vote",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_bad_allocations[0-4]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_bad_allocations[3-0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_bad_allocations[True-4]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_bad_allocations[2-2.5]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_equal_budget_partitions_and_repeatability",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_all_label_constructions_and_weight_isolation",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_bce_stability_and_gradients",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_data_separation_and_pilot_does_not_generate_test",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_reference_estimand_and_cluster_exact",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_fixed_budget_selection_uses_validation_only",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_retrieval_distinguishes_global_agreement_from_top_k",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.mc_pos.test_mc_pos",
+      "test": "test_writes_are_isolated_from_historical_results",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_single_replicate_matches_batch",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_perturbing_one_replicate_leaves_others_unchanged",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_replicate_permutation_equivariance",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_fast_replicate_freezes_while_slow_replicate_runs",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_same_input_gives_identical_fit_and_diagnostics",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_em_normalizes_mixture_weights_and_uses_original_update",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_calculate_exports_replicate_diagnostics",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_oracle_future_cloud_and_gap_isolation[gaussian]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_oracle_future_cloud_and_gap_isolation[student_t]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_oracle_future_cloud_and_gap_isolation[gaussian_mixture]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_oracle_future_cloud_and_gap_isolation[garch]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_em_replicate_independence",
+      "test": "test_oracle_future_cloud_and_gap_isolation[rs_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_all_generators_output_shapes[gaussian_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_all_generators_output_shapes[student_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_all_generators_output_shapes[mixture_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_all_generators_output_shapes[var_garch]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_all_generators_output_shapes[regime_switching_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_oracle_fixed_history_resampling[gaussian_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_oracle_fixed_history_resampling[student_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_oracle_fixed_history_resampling[mixture_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_oracle_fixed_history_resampling[var_garch]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_oracle_fixed_history_resampling[regime_switching_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_different_seeds_produce_different_trajectories[gaussian_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_different_seeds_produce_different_trajectories[student_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_different_seeds_produce_different_trajectories[mixture_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_different_seeds_produce_different_trajectories[var_garch]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_different_seeds_produce_different_trajectories[regime_switching_var]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_gaussian_var_statistical_properties",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_student_var_heavy_tail_and_covariance_matching",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_mixture_var_multimodality",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_var_garch_volatility_clustering",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_generators",
+      "test": "test_regime_switching_var_transitions_and_posterior",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_leakage_and_reproducibility",
+      "test": "test_no_data_leakage_across_splits_and_cache",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_leakage_and_reproducibility",
+      "test": "test_oracle_cache_key_changes_on_config_edit",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_leakage_and_reproducibility",
+      "test": "test_reproducibility_with_fixed_seed",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_models_and_losses",
+      "test": "test_dgce_output_shapes_and_finite",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_models_and_losses",
+      "test": "test_dgce_four_token_independent_heads",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_models_and_losses",
+      "test": "test_fdar_loss_forward_and_backward",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_models_and_losses",
+      "test": "test_baselines_unified_interface_and_backward",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_nested_variance_unbiasedness",
+      "test": "test_nested_variance_matches_expectations[independent]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_nested_variance_unbiasedness",
+      "test": "test_nested_variance_matches_expectations[positive]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_nested_variance_unbiasedness",
+      "test": "test_nested_variance_matches_expectations[negative]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_nested_variance_unbiasedness",
+      "test": "test_negative_history_estimate_is_not_truncated",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_nested_variance_unbiasedness",
+      "test": "test_nested_variance_requires_two_histories_and_two_clouds[shape0]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_nested_variance_unbiasedness",
+      "test": "test_nested_variance_requires_two_histories_and_two_clouds[shape1]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_oracle_w1",
+      "test": "test_oracle_w1_symmetry",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_oracle_w1",
+      "test": "test_oracle_w1_nonnegativity",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_oracle_w1",
+      "test": "test_oracle_w1_identity_is_zero",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.test_oracle_w1",
+      "test": "test_oracle_descriptors_structure_and_finite",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_01_trajectory_energy_metric_properties_and_stability",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_02_mc_supervision_independence_and_hoeffding_boundaries",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_03_all_eight_methods_gradients_and_zero_weight_safety",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_04_oracle_final_budget_gate_and_task_mode_isolation",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_05_hierarchical_statistics_and_holm_correction",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_06_end_to_end_tiny_train_and_fixed_tokenization",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_07_legacy_v1_to_v221_immutability_sha256",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_fixed_triplet_count_ranking_loss_and_labels",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_retrieval_scoring_coverage_and_reference_regret",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.ucogl.test_ucogl_all",
+      "test": "test_partitioned_rng_and_fixed_evaluation_panel",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_conditional_geometry",
+      "test": "test_within_condition_spearman_and_degeneracy",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_conditional_geometry",
+      "test": "test_grouped_local_w1_and_cluster_bootstrap",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_conditional_sampling",
+      "test": "test_history_only_mode_invariants",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_conditional_sampling",
+      "test": "test_condition_only_mode_invariants_and_analytic_w1",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_conditional_sampling",
+      "test": "test_joint_mode_invariants",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_grouped_dataset",
+      "test": "test_grouped_dataset_balance_and_structure",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[history_only-temporal]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[history_only-coupling]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[history_only-heavy_tail]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[history_only-multimodal]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[condition_only-temporal]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[condition_only-coupling]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[condition_only-heavy_tail]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[condition_only-multimodal]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[joint-temporal]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[joint-coupling]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[joint-heavy_tail]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_oracle_shapes_finite_and_determinism[joint-multimodal]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_equicorrelation_pd_validation",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_history_state_oracle",
+      "test": "test_four_mechanisms_statistical_properties",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_input_ablation",
+      "test": "test_all_six_input_ablations",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_no_leakage",
+      "test": "test_zero_leakage_invariants",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_posterior",
+      "test": "test_posterior_simplex_and_identifiability[temporal]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_posterior",
+      "test": "test_posterior_simplex_and_identifiability[coupling]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_posterior",
+      "test": "test_posterior_simplex_and_identifiability[heavy_tail]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_posterior",
+      "test": "test_posterior_simplex_and_identifiability[multimodal]",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_posterior",
+      "test": "test_posterior_uses_only_history_and_sampler_excludes_true_state",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_reproducibility",
+      "test": "test_v2_end_to_end_reproducibility",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2.test_reproducibility",
+      "test": "test_v1_snapshot_integrity_unmodified",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_a_mc_and_stats",
+      "test": "test_four_mc_pools_disjoint_and_reproducible",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_a_mc_and_stats",
+      "test": "test_null_same_distribution_and_variance_shrinkage",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_a_mc_and_stats",
+      "test": "test_exact_lsa_vs_sinkhorn_convergence",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_a_mc_and_stats",
+      "test": "test_unified_pooled_bootstrap_and_paired_tests",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_a_mc_and_stats",
+      "test": "test_bootstrap_null_and_coverage_calibration",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_cd_models_and_oracles",
+      "test": "test_phase_d_student_t_and_garch_oracles",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_cd_models_and_oracles",
+      "test": "test_phase_d2_moment_matched_trajectory_multimodal",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_cd_models_and_oracles",
+      "test": "test_loss_and_token_ablation_compatibility",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_1.test_phase_cd_models_and_oracles",
+      "test": "test_v1_and_v2_snapshot_sha256_intact",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase0_stats_and_garch",
+      "test": "test_v1_v2_v21_snapshot_sha256_intact",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase0_stats_and_garch",
+      "test": "test_exact_seed_sign_flip_properties",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase0_stats_and_garch",
+      "test": "test_holm_correction_monotonicity",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase0_stats_and_garch",
+      "test": "test_phase0_calibration_simulation",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase0_stats_and_garch",
+      "test": "test_garch_stationary_posterior_matches_particle_filter",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase1_distances_and_oracles",
+      "test": "test_independent_mc_streams_do_not_overlap",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase1_distances_and_oracles",
+      "test": "test_analytical_moment_matched_bimodal_exact_first_second_moments",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase1_distances_and_oracles",
+      "test": "test_all_four_distance_metrics_zero_self_and_positive_shifted",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase1_distances_and_oracles",
+      "test": "test_m90_and_ranking_metrics",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase2_identifiability",
+      "test": "test_joint_gaussian_posterior_improves_with_history_length_and_separation",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase2_identifiability",
+      "test": "test_joint_gaussian_posterior_degrades_with_noise_and_uses_exact_mixture",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase3_data_isolation",
+      "test": "test_train_val_test_isolation_mc_non_sharing_and_resume",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase3_losses",
+      "test": "test_confidence_weight_behavior_at_boundaries",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase3_losses",
+      "test": "test_soft_and_weighted_ranking_gradients_finite",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase3_losses",
+      "test": "test_ambiguous_triplets_get_zero_weight_under_weighted_soft_ranking",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase3_losses",
+      "test": "test_uncertainty_aware_fdar_loss_hard_and_soft_modes",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase4_retrieval",
+      "test": "test_temporal_split_gap_blocks_leakage",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2.test_phase4_retrieval",
+      "test": "test_retrieval_and_proper_probabilistic_scores",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2_1.test_v221_all",
+      "test": "test_01_oracle_posterior_normalization_all_mechanisms",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2_1.test_v221_all",
+      "test": "test_02_posterior_mixture_sampling_and_reproducibility_and_condition_isolation",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2_1.test_v221_all",
+      "test": "test_03_oracle_mixture_w1_reference_and_debiased_sinkhorn_zero_self",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2_1.test_v221_all",
+      "test": "test_04_within_and_cross_condition_triplet_constraints",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2_1.test_v221_all",
+      "test": "test_05_selective_triplet_direction_and_filtering_and_gradients",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2_1.test_v221_all",
+      "test": "test_06_seed_isolation_train_test_isolation_and_condition_shortcut_control",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2_1.test_v221_all",
+      "test": "test_07_statistical_tests_and_theory_helpers",
+      "status": "passed"
+    },
+    {
+      "suite": "tests.v2_2_1.test_v221_all",
+      "test": "test_08_v1_v2_v21_v22_immutability_sha256",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_01_replays_the_rooted_estimator",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_02_exact_v_bias",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_03_simulated_u_is_unbiased",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_04_shared_anchor_bias",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_05_balanced_components",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_06_oriented_gap",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_07_cantelli_and_nonpositive_mean",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_08_frozen_gap_membership_and_accuracy",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_09_bootstrap_preaggregates_seeds",
+      "status": "passed"
+    },
+    {
+      "suite": "experiments.v2_3_2_theory_validation.tests.TheoryChecks",
+      "test": "test_10_audited_five_mechanisms",
+      "status": "passed"
+    }
+  ],
+  "frozen_theory_tests": 10,
+  "checked_unique_stream_roots": 83600,
+  "compared_panels": [
+    {
+      "mechanism": "gaussian",
+      "dimension": 4,
+      "data_seed": 2036
+    },
+    {
+      "mechanism": "student_t",
+      "dimension": 4,
+      "data_seed": 2036
+    },
+    {
+      "mechanism": "gaussian_mixture",
+      "dimension": 4,
+      "data_seed": 2036
+    },
+    {
+      "mechanism": "garch",
+      "dimension": 4,
+      "data_seed": 2036
+    },
+    {
+      "mechanism": "rs_var",
+      "dimension": 4,
+      "data_seed": 2036
+    }
+  ],
+  "compared_panel_budgets": 100,
+  "exact_archived_em_replay": true,
+  "archived_energy_replay_passed": true,
+  "compared_replicate_fits": 480,
+  "revised_unconverged": 45,
+  "device": "cuda:0",
+  "python": "3.10.14",
+  "numpy": "1.26.4",
+  "scipy": "1.15.3",
+  "torch": "2.7.1+cu126"
+}

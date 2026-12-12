@@ -1,16 +1,19 @@
-"""Balanced iid-history / iid-cloud random effects."""
+"""Balanced nested variance estimates with an untruncated history component."""
 import numpy as np
 
 
 def variance_components(g):
-    b,c=g.shape[:2]
+    """Use the first two axes for history repeats and within-history clouds."""
+    b, c = g.shape[:2]
+    if b < 2 or c < 2:
+        raise ValueError("Nested variance estimation needs at least two histories and two clouds")
     within=g.var(axis=1,ddof=1).mean(axis=0)
     between=g.mean(axis=1).var(axis=0,ddof=1)
     history=between-within/c
     total=history+within
     pooled=g.var(axis=(0,1),ddof=0)
-    # The corrected random-effects estimator exceeds the empirical plug-in
-    # variance by the ddof=1 correction between the independent histories.
+    # This pooled identity is algebraic, including for dependent histories.
+    # Unbiased component estimation has additional sampling assumptions.
     identity=np.abs(pooled-((b-1)/b*between+(c-1)/c*within)).max()
     return history,within,total,pooled,float(identity)
 

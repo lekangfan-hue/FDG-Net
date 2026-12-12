@@ -1,5 +1,7 @@
 """Independent finite-history and finite-future sampling on a fixed Oracle panel."""
 
+from typing import NamedTuple
+
 import numpy as np
 from scipy.special import expit
 
@@ -29,19 +31,77 @@ def historical_likelihoods(bank, maximum, repetitions):
     return np.exp(logs - logs.max(axis=-1, keepdims=True))
 
 
+class EMFit(NamedTuple):
+    weights: np.ndarray
+    iterations: np.ndarray
+    converged: np.ndarray
+    final_change: np.ndarray
+    context_change: np.ndarray
+
+
+def _em_update(likelihoods, weight, alpha, denominator):
+    post = likelihoods * weight[..., None, :]
+    post /= post.sum(axis=-1, keepdims=True)
+    return (post.sum(axis=-2) + alpha) / denominator
+
+
 def fit_weights(likelihoods, settings):
+    """Fit each history replicate separately with a joint context stopping rule."""
+    contexts, repetitions, size, states = likelihoods.shape
+    maximum = settings["max_iterations"]
+    if maximum < 1:
+        raise ValueError("EM max_iterations must be positive")
+    alpha = settings["pseudocount"]
+    tolerance = settings["tolerance"]
+    denominator = size + states * alpha
+    weights = np.full((contexts, repetitions, states), 1.0 / states)
+    context_change = np.empty((contexts, repetitions))
+    iterations = np.empty(repetitions, dtype=int)
+    final_change = np.empty(repetitions)
+    converged = np.empty(repetitions, dtype=bool)
+    for b in range(repetitions):
+        local = likelihoods[:, b]
+        weight = weights[:, b]
+        for step in range(1, maximum + 1):
+            nxt = _em_update(local, weight, alpha, denominator)
+            change = np.abs(nxt - weight).max(axis=-1)
+            weight = nxt
+            residual = change.max()
+            if residual <= tolerance:
+                break
+        weights[:, b] = weight
+        context_change[:, b] = change
+        iterations[b] = step
+        final_change[b] = residual
+        converged[b] = residual <= tolerance
+    return EMFit(weights, iterations, converged, final_change, context_change)
+
+
+def fit_weights_legacy_global(likelihoods, settings):
+    """Replay the frozen global stopping rule for historical comparisons."""
     size, states = likelihoods.shape[-2:]
     weight = np.full(likelihoods.shape[:-2] + (states,), 1.0 / states)
     alpha = settings["pseudocount"]
+    denominator = size + states * alpha
     for iteration in range(1, settings["max_iterations"] + 1):
-        post = likelihoods * weight[..., None, :]
-        post /= post.sum(axis=-1, keepdims=True)
-        nxt = (post.sum(axis=-2) + alpha) / (size + states*alpha)
+        nxt = _em_update(likelihoods, weight, alpha, denominator)
         change = np.abs(nxt - weight).max(axis=-1)
         weight = nxt
         if change.max() <= settings["tolerance"]:
             break
     return weight, change, iteration
+
+
+def future_clouds(bank, weight, cloud_count, maximum_r):
+    """Draw disjoint cloud blocks per context and history replicate."""
+    contexts, repetitions, _ = weight.shape
+    samples = np.empty((repetitions, cloud_count, contexts, maximum_r, bank.oracle.T, bank.oracle.D),
+                       dtype=np.float32)
+    for b in range(repetitions):
+        for i in range(contexts):
+            paths = bank.draw(i, cloud_count * maximum_r, "finite_future", b, weights=weight[i, b])
+            samples[b, :, i] = paths.reshape(cloud_count, maximum_r, bank.oracle.T, bank.oracle.D)
+    return samples
 
 
 def _many_distances(transformed, pairs, device):
@@ -60,15 +120,10 @@ def calculate(bank, settings, allocations, device, *, calibration=False):
     likelihoods = historical_likelihoods(bank, maximum_m, repetitions)
     cloud_count = 2*votes if calibration else votes + 1
     n = len(bank.histories)
-    dist, pooled, weights_out, change_out, iterations = {}, {}, {}, {}, {}
+    dist, pooled, fits = {}, {}, {}
     for m in sorted({m for m, _ in allocations}):
-        weight, change, iteration = fit_weights(likelihoods[:, :, :m], settings["EM"])
-        weights_out[m], change_out[m], iterations[m] = weight, change, iteration
-        sampled = np.empty((repetitions, cloud_count, n, maximum_r, bank.oracle.T, bank.oracle.D), dtype=np.float32)
-        for b in range(repetitions):
-            for i in range(n):
-                sampled[b, :, i] = bank.draw(i, cloud_count * maximum_r, "finite_future", b,
-                                             weights=weight[i, b]).reshape(cloud_count, maximum_r, bank.oracle.T, bank.oracle.D)
+        fit = fits[m] = fit_weights(likelihoods[:, :, :m], settings["EM"])
+        sampled = future_clouds(bank, fit.weights, cloud_count, maximum_r)
         z = transform_trajectories(sampled, bank.scales, TRAJECTORY)
         del sampled
         for _, r in [pair for pair in allocations if pair[0] == m]:
@@ -79,9 +134,11 @@ def calculate(bank, settings, allocations, device, *, calibration=False):
                 pooled[m, r] = _many_distances(pool, bank.pairs, device)
     out = dict(
         allocation=np.asarray(allocations), distance=np.stack([dist[p] for p in allocations]),
-        M_levels=np.asarray(sorted(weights_out)), fitted_weights=np.stack([weights_out[m] for m in sorted(weights_out)]),
-        em_last_change=np.stack([change_out[m] for m in sorted(weights_out)]),
-        em_iterations=np.asarray([iterations[m] for m in sorted(weights_out)]),
+        M_levels=np.asarray(list(fits)), fitted_weights=np.stack([fit.weights for fit in fits.values()]),
+        em_last_change=np.stack([fit.context_change for fit in fits.values()]),
+        em_iterations=np.stack([fit.iterations for fit in fits.values()]),
+        em_converged=np.stack([fit.converged for fit in fits.values()]),
+        em_final_change=np.stack([fit.final_change for fit in fits.values()]),
         history_stream_roots=np.asarray([str(role_seed(bank.key, "finite_history", i)) for i in range(n)]),
         future_stream_roots=np.asarray([[str(role_seed(bank.key, "finite_future", b, i)) for i in range(n)]
                                         for b in range(repetitions)]),
