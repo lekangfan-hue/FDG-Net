@@ -1,0 +1,14 @@
+{
+  "original_commit": "990ad140e35d7abffd3488e85932e2ba1d188fb0",
+  "design": "configs/V2.3/factorial.yaml",
+  "pilot_seeds": [91201, 91202, 91203],
+  "pilot_dimension": 4,
+  "pilot_extra_student_t_dimensions": [2, 8, 16],
+  "iteration_caps": [100, 300, 500],
+  "selection": "Smallest cap for which every pilot replicate meets the frozen residual tolerance. Keep all formal failures and report them.",
+  "pilot_tolerance": 0.0001,
+  "formal": "All original 400 panel identities, same seed roots, scales, priors, allocation, 24 histories and five clouds. Refined references and original P0 slope are fixed. Cap is the only change besides replicate-local stopping.",
+  "primary": ["single-cloud error by reference-gap quartile at M=R=128, all and stable", "history and future variance of squared gaps at the original M and R endpoints", "Hard minus calibrated direction accuracy at equal trajectories and equal pair work"],
+  "secondary": ["V/U bias and heldout discrepancy", "weak errors and plug-in bounds", "M by R interaction", "fifth-cloud Brier", "frozen timing allocation, no new runtime matching"],
+  "report": "Aggregate within each original seed first. Paired 95% seed intervals and Holm adjustment. Old/new comparisons reuse data. No new independent replication is implied."
+}

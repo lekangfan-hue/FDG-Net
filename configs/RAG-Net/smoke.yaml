@@ -1,0 +1,21 @@
+methods: [U-Hard, U-Gap, U-Cantelli, RAG-Net, U-Shuffled]
+mechanisms: [gaussian, gaussian_mixture, student_t]
+dimension: 4
+contexts_per_panel: 8
+M: 16
+R: 8
+B: 24
+C: 5
+train_seeds: [94101, 94102, 94103, 94104]
+test_seeds: [94201, 94202]
+model_seeds: [94301, 94302]
+condition: one common observable continuous condition per panel
+encoder: {hidden_dim: 64, num_heads: 4, num_layers: 2, patch_size: 4, patch_stride: 2, dropout: 0.1}
+embedding_dim: 32
+optimizer: {lr: 0.001, weight_decay: 0.0001}
+epochs: 4
+panels_per_batch: 2
+temperature: 0.15
+primary_metric: within_condition_pairwise_accuracy
+reference_draws_per_stream: [4096,8192]
+model_selection: final_epoch_only

@@ -1,0 +1,31 @@
+version: rag-v1
+base_sha: 990ad140e35d7abffd3488e85932e2ba1d188fb0
+theory_sha: 4dfa3b3d781ce34ba93564cb93dfdbcb3ebf87c2
+mechanisms: [gaussian, gaussian_mixture, student_t, garch, rs_var]
+dimensions: [2, 4, 8, 16]
+M: [16, 32, 64, 128]
+R: [8, 16, 32, 64, 128]
+B: 24
+C: 5
+split: [[0,12], [12,24]]
+em: {max_iterations: 300, pseudocount: 0.5, tolerance: 0.0001}
+seeds: [2036, 2055]
+scale_seed: 94011
+shuffle_seed: 414129
+strata: [mechanism, dimension, data_seed, M, R, anchor]
+source: ../FDG-Net-v2.3.2-r1/outputs/trusted_r1
+high_weight: 0.9
+eps_factor: 1.0e-10
+bootstrap_draws: 2000
+bootstrap_seed: 23604
+smoke: {mechanisms: [gaussian, gaussian_mixture, student_t], dimensions: [4,8], M: [16,128], R: [8,128], data_seed: 2036}
+gate_a:
+  primary: [auroc, aurc]
+  scopes: [all, stable]
+  comparator: shuffled_reliability
+  min_improving_seeds: 16
+  holm_alpha: 0.05
+  positive_benefit_ci: true
+  require_all_four: true
+  # Controlled comparison of all scores against the same pooled label is secondary.
+  secondary: [gap_only, variance_only, cantelli_plugin, agreement, gap_agreement]
