@@ -1,0 +1,60 @@
+2026-12-13T12:32:31Z
+/home/xyl001/zjy_work/FDG-Net-rag-net-v1
+On branch rag-net-v1
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	outputs/RAG-Net/
+
+nothing added to commit but untracked files present (use "git add" to track)
+  main
+  paper-mc-pos
+* rag-net-v1
++ ucogl-d1-d2-diagnostic
+  ucogl-final-validation
+  v2.1-statistical-reliability
+  v2.2-finite-sample-geometry
+  v2.2.1-condition-aware-geometry
+  v2.3-finite-sample-geometry
+  v2.3.1-robustness-completion
++ v2.3.1-robustness-lmr-design
++ v2.3.2-r1-em-independence
++ v2.3.2-theory-validation
+  remotes/origin/main
+  remotes/origin/paper-mc-pos
+  remotes/origin/ucogl-d1-d2-diagnostic
+  remotes/origin/ucogl-final-validation
+  remotes/origin/v2.1-statistical-reliability
+  remotes/origin/v2.2-finite-sample-geometry
+  remotes/origin/v2.2.1-condition-aware-geometry
+  remotes/origin/v2.3-finite-sample-geometry
+  remotes/origin/v2.3.1-robustness-completion
+  remotes/origin/v2.3.1-robustness-lmr-design
+  remotes/origin/v2.3.2-r1-em-independence
+  remotes/origin/v2.3.2-theory-validation
+990ad14 Isolate V2.3.2 history replicate EM stopping and audit Proposition 3
+4dfa3b3 Validate finite-sample ranking reliability theory in V2.3.2
+11aec35 Document exact budget tests and host audit
+434764f Complete the archived V2.3.1 robustness analyses
+109025e Publish V2.3 finite-sample geometry validation
+84bff20 chore: run formal MC-POS experiments by default
+b60fa16 data: archive independent MC-POS evidence matrices
+b845148 feat: validate MC-POS with independent ordinal supervision experiments
+54418a9 feat: publish UCOGL final validation and paper artifacts
+0f24f0a chore(v2.2.1): track oracle_distance_matrix.npz and record phase timestamps in manifest
+/home/xyl001/zjy_work/FDG-Net                        1edc81f [v2.3.1-robustness-lmr-design]
+/home/xyl001/zjy_work/FDG-Net-rag-net-v1             990ad14 [rag-net-v1]
+/home/xyl001/zjy_work/FDG-Net-robustness-completion  4dfa3b3 [v2.3.2-theory-validation]
+/home/xyl001/zjy_work/FDG-Net-ucogl-diagnostic       69e83c2 [ucogl-d1-d2-diagnostic]
+/home/xyl001/zjy_work/FDG-Net-v2.3.2-r1              990ad14 [v2.3.2-r1-em-independence]
+origin	https://github.com/lekangfan-hue/FDG-Net.git (fetch)
+origin	https://github.com/lekangfan-hue/FDG-Net.git (push)
+4dfa3b3d781ce34ba93564cb93dfdbcb3ebf87c2
+990ad140e35d7abffd3488e85932e2ba1d188fb0
+990ad140e35d7abffd3488e85932e2ba1d188fb0
+?? configs/trusted_r1/
+?? experiments/trusted_r1/
+?? outputs/trusted_r1/
+?? configs/trusted_geometry/
+?? experiments/trusted_geometry/
+?? outputs/trusted_geometry/
+?? reports/research_assessment/

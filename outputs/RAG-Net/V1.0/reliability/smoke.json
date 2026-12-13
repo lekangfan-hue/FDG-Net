@@ -1,0 +1,79 @@
+{
+  "started": "2026-12-13T12:39:45.758028+00:00",
+  "ended": "2026-12-13T12:39:45.877289+00:00",
+  "git_sha": "990ad140e35d7abffd3488e85932e2ba1d188fb0",
+  "config_sha": "7ca00a8b484c1e88646b3b344bcdfcf0767044770ee043c4d4f8d86c7d3b8e27",
+  "sources": {
+    "configs/RAG-Net/reliability.yaml": "7ca00a8b484c1e88646b3b344bcdfcf0767044770ee043c4d4f8d86c7d3b8e27",
+    "fdgnet/rag_net/__init__.py": "ce2af7fb7532e5defd051f463f6aebd52e880372bb1cfba842a79079bc7f8dfa",
+    "fdgnet/rag_net/estimators.py": "3dd52811d3547604b2e39c0989020bb712612b462178dbb207f16815d4a0315a",
+    "fdgnet/rag_net/evaluation.py": "6a65f2dee122b3ecc20f62b0bf3df64acbcc8c2424d698e2ae31fb8425813140",
+    "fdgnet/rag_net/nested_variance.py": "e920b2d9f5488b01b83c824b9bfb452bca1eef9699e23c140f4c82b38492b65d",
+    "fdgnet/rag_net/reliability.py": "6b7b855c648638fb2321dd234117267a345aaf2f4e3fbfd2dfea318ebd317b3f",
+    "fdgnet/rag_net/supervision.py": "81687da364132a7ac9d631f681f801a3b3974e0e55805e1280e09a4f9ac54d0e",
+    "experiments/rag_net_v1/__init__.py": "e9ec1e472d64470e9650b9098d9126afc4d284aa598747c4cdd83267e329711f",
+    "experiments/rag_net_v1/calibrate.py": "583b4f49c105019a91e4daaa22f24c93a364f6809546953ff36f64df5ad7dcc3",
+    "experiments/rag_net_v1/common.py": "b46cb3092707476647406898844583f56621b8907aab68185d5e8149884d559a",
+    "experiments/rag_net_v1/figures.py": "c52bc7bba71f1d871f634509a3226de298ec91191333c50095161d48df21b6ca",
+    "experiments/rag_net_v1/reliability_validation.py": "63aad54dcddaf25fc0be9fdb283cbbe02ffd41f48913bbfe7e0db3853d7a12a7",
+    "experiments/rag_net_v1/repeat.py": "c4334f2af72b651661277b438f0555345476b51b793814d8a39835e14f1decae"
+  },
+  "data_seeds": [
+    2036
+  ],
+  "training_seeds": [],
+  "split_hash": "d0c8f652549f1a6b7de2d02f08adaa031d1f0d1d4bd1a4bf61f2aec5a14ab51e",
+  "scale_sha": "1452a9d23725e95d7c9bfd7182b94bc0be9c9784efb6f702dd46f133035f96f1",
+  "panels": [
+    {
+      "name": "gaussian_d4_s2036",
+      "input_sha256": "99310435de63fbfe3914a4891e9a19ce89aa86f5e834ea50abcefd076d0ca994",
+      "repeat_sha256": "5350d9f671ceb6bbb045bc20cdeb5a16a8bb1f07b6db712cd710f65b64521c54",
+      "supervision_sha256": "c6f33f0841d0596968ac2654f291c6974a777cad060e2722247a487219ccc9d0",
+      "rows": 504,
+      "cells": 4
+    },
+    {
+      "name": "gaussian_d8_s2036",
+      "input_sha256": "336b94a08598797b5fa78a24de670f406688b0e689013dba817be966cb8c3450",
+      "repeat_sha256": "cd2a33f0b772926054aaa2ede2c86556a18fa501ae202a4c50188d4e3d5793ac",
+      "supervision_sha256": "0a69a76f9954aa2aeed9c13af9f5dd731e6e63e454bd3a51631d2c8e441e1d3b",
+      "rows": 504,
+      "cells": 4
+    },
+    {
+      "name": "student_t_d4_s2036",
+      "input_sha256": "d62aaad14dfda08a8d91e0845830cbab92a11120466bb241bf23e8fab36b7770",
+      "repeat_sha256": "51b972019744f9ac8b40ac88d2337de45d54485203392fc74e9475e0f6ca9515",
+      "supervision_sha256": "aac55022f7971a342ffe7cb95e26372b42a3dd2e5f385a474417e63033bb3278",
+      "rows": 504,
+      "cells": 4
+    },
+    {
+      "name": "student_t_d8_s2036",
+      "input_sha256": "8794b876ec3365facacf44179e9d6cb73331a96f30aaec928f27d2e7fb8861ab",
+      "repeat_sha256": "5f0fc031f0baf2b676025dc11c164f0d34ee23b71f3a6ebb95c32f1db66b2631",
+      "supervision_sha256": "6721642718ce54fd4a4f72c4659ed52ee1c6ea07c659e19e42d33457bc5dc8f0",
+      "rows": 504,
+      "cells": 4
+    },
+    {
+      "name": "gaussian_mixture_d4_s2036",
+      "input_sha256": "335fc90cd8bc500a58e0c9e0067b15412b11a9ec654a14b0b2d11401513652ae",
+      "repeat_sha256": "9d0c44f9f7850ff162799f1338a81a98ab20fe6653a59249dace81f343846dbc",
+      "supervision_sha256": "01ed5964319a1b82dc76bba7201ba97e829b312f343a067ce46afe624b3383e2",
+      "rows": 504,
+      "cells": 4
+    },
+    {
+      "name": "gaussian_mixture_d8_s2036",
+      "input_sha256": "14df88bc07e50a9d3716b9f62e5bfaa3bc460f996b5be1d6151ef1362ce78c41",
+      "repeat_sha256": "08738285731f855d8df7189fd081c0b9bb2e5f96688a9c0d24246a5fab50fd0a",
+      "supervision_sha256": "287e0f178bd89284d90f4c704fed25bc2c5f1f1b311084dfae3ed2771f6fb9f2",
+      "rows": 504,
+      "cells": 4
+    }
+  ],
+  "cells": 24,
+  "completed": true
+}

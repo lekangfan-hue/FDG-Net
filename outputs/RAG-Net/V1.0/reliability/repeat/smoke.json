@@ -1,0 +1,212 @@
+{
+  "complete": true,
+  "start_utc": "2026-12-13T12:34:07.297617+00:00",
+  "end_utc": "2026-12-13T12:34:11.450959+00:00",
+  "seconds": 4.153348338091746,
+  "git_commit": "990ad140e35d7abffd3488e85932e2ba1d188fb0",
+  "signature": "d7b51f83c2d6ea69f19ea091c3d0f185eff464ce7e0e77ea26e9e1e203e10a2b",
+  "torch": "2.7.1+cu126",
+  "numpy": "1.26.4",
+  "seed_role": "rag-net-v1-evaluation-repeat-1",
+  "config": "configs/V2.3/factorial.yaml",
+  "cap_override": {
+    "pseudocount": 0.5,
+    "max_iterations": 300,
+    "tolerance": 0.0001
+  },
+  "split": "independent risk evaluation only",
+  "training_seeds": [],
+  "data_seeds": [
+    2036
+  ],
+  "workers": 3,
+  "total_unique_repeat_roots_checked": 80000,
+  "panel_count": 6,
+  "cells": 120,
+  "B": 24,
+  "C": 5,
+  "allocation": [
+    [
+      16,
+      8
+    ],
+    [
+      16,
+      16
+    ],
+    [
+      16,
+      32
+    ],
+    [
+      16,
+      64
+    ],
+    [
+      16,
+      128
+    ],
+    [
+      32,
+      8
+    ],
+    [
+      32,
+      16
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      32,
+      64
+    ],
+    [
+      32,
+      128
+    ],
+    [
+      64,
+      8
+    ],
+    [
+      64,
+      16
+    ],
+    [
+      64,
+      32
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      64,
+      128
+    ],
+    [
+      128,
+      8
+    ],
+    [
+      128,
+      16
+    ],
+    [
+      128,
+      32
+    ],
+    [
+      128,
+      64
+    ],
+    [
+      128,
+      128
+    ]
+  ],
+  "em_fits": 576,
+  "failed": 0,
+  "max_steps": 189,
+  "max_residual": 9.99840013634623e-05,
+  "manifests": [
+    {
+      "mechanism": "gaussian",
+      "dimension": 4,
+      "data_seed": 2036,
+      "panel": "gaussian_d4_s2036",
+      "panel_hash": "2afaf742143ff6eaedb7e1175b1a41307552538c4e29a8d65ea921589928763d",
+      "sha256": "5350d9f671ceb6bbb045bc20cdeb5a16a8bb1f07b6db712cd710f65b64521c54",
+      "seconds": 0.9502746989019215,
+      "peak_bytes": 245567488,
+      "device": "NVIDIA GeForce RTX 4090",
+      "physical_gpu": "1",
+      "max_iterations": 19,
+      "failed": 0,
+      "max_residual": 9.967834863777725e-05,
+      "negative_u": 3451
+    },
+    {
+      "mechanism": "gaussian",
+      "dimension": 8,
+      "data_seed": 2036,
+      "panel": "gaussian_d8_s2036",
+      "panel_hash": "092d7bd5211e23a186ef23c6c17ec1d2185870259fe076b2a535afb21985e2b1",
+      "sha256": "cd2a33f0b772926054aaa2ede2c86556a18fa501ae202a4c50188d4e3d5793ac",
+      "seconds": 1.2563641930464655,
+      "peak_bytes": 442699776,
+      "device": "NVIDIA GeForce RTX 4090",
+      "physical_gpu": "1",
+      "max_iterations": 13,
+      "failed": 0,
+      "max_residual": 9.773715058185306e-05,
+      "negative_u": 4648
+    },
+    {
+      "mechanism": "gaussian_mixture",
+      "dimension": 4,
+      "data_seed": 2036,
+      "panel": "gaussian_mixture_d4_s2036",
+      "panel_hash": "aeae91679f6ef1b31962e0c28c6ec8cce60a27030b8e8ca67b4751f60ad50191",
+      "sha256": "9d0c44f9f7850ff162799f1338a81a98ab20fe6653a59249dace81f343846dbc",
+      "seconds": 1.0568597719538957,
+      "peak_bytes": 245567488,
+      "device": "NVIDIA GeForce RTX 4090",
+      "physical_gpu": "1",
+      "max_iterations": 21,
+      "failed": 0,
+      "max_residual": 9.966496532945457e-05,
+      "negative_u": 10952
+    },
+    {
+      "mechanism": "gaussian_mixture",
+      "dimension": 8,
+      "data_seed": 2036,
+      "panel": "gaussian_mixture_d8_s2036",
+      "panel_hash": "450d629b87be8a49b6c4d11422d49c1ca51d5269fa5fc8f2c98b9c1f251ccec5",
+      "sha256": "08738285731f855d8df7189fd081c0b9bb2e5f96688a9c0d24246a5fab50fd0a",
+      "seconds": 1.1310991270001978,
+      "peak_bytes": 442699776,
+      "device": "NVIDIA GeForce RTX 4090",
+      "physical_gpu": "1",
+      "max_iterations": 12,
+      "failed": 0,
+      "max_residual": 9.798363691146394e-05,
+      "negative_u": 7248
+    },
+    {
+      "mechanism": "student_t",
+      "dimension": 4,
+      "data_seed": 2036,
+      "panel": "student_t_d4_s2036",
+      "panel_hash": "3e319126a7a0cd57ea9c857c39dbe0c9a2442620e375ef444d05507e5043ef18",
+      "sha256": "51b972019744f9ac8b40ac88d2337de45d54485203392fc74e9475e0f6ca9515",
+      "seconds": 0.9823371779639274,
+      "peak_bytes": 245567488,
+      "device": "NVIDIA GeForce RTX 4090",
+      "physical_gpu": "1",
+      "max_iterations": 189,
+      "failed": 0,
+      "max_residual": 9.99701547680365e-05,
+      "negative_u": 4893
+    },
+    {
+      "mechanism": "student_t",
+      "dimension": 8,
+      "data_seed": 2036,
+      "panel": "student_t_d8_s2036",
+      "panel_hash": "1ed70f2b5f2b0075debf6ff8bde76c8fca3ecf3a983ef36be6f1b350ce816dc2",
+      "sha256": "5f0fc031f0baf2b676025dc11c164f0d34ee23b71f3a6ebb95c32f1db66b2631",
+      "seconds": 1.4865612590219826,
+      "peak_bytes": 442699776,
+      "device": "NVIDIA GeForce RTX 4090",
+      "physical_gpu": "1",
+      "max_iterations": 121,
+      "failed": 0,
+      "max_residual": 9.99840013634623e-05,
+      "negative_u": 2110
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "train": [
+    [
+      "gaussian",
+      4,
+      94101
+    ],
+    [
+      "gaussian",
+      4,
+      94102
+    ],
+    [
+      "gaussian",
+      4,
+      94103
+    ],
+    [
+      "gaussian",
+      4,
+      94104
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      94101
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      94102
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      94103
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      94104
+    ],
+    [
+      "student_t",
+      4,
+      94101
+    ],
+    [
+      "student_t",
+      4,
+      94102
+    ],
+    [
+      "student_t",
+      4,
+      94103
+    ],
+    [
+      "student_t",
+      4,
+      94104
+    ]
+  ],
+  "test": [
+    [
+      "gaussian",
+      4,
+      94201
+    ],
+    [
+      "gaussian",
+      4,
+      94202
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      94201
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      94202
+    ],
+    [
+      "student_t",
+      4,
+      94201
+    ],
+    [
+      "student_t",
+      4,
+      94202
+    ]
+  ],
+  "scale": {
+    "gap": 0.0005165520968993995,
+    "variance": 3.531180866363137e-05,
+    "eps": 5.518639055630309e-14
+  },
+  "budget": {
+    "M": 16,
+    "R": 8,
+    "B": 24,
+    "C": 5,
+    "anchors": 96,
+    "train_panels": 12,
+    "triplets": 2016,
+    "history_windows": 36864,
+    "future_trajectories": 92160,
+    "future_draw_calls": 2304,
+    "normalization_trajectories": 24576,
+    "normalization_draw_calls": 96
+  },
+  "split_hash": "4b04bc96857b50d346b85135e04c512fda8ec027aaf4df81e2a47c3e94d78ca0"
+}

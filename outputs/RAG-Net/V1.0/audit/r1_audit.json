@@ -1,0 +1,17 @@
+{
+  "sha": "990ad140e35d7abffd3488e85932e2ba1d188fb0",
+  "panels": 400,
+  "trusted_r1_runner_sha256": "6c45995b16948a93f5eac8e91eefe0981b270f5aea75a68f9ccd00f3e4f3a16b",
+  "pilot_and_config_verified": true,
+  "actual_grid_cells": 8000,
+  "fits": 38400,
+  "max_steps": 247,
+  "unique_history_future_roots": 80000,
+  "max_residual": 9.999981658981305e-05,
+  "failed_cap100": 2412,
+  "failed_cap300": 0,
+  "unique_condition_counts": [
+    8
+  ],
+  "manifest_sha256": "b57443831b77c185b01285b1b8610ce916ea011f2b57af837a23f04c6d30e1a6"
+}

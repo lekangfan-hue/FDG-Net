@@ -1,0 +1,14 @@
+{
+  "method": "RAG-Net",
+  "model_seed": 94301,
+  "identical": true,
+  "initialization": "f9685b7994a4c608251938eefaf56db2c7f4f565850a66ad910dc7198ee95d5a",
+  "final_state": "dfe542bd831070a8d2e8eb33acf84217037dc5365d9eacf4ceb27f7ff68d79b7",
+  "schedule": "c49dbd8816603e356bb33c102298feb668e9934bed5b5aa39e5225d466054155",
+  "parameters": 72736,
+  "updates": 24,
+  "skipped": 0,
+  "first_loss": 0.5981175303459167,
+  "last_loss": 0.6999533176422119,
+  "mean_loss": 0.6203267934421698
+}

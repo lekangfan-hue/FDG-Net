@@ -1,0 +1,77 @@
+{
+  "completed": true,
+  "git_sha": "99026fcdd474f25ba08d1faea53d2bb6e61026d3",
+  "started": "2026-12-13T12:45:44.143355+00:00",
+  "ended": "2026-12-13T12:45:47.253571+00:00",
+  "elapsed_seconds": 3.1102195100393146,
+  "sources": {
+    "configs/RAG-Net/reliability.yaml": "7ca00a8b484c1e88646b3b344bcdfcf0767044770ee043c4d4f8d86c7d3b8e27",
+    "fdgnet/rag_net/__init__.py": "ce2af7fb7532e5defd051f463f6aebd52e880372bb1cfba842a79079bc7f8dfa",
+    "fdgnet/rag_net/estimators.py": "3dd52811d3547604b2e39c0989020bb712612b462178dbb207f16815d4a0315a",
+    "fdgnet/rag_net/evaluation.py": "6a65f2dee122b3ecc20f62b0bf3df64acbcc8c2424d698e2ae31fb8425813140",
+    "fdgnet/rag_net/losses.py": "ee51a76d1664351401deda84f82a80902c1f0495a8351c3ca9b7ec4855026314",
+    "fdgnet/rag_net/model.py": "d17a9e56f03a6f2c1110dd13a66ab1d92ed166dfe6145551b9c9b3e4e8418e84",
+    "fdgnet/rag_net/nested_variance.py": "e920b2d9f5488b01b83c824b9bfb452bca1eef9699e23c140f4c82b38492b65d",
+    "fdgnet/rag_net/reliability.py": "6b7b855c648638fb2321dd234117267a345aaf2f4e3fbfd2dfea318ebd317b3f",
+    "fdgnet/rag_net/supervision.py": "81687da364132a7ac9d631f681f801a3b3974e0e55805e1280e09a4f9ac54d0e",
+    "fdgnet/rag_net/training.py": "9dc8b71b9210f04e5e5836e71c43d468103978093a847d76255a001de7bd947c",
+    "experiments/rag_net_v1/__init__.py": "e9ec1e472d64470e9650b9098d9126afc4d284aa598747c4cdd83267e329711f",
+    "experiments/rag_net_v1/build_supervision.py": "fb25aeca43dcef74327db1fe148aaa070bfdb67fe63240e1e1825ae9f25d9fbb",
+    "experiments/rag_net_v1/calibrate.py": "583b4f49c105019a91e4daaa22f24c93a364f6809546953ff36f64df5ad7dcc3",
+    "experiments/rag_net_v1/common.py": "b46cb3092707476647406898844583f56621b8907aab68185d5e8149884d559a",
+    "experiments/rag_net_v1/evaluate.py": "7bde8d3794ddce22d5c76f8a83455598c1bede73f370126454b2239a4ca318d1",
+    "experiments/rag_net_v1/figures.py": "c52bc7bba71f1d871f634509a3226de298ec91191333c50095161d48df21b6ca",
+    "experiments/rag_net_v1/reliability_validation.py": "63aad54dcddaf25fc0be9fdb283cbbe02ffd41f48913bbfe7e0db3853d7a12a7",
+    "experiments/rag_net_v1/repeat.py": "c4334f2af72b651661277b438f0555345476b51b793814d8a39835e14f1decae",
+    "experiments/rag_net_v1/statistical_analysis.py": "0f8bffa12e320ac35d8ff074deeffdf180feeaa870ba06d255cd6a4a0486ab44",
+    "experiments/rag_net_v1/train.py": "187eca0467e676f6a35d7f666f90d5746958424994ace194804e5e26274109b1"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "physical_gpu": "0",
+  "torch": "2.7.1+cu126",
+  "numpy": "1.26.4",
+  "gate_sha": "9fd08c240faad3866370e0be7b4979852dd7ad15900438ca0cff166b7b5a303a",
+  "config_sha": "7a84a620c6cea44e32cf077d90251ad80292efe51c1f283cb9055d546fc41ad5",
+  "split_hash": "4b04bc96857b50d346b85135e04c512fda8ec027aaf4df81e2a47c3e94d78ca0",
+  "train_seeds": [
+    94101,
+    94102,
+    94103,
+    94104
+  ],
+  "test_seeds": [
+    94201,
+    94202
+  ],
+  "training_seeds": [
+    94301,
+    94302
+  ],
+  "runs": 10,
+  "replays": 1,
+  "matching_passed": true,
+  "peak_bytes": 890670592,
+  "reference_passed": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "budget": {
+    "M": 16,
+    "R": 8,
+    "B": 24,
+    "C": 5,
+    "anchors": 96,
+    "train_panels": 12,
+    "triplets": 2016,
+    "history_windows": 36864,
+    "future_trajectories": 92160,
+    "future_draw_calls": 2304,
+    "normalization_trajectories": 24576,
+    "normalization_draw_calls": 96
+  },
+  "metrics_sha": "68a5daa5c04d953c7cd117ea6c6eb598b17c01eef3f0fe72d92b0adfb88dc258"
+}

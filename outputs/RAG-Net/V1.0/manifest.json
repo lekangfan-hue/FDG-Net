@@ -1,0 +1,89 @@
+{
+  "project": "RAG-Net V1.0",
+  "verified": "2026-12-13T12:52:55.894699+00:00",
+  "phase_0_to_4": "complete",
+  "gate_A": "pass",
+  "branch": "rag-net-v1",
+  "theory_sha": "4dfa3b3d781ce34ba93564cb93dfdbcb3ebf87c2",
+  "r1_sha": "990ad140e35d7abffd3488e85932e2ba1d188fb0",
+  "implementation_sha": "99026fcdd474f25ba08d1faea53d2bb6e61026d3",
+  "precommit_stats_head": "990ad140e35d7abffd3488e85932e2ba1d188fb0",
+  "archived_source_hashes_match_implementation": true,
+  "config_sha256": {
+    "configs/RAG-Net/reliability.yaml": "7ca00a8b484c1e88646b3b344bcdfcf0767044770ee043c4d4f8d86c7d3b8e27",
+    "configs/RAG-Net/smoke.yaml": "7a84a620c6cea44e32cf077d90251ad80292efe51c1f283cb9055d546fc41ad5",
+    "configs/trusted_r1/plan.json": "ca1d2cf3dcd9d5a19aa6a287c6dd6e486b721d5024ba006677fd8ec43740ceb7",
+    "configs/V2.3/factorial.yaml": "a1d74f591a843707704b0c8369c2857b6a8bc717f4ac49ed8d7cacf702204ec4",
+    "configs/V2.3.2/theory_validation.yaml": "fe5e64600595594b4d1bae403519627c31b961f3a2ca247a10033d9dec3e2b34"
+  },
+  "python": "3.10.14",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.7.1+cu126",
+  "numpy": "1.26.4",
+  "scale_seed": 94011,
+  "shuffle_seed": 414129,
+  "statistics_seeds": [
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045,
+    2046,
+    2047,
+    2048,
+    2049,
+    2050,
+    2051,
+    2052,
+    2053,
+    2054,
+    2055
+  ],
+  "statistics_split_hash": "7b569ce28a64593ce33619491c3fa49d44f52ea6391d0a26a7be0562e535c5a8",
+  "training_seeds": [
+    94301,
+    94302
+  ],
+  "train_seeds": [
+    94101,
+    94102,
+    94103,
+    94104
+  ],
+  "test_seeds": [
+    94201,
+    94202
+  ],
+  "smoke_split_hash": "4b04bc96857b50d346b85135e04c512fda8ec027aaf4df81e2a47c3e94d78ca0",
+  "statistical_cells": 8000,
+  "unique_random_roots": 160000,
+  "tests_passed": 47,
+  "checkpoints_verified": 10,
+  "panel_metrics_recomputed": 60,
+  "reference_checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "smoke": "completed",
+  "ablations": {
+    "A1": "not_run",
+    "A2": "not_run",
+    "A3": "not_run",
+    "A4": "not_run"
+  },
+  "gate_B_C_D": "not_evaluated",
+  "figure_script": "experiments/rag_net_v1/figures.py",
+  "file_count": 2346,
+  "artifact_index_sha256": "53d56d060dbb431fd149b2893a76e8d95b98bd0bc76c6af205d05615c16bf6f6",
+  "gate_sha256": "9fd08c240faad3866370e0be7b4979852dd7ad15900438ca0cff166b7b5a303a",
+  "r1_input_manifest_sha256": "b57443831b77c185b01285b1b8610ce916ea011f2b57af837a23f04c6d30e1a6"
+}
