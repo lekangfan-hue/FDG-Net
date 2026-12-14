@@ -1,0 +1,5 @@
+# Keep each local run and its checkpoints in the worktree.
+/pilot/*/*
+!/pilot/*/run.json
+/replicates/*/*
+!/replicates/*/run.json
