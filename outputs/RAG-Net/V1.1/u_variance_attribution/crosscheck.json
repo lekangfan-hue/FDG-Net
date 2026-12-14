@@ -1,0 +1,8 @@
+{
+  "verified": true,
+  "comparisons": 7,
+  "exact_permutations_per_comparison": 1073741824,
+  "max_accuracy_error": 1.1102230246251565e-16,
+  "raw_panel_predictions": 8400,
+  "manifest_sha256": "a927e5c5eda83f12becb70992cd45f784a571e9c176009d3cef4095a740fc745"
+}

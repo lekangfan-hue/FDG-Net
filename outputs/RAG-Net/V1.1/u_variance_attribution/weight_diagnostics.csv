@@ -1,0 +1,4 @@
+method,anchors,changed_terms,constant_anchors,unchanged_anchors,least_changed,change_rate,unchanged_nonconstant
+U-Future-Variance,28800,576160,0,0,14,0.9526455026455026,0
+U-History-Variance,28800,462295,28,33,0,0.7643766534391534,5
+U-Variance,28800,576186,0,0,14,0.952688492063492,0
