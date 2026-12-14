@@ -14,3 +14,19 @@
 正式配置和运行代码在收集正式结果之前已提交到本地 Git。参考失败不会触发更换种子或选择性重训。
 
 [冻结配置](../../../configs/RAG-Net/phase5_a1_a3.yaml) · [运行代码](../../../experiments/rag_net_phase5/run.py) · [分析代码](../../../experiments/rag_net_phase5/analyze.py)
+
+## 复现
+
+在研究工作树根目录执行。需要可读的 Phase 4 Gate A 归档和 RTX 4090。原运行把 20 个种子按序分给四个进程，两张卡各运行两个进程。单卡可顺序执行同一设计。完整复跑可使用独立工作树保存新结果。运行回执标注每组的内容哈希，重复执行同一组时校验已完成结果。
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+export CUDA_VISIBLE_DEVICES=0
+rag_python=../FDG-Net/.venv/bin/python
+"$rag_python" -Bu -m experiments.rag_net_phase5.run --pilot
+"$rag_python" -Bu -m experiments.rag_net_phase5.run
+"$rag_python" -Bu -m experiments.rag_net_phase5.analyze
+"$rag_python" -Bu -m experiments.rag_net_phase5.figures
+```
+
+监督数组、参考、嵌入、检查点和逐组训练日志保存在本地。可用每组 `run.json` 校验。分析脚本从嵌入及测试参考重算逐面板指标，核对训练预算一致以及各组随机根互异。

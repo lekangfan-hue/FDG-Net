@@ -1,9 +1,7 @@
 # A3 · 可靠性增益归因
 
-**未启动。** 五方法小测用于程序检查，未做正式推断。共同标签下简单间隔占优是必须保留的负结果。
+**已完成。** 20 组独立数据上，RAG-Net 的同工况排序准确率为 68.25%，U-Hard 为 68.26%，U-Shuffled 为 68.60%。RAG-Net 与 U-Hard 的差异区间跨零，比 U-Shuffled 低 0.36 个百分点，Holm 校正后 p 为 0.00143。Gate B、C 均未通过。
 
-后续保留 U-Hard、U-Gap、U-Variance、U-Cantelli、RAG-Net、U-Shuffled、U-Agreement 与 U-Hard-Split。尤其需要同时检查两个方向不一致时的删除效应、间隔筛选及方差缩放。对 U-Shuffled 仅在可见分层内成对置换，不按 Oracle 桶置换。
+RAG-Net 高于 U-Gap 和 U-Gap-Agreement。两种间隔评分只保留约 115/168 的训练 ESS，RAG-Net 为 154.20，U-Shuffled 与之相同。U-Variance 的表现为 69.96%，领先 RAG-Net 1.71 个百分点，方向在 20/20 组一致。纯方差加权的直接归因仍需用其自身的置换对照复验。
 
-若 RAG-Net 只胜过等权，不能将增益归于方差。若不能胜过匹配置换，也无法确立对具体监督关系分配权重的价值。参见[配对方案](08_STATISTICAL_EVIDENCE.md)。
-
-[返回结论](FINAL_RESEARCH_REPORT.md)
+[Phase 5 正式报告及配对区间](PHASE5_A1_A3_RESULTS.md) · [Phase 3 标签风险结果](02_RELIABILITY_VALIDATION.md)
