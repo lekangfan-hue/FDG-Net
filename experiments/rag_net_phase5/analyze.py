@@ -7,7 +7,7 @@ from experiments.rag_net_v1.common import digest, git, utc, write_csv, write_jso
 from experiments.rag_net_v1.evaluate import metrics
 from experiments.rag_net_v1.train import GATE
 from experiments.v2_3_2_theory_validation.statistical_tests import interval, adjust, PLAN as BOOT
-from .design import DEST, METHODS, PLAN, SEEDS, SPEC, fingerprint
+from .design import DEST, METHODS, PILOT, PLAN, SEEDS, SPEC, fingerprint
 from .run import check_runs
 
 
@@ -70,9 +70,23 @@ def read_runs():
         scores.append(result)
         reference.append(ref.assign(data_replication=seed))
         recs.append(record)
-    assert len({r["commit"] for r in recs})==1
     return (pd.concat(run_frames,ignore_index=True),pd.concat(scores,ignore_index=True),
             pd.concat(reference,ignore_index=True),recs,len(roots),pd.DataFrame(supervision))
+
+
+def audit_code(recs):
+    """Allow report commits during training only if all training sources are unchanged."""
+    pilot = json.loads((DEST/"pilot"/str(PILOT)/"run.json").read_text())
+    freeze = pilot["commit"]
+    assert pilot["sources"]==fingerprint()
+    code = ["configs","fdgnet","experiments/rag_net_v1","experiments/v2_3_finite_sample_geometry",
+            "experiments/v2_3_1_robustness","experiments/v2_3_2_theory_validation",
+            "experiments/rag_net_phase5/design.py","experiments/rag_net_phase5/run.py"]
+    heads = sorted({r["commit"] for r in recs})
+    for head in heads:
+        assert not git("diff","--name-only",freeze,head,"--",*code)
+    assert not git("diff","--name-only",freeze,"--",*code)
+    return freeze,heads
 
 
 def seed_means(scores, strata=()):
@@ -132,6 +146,7 @@ def gates(effects):
 def main():
     assert BOOT["bootstrap_seed"]==PLAN["bootstrap_seed"] and BOOT["bootstrap_replicates"]==PLAN["bootstrap_draws"]
     runs, scores, reference, recs, roots, supervision = read_runs()
+    freeze,heads = audit_code(recs)
     macro = seed_means(scores)
     per_mechanism = seed_means(scores,("mechanism",))
     passed = seed_means(scores[scores.reference_passed])
@@ -148,7 +163,7 @@ def main():
     for name,frame in observed:
         write_csv(DEST/(name+".csv"),frame)
     manifest = dict(complete=True,generated=utc(),analysis_commit=git("rev-parse","HEAD"),
-        training_commit=recs[0]["commit"],source_hashes=fingerprint(),
+        training_commit=freeze,run_completion_heads=heads,source_hashes=fingerprint(),
         gate_a_sha256=digest(GATE),config_sha256=digest(SPEC),data_replications=list(SEEDS),
         training_model_seeds=PLAN["model_seeds"],budgets=recs[0]["budget"],unique_sampling_roots=roots,
         runs=len(runs),test_panels=len(reference),reference_failures=int((~reference.passed).sum()),
