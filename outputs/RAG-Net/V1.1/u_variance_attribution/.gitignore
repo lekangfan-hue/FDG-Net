@@ -1,0 +1,5 @@
+/pilot/*/*
+!/pilot/*/run.json
+!/pilot/*/replay.json
+/replicates/*/*
+!/replicates/*/run.json

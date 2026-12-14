@@ -1,0 +1,41 @@
+version: RAG-Net-V1.1
+base: 908f85a2389646891dd62e276303972a98e9ae44
+pilot_data_seed: 1300
+data_seeds: [1301,1330]
+seed_audit: "No collision in frozen repository and adjacent experiment manifests."
+panel_seed_stride: 100
+train_panel_offsets: [0,23]
+test_panel_offsets: [60,63]
+mechanisms: [gaussian, gaussian_mixture, student_t, garch, rs_var]
+dimension: 4
+contexts_per_panel: 8
+B: 24
+C: 5
+M: 32
+R: 32
+model_seeds: [126001,126002]
+encoder: {hidden_dim: 64, num_heads: 4, num_layers: 2, patch_size: 4, patch_stride: 2, dropout: 0.1}
+embedding_dim: 32
+optimizer: {lr: 0.001, weight_decay: 0.0001}
+temperature: 0.15
+epochs: 16
+panels_per_batch: 12
+updates: 160
+parameters: 72736
+reference_draws_per_stream: [4096,8192]
+primary_metric: within_condition_pairwise_accuracy
+secondary_metrics: [within_condition_spearman, kendall_tau, stable_pairwise_accuracy, near_tie_error, stable_near_tie_error, small_gap_error, medium_gap_error, large_gap_error]
+model_selection: final_epoch_only
+shuffle_seed: 126103
+bootstrap_seed: 126104
+bootstrap_draws: 10000
+min_positive: 24
+alpha: 0.05
+comparisons:
+  - [U-Variance,U-Hard]
+  - [U-Variance,U-Variance-Shuffled]
+  - [U-Variance-Shuffled,U-Hard]
+  - [U-History-Variance,U-History-Shuffled]
+  - [U-Future-Variance,U-Future-Shuffled]
+  - [U-Variance,U-History-Variance]
+  - [U-Variance,U-Future-Variance]
