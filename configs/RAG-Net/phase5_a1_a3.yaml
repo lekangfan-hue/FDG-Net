@@ -1,0 +1,44 @@
+version: rag-v1-phase5-a1-a3
+phase4_commit: 71f35e038710da2618b00b9d6d7b14ae08ba71eb
+mechanisms: [gaussian, gaussian_mixture, student_t, garch, rs_var]
+dimension: 4
+contexts_per_panel: 8
+M: 32
+R: 32
+B: 24
+C: 5
+data_seeds: [1201, 1220]
+pilot_data_seed: 1200
+panel_seed_stride: 100
+train_panel_offsets: [0, 23]
+test_panel_offsets: [60, 63]
+model_seeds: [125001, 125002]
+epochs: 16
+panels_per_batch: 12
+reference_draws_per_stream: [4096, 8192]
+primary_metric: within_condition_pairwise_accuracy
+methods:
+  V-Hard: [V, uniform]
+  U-Hard: [U, uniform]
+  V-RAG: [V, cantelli_cross_fitted]
+  RAG-Net: [U, cantelli_cross_fitted]
+  U-Gap: [U, gap_only]
+  U-Variance: [U, variance_only]
+  U-Cantelli: [U, cantelli_plugin]
+  U-Shuffled: [U, shuffled_reliability]
+  U-Agreement: [U, agreement]
+  U-Hard-Split: [U, uniform_split]
+  U-Gap-Agreement: [U, gap_agreement]
+primary_comparisons:
+  A1: [[U-Hard, V-Hard], [RAG-Net, U-Hard], [V-RAG, V-Hard], [RAG-Net, V-RAG]]
+  A3: [[RAG-Net, U-Hard], [RAG-Net, U-Gap], [RAG-Net, U-Cantelli], [RAG-Net, U-Agreement], [RAG-Net, U-Shuffled]]
+diagnostic_comparisons:
+  - [RAG-Net, U-Variance]
+  - [RAG-Net, U-Hard-Split]
+  - [RAG-Net, U-Gap-Agreement]
+  - [U-Agreement, U-Hard]
+  - [U-Gap-Agreement, U-Agreement]
+  - [U-Cantelli, U-Gap]
+alpha: 0.05
+bootstrap_draws: 2000
+bootstrap_seed: 23604
