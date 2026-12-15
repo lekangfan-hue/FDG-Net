@@ -1,0 +1,802 @@
+{
+  "complete": true,
+  "pilot": false,
+  "seed": 1416,
+  "commit": "abe0ea51314037af43d11fa00d1c07c9432b6905",
+  "sources": {
+    "configs/RAG-Net/phase6_hierarchical_attribution.yaml": "0dad1daae27ed0b7d09da28339410d168d96a4e36d75fbfbdb0926e6d9bf13bb",
+    "tests/test_hierarchical_attribution.py": "28f9d32197e3151976a28ddcee07d91fc38b56a5da793203ce7ed31bea82b79c",
+    "fdgnet/rag_net/hierarchical_attribution.py": "1ac1eeec6b0443a07fca6699b006c5ff58503ee95163e98fe83e967cda43f510",
+    "experiments/rag_net_hierarchical_attribution/design.py": "f727f4b8f148a12cd0c6e6457d821e9a94cbfb7f26792b550b833063d09ceae2",
+    "experiments/rag_net_hierarchical_attribution/run.py": "02f899c1a6e68b5094c9f2729aad2b55112918332568027defa0b80b31e07318",
+    "experiments/rag_net_hierarchical_attribution/verify_run.py": "3ce9c9e7e109d3981b19ef4e7a4c01ab0eb19820185c6f932f5dc4575d858259",
+    "experiments/rag_net_hierarchical_attribution/audit.py": "6692cee53f5a48697ccdedc3485d4f9f9c9cb082a5a691d35720c87f85ad3142",
+    "experiments/rag_net_hierarchical_attribution/inference.py": "509abe443e1754768284dc45e92fcf7135dce859d6072095ade1cf9a12da6440",
+    "experiments/rag_net_hierarchical_attribution/crosscheck.py": "ac98cdc79a020ce385dd44adddff3e2adcb5fab6cb39ee154a0251c9625ee96e",
+    "experiments/rag_net_hierarchical_attribution/diagnostics.py": "98fded433ee661a1313996432b215e293bc0df71cedaa1b59728d44f5bc5c6cb",
+    "experiments/rag_net_hierarchical_attribution/gate.py": "d9bc16466dd972d6e106c858bd108aaddfcebbeffa55903ab58fa4575e383911"
+  },
+  "config_sha": "0dad1daae27ed0b7d09da28339410d168d96a4e36d75fbfbdb0926e6d9bf13bb",
+  "train_sha": "9dd9fbd0918a50f41e9de7659af2275d0da738798bde3056a400cebc5267dd42",
+  "split_hash": "e7a33d66d25b4fc7976cc7690c4edb54e35e0bb580ab2873050dd0398f452adf",
+  "started": "2026-12-15T08:51:54.005004+00:00",
+  "finished": "2026-12-15T08:52:59.518026+00:00",
+  "seconds": 65.5130320249591,
+  "device": "NVIDIA GeForce RTX 4090",
+  "physical_gpu": "1",
+  "torch": "2.7.1+cu126",
+  "numpy": "1.26.4",
+  "model_seeds": [
+    126001,
+    126002
+  ],
+  "budget": {
+    "M": 32,
+    "R": 32,
+    "B": 24,
+    "C": 5,
+    "train_panels": 120,
+    "anchors": 960,
+    "triplets": 20160,
+    "history_windows": 737280,
+    "future_trajectories": 3686400,
+    "future_draw_calls": 23040,
+    "normalization_draws": 245760
+  },
+  "updates": 1920,
+  "models": 12,
+  "checkpoints_reloaded": 12,
+  "train_keys": [
+    [
+      "gaussian",
+      4,
+      141600
+    ],
+    [
+      "gaussian",
+      4,
+      141601
+    ],
+    [
+      "gaussian",
+      4,
+      141602
+    ],
+    [
+      "gaussian",
+      4,
+      141603
+    ],
+    [
+      "gaussian",
+      4,
+      141604
+    ],
+    [
+      "gaussian",
+      4,
+      141605
+    ],
+    [
+      "gaussian",
+      4,
+      141606
+    ],
+    [
+      "gaussian",
+      4,
+      141607
+    ],
+    [
+      "gaussian",
+      4,
+      141608
+    ],
+    [
+      "gaussian",
+      4,
+      141609
+    ],
+    [
+      "gaussian",
+      4,
+      141610
+    ],
+    [
+      "gaussian",
+      4,
+      141611
+    ],
+    [
+      "gaussian",
+      4,
+      141612
+    ],
+    [
+      "gaussian",
+      4,
+      141613
+    ],
+    [
+      "gaussian",
+      4,
+      141614
+    ],
+    [
+      "gaussian",
+      4,
+      141615
+    ],
+    [
+      "gaussian",
+      4,
+      141616
+    ],
+    [
+      "gaussian",
+      4,
+      141617
+    ],
+    [
+      "gaussian",
+      4,
+      141618
+    ],
+    [
+      "gaussian",
+      4,
+      141619
+    ],
+    [
+      "gaussian",
+      4,
+      141620
+    ],
+    [
+      "gaussian",
+      4,
+      141621
+    ],
+    [
+      "gaussian",
+      4,
+      141622
+    ],
+    [
+      "gaussian",
+      4,
+      141623
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141600
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141601
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141602
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141603
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141604
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141605
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141606
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141607
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141608
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141609
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141610
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141611
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141612
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141613
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141614
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141615
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141616
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141617
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141618
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141619
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141620
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141621
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141622
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141623
+    ],
+    [
+      "student_t",
+      4,
+      141600
+    ],
+    [
+      "student_t",
+      4,
+      141601
+    ],
+    [
+      "student_t",
+      4,
+      141602
+    ],
+    [
+      "student_t",
+      4,
+      141603
+    ],
+    [
+      "student_t",
+      4,
+      141604
+    ],
+    [
+      "student_t",
+      4,
+      141605
+    ],
+    [
+      "student_t",
+      4,
+      141606
+    ],
+    [
+      "student_t",
+      4,
+      141607
+    ],
+    [
+      "student_t",
+      4,
+      141608
+    ],
+    [
+      "student_t",
+      4,
+      141609
+    ],
+    [
+      "student_t",
+      4,
+      141610
+    ],
+    [
+      "student_t",
+      4,
+      141611
+    ],
+    [
+      "student_t",
+      4,
+      141612
+    ],
+    [
+      "student_t",
+      4,
+      141613
+    ],
+    [
+      "student_t",
+      4,
+      141614
+    ],
+    [
+      "student_t",
+      4,
+      141615
+    ],
+    [
+      "student_t",
+      4,
+      141616
+    ],
+    [
+      "student_t",
+      4,
+      141617
+    ],
+    [
+      "student_t",
+      4,
+      141618
+    ],
+    [
+      "student_t",
+      4,
+      141619
+    ],
+    [
+      "student_t",
+      4,
+      141620
+    ],
+    [
+      "student_t",
+      4,
+      141621
+    ],
+    [
+      "student_t",
+      4,
+      141622
+    ],
+    [
+      "student_t",
+      4,
+      141623
+    ],
+    [
+      "garch",
+      4,
+      141600
+    ],
+    [
+      "garch",
+      4,
+      141601
+    ],
+    [
+      "garch",
+      4,
+      141602
+    ],
+    [
+      "garch",
+      4,
+      141603
+    ],
+    [
+      "garch",
+      4,
+      141604
+    ],
+    [
+      "garch",
+      4,
+      141605
+    ],
+    [
+      "garch",
+      4,
+      141606
+    ],
+    [
+      "garch",
+      4,
+      141607
+    ],
+    [
+      "garch",
+      4,
+      141608
+    ],
+    [
+      "garch",
+      4,
+      141609
+    ],
+    [
+      "garch",
+      4,
+      141610
+    ],
+    [
+      "garch",
+      4,
+      141611
+    ],
+    [
+      "garch",
+      4,
+      141612
+    ],
+    [
+      "garch",
+      4,
+      141613
+    ],
+    [
+      "garch",
+      4,
+      141614
+    ],
+    [
+      "garch",
+      4,
+      141615
+    ],
+    [
+      "garch",
+      4,
+      141616
+    ],
+    [
+      "garch",
+      4,
+      141617
+    ],
+    [
+      "garch",
+      4,
+      141618
+    ],
+    [
+      "garch",
+      4,
+      141619
+    ],
+    [
+      "garch",
+      4,
+      141620
+    ],
+    [
+      "garch",
+      4,
+      141621
+    ],
+    [
+      "garch",
+      4,
+      141622
+    ],
+    [
+      "garch",
+      4,
+      141623
+    ],
+    [
+      "rs_var",
+      4,
+      141600
+    ],
+    [
+      "rs_var",
+      4,
+      141601
+    ],
+    [
+      "rs_var",
+      4,
+      141602
+    ],
+    [
+      "rs_var",
+      4,
+      141603
+    ],
+    [
+      "rs_var",
+      4,
+      141604
+    ],
+    [
+      "rs_var",
+      4,
+      141605
+    ],
+    [
+      "rs_var",
+      4,
+      141606
+    ],
+    [
+      "rs_var",
+      4,
+      141607
+    ],
+    [
+      "rs_var",
+      4,
+      141608
+    ],
+    [
+      "rs_var",
+      4,
+      141609
+    ],
+    [
+      "rs_var",
+      4,
+      141610
+    ],
+    [
+      "rs_var",
+      4,
+      141611
+    ],
+    [
+      "rs_var",
+      4,
+      141612
+    ],
+    [
+      "rs_var",
+      4,
+      141613
+    ],
+    [
+      "rs_var",
+      4,
+      141614
+    ],
+    [
+      "rs_var",
+      4,
+      141615
+    ],
+    [
+      "rs_var",
+      4,
+      141616
+    ],
+    [
+      "rs_var",
+      4,
+      141617
+    ],
+    [
+      "rs_var",
+      4,
+      141618
+    ],
+    [
+      "rs_var",
+      4,
+      141619
+    ],
+    [
+      "rs_var",
+      4,
+      141620
+    ],
+    [
+      "rs_var",
+      4,
+      141621
+    ],
+    [
+      "rs_var",
+      4,
+      141622
+    ],
+    [
+      "rs_var",
+      4,
+      141623
+    ]
+  ],
+  "test_keys": [
+    [
+      "gaussian",
+      4,
+      141660
+    ],
+    [
+      "gaussian",
+      4,
+      141661
+    ],
+    [
+      "gaussian",
+      4,
+      141662
+    ],
+    [
+      "gaussian",
+      4,
+      141663
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141660
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141661
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141662
+    ],
+    [
+      "gaussian_mixture",
+      4,
+      141663
+    ],
+    [
+      "student_t",
+      4,
+      141660
+    ],
+    [
+      "student_t",
+      4,
+      141661
+    ],
+    [
+      "student_t",
+      4,
+      141662
+    ],
+    [
+      "student_t",
+      4,
+      141663
+    ],
+    [
+      "garch",
+      4,
+      141660
+    ],
+    [
+      "garch",
+      4,
+      141661
+    ],
+    [
+      "garch",
+      4,
+      141662
+    ],
+    [
+      "garch",
+      4,
+      141663
+    ],
+    [
+      "rs_var",
+      4,
+      141660
+    ],
+    [
+      "rs_var",
+      4,
+      141661
+    ],
+    [
+      "rs_var",
+      4,
+      141662
+    ],
+    [
+      "rs_var",
+      4,
+      141663
+    ]
+  ],
+  "em_fits": 2880,
+  "max_steps": 93,
+  "max_residual": 9.999472132157794e-05,
+  "cv": 3.918603077338287e-06,
+  "reference_passed": 20,
+  "sizes": {
+    "Anchor-Shuffle_126001.pt": 305144,
+    "Anchor-Shuffle_126002.pt": 305144,
+    "Global-Shuffle_126001.pt": 305144,
+    "Global-Shuffle_126002.pt": 305144,
+    "Mechanism-Shuffle_126001.pt": 305331,
+    "Mechanism-Shuffle_126002.pt": 305331,
+    "Panel-Shuffle_126001.pt": 305103,
+    "Panel-Shuffle_126002.pt": 305103,
+    "U-Hard_126001.pt": 304816,
+    "U-Hard_126002.pt": 304816,
+    "U-Variance_126001.pt": 304980,
+    "U-Variance_126002.pt": 304980,
+    "embeddings.npz": 230465,
+    "gradients.npz": 3253653,
+    "panel_metrics.csv": 76574,
+    "reference.json": 14514,
+    "reference.npz": 70786,
+    "runs.csv": 7503,
+    "steps.csv": 103303,
+    "train.npz": 17577082
+  },
+  "files": {
+    "Anchor-Shuffle_126001.pt": "f6d1173dbd76e7781640437659f8a9256d2da7efd8dd035ab4b12a67d16b586c",
+    "Anchor-Shuffle_126002.pt": "7b04251720bf3438675122878a91cbcd03013ace5db84319e7c112d3b0e49f56",
+    "Global-Shuffle_126001.pt": "e11cb5514a5d06d9aa9f0657c7d47b9989d1917105a4a62ca3b4491d5e9b54e5",
+    "Global-Shuffle_126002.pt": "3ae26bc1cb4ae8b84af2db3d8b11abcccd1528f929290255cd7af636358d1c8b",
+    "Mechanism-Shuffle_126001.pt": "f0e9dfa8258ff546b7c92ff627833464e2ed5f1e52d31e4b6cb1d40ce06883ea",
+    "Mechanism-Shuffle_126002.pt": "a5357621010300955d205661744a1f3f02f03a4fc96bda5d6797e2147f339696",
+    "Panel-Shuffle_126001.pt": "3ad59665d14d18fae4143d7bf67a8f9e4c8b5673543cd644c9e75548da6b43eb",
+    "Panel-Shuffle_126002.pt": "820f2c0653dc367157c2b8a379078dd4cf0732d3582702eb85ceaab9a8cc73b8",
+    "U-Hard_126001.pt": "08839341f49cbbed6408a9f85530aa0296afa32ec070f4d8b9d9f1e75b577d23",
+    "U-Hard_126002.pt": "86f85e28b29821724de19c6627b644214209443d51adf476d3b71635abce901c",
+    "U-Variance_126001.pt": "0fa69927fdb8c802a85413bb4f33b7fd75fd56b5f4aeb678deff4a239dc58edd",
+    "U-Variance_126002.pt": "a09f3167f58021983fb9afe3a87bea4c312073ab5c5376613d5588f2cab743b4",
+    "embeddings.npz": "8430869eaea4a01f86909e35b4d7c4560da2ec02f5f41e5d44e6c61060998afc",
+    "gradients.npz": "6157887e00f8df70ad2227919a74b2027be0d9f03ebd8893a33d06af03b64654",
+    "panel_metrics.csv": "2aecab36d48bda81a83e639a757506ea3d4275bd2a92770298633ea5e4bd03df",
+    "reference.json": "b37402b25724a10c90257209fbf7beefbeb56b94141648716ac362b8081a5e01",
+    "reference.npz": "a2017bfa256f9a590fb1dadef7bd913f4bb9defc5bbad1a5464c9c6ba59878aa",
+    "runs.csv": "3cb2132e08c086b21b8409487af7591f3029f0b7be4368c2d528937718893d25",
+    "steps.csv": "cccc724aef05e67402a07ea6f57a76da9a2d5245ada4c8d4d7ec63dbb88acb62",
+    "train.npz": "9dd9fbd0918a50f41e9de7659af2275d0da738798bde3056a400cebc5267dd42"
+  }
+}
