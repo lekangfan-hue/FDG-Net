@@ -1,0 +1,18 @@
+{
+  "base": "f804f3f9f1e81865c06bc237a6043545f848ed02",
+  "tracked_paths": 6153,
+  "additional_files": 29920,
+  "counts": {
+    "source_or_text": 522,
+    "yaml": 7890,
+    "json": 24371,
+    "csv": 370
+  },
+  "data_seeds": [
+    1400,
+    1430
+  ],
+  "seed_and_panel_keys": 899,
+  "hits": 0,
+  "examples": []
+}

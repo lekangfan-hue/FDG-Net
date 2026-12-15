@@ -1,0 +1,32 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0 -- /home/xyl001/zjy_work/FDG-Net-phase6/../FDG-Net/.venv/bin/python
+rootdir: /home/xyl001/zjy_work/FDG-Net-phase6
+configfile: pyproject.toml
+collecting ... collected 24 items
+
+tests/test_hierarchical_attribution.py::test_original_and_directions PASSED [  4%]
+tests/test_hierarchical_attribution.py::test_group_boundaries[anchor] PASSED [  8%]
+tests/test_hierarchical_attribution.py::test_group_boundaries[panel] PASSED [ 12%]
+tests/test_hierarchical_attribution.py::test_group_boundaries[mechanism] PASSED [ 16%]
+tests/test_hierarchical_attribution.py::test_group_boundaries[global] PASSED [ 20%]
+tests/test_hierarchical_attribution.py::test_determinism[anchor] PASSED  [ 25%]
+tests/test_hierarchical_attribution.py::test_determinism[panel] PASSED   [ 29%]
+tests/test_hierarchical_attribution.py::test_determinism[mechanism] PASSED [ 33%]
+tests/test_hierarchical_attribution.py::test_determinism[global] PASSED  [ 37%]
+tests/test_hierarchical_attribution.py::test_reject_replication_axis PASSED [ 41%]
+tests/test_hierarchical_attribution.py::test_reject_invalid PASSED       [ 45%]
+tests/test_hierarchical_attribution.py::test_decomposition_unbalanced PASSED [ 50%]
+tests/test_hierarchical_attribution.py::test_batch_stats[anchor] PASSED  [ 54%]
+tests/test_hierarchical_attribution.py::test_batch_stats[panel] PASSED   [ 58%]
+tests/test_hierarchical_attribution.py::test_batch_stats[mechanism] PASSED [ 62%]
+tests/test_hierarchical_attribution.py::test_batch_stats[global] PASSED  [ 66%]
+tests/test_hierarchical_attribution.py::test_no_test_leakage PASSED      [ 70%]
+tests/test_hierarchical_attribution.py::test_additive PASSED             [ 75%]
+tests/test_hierarchical_attribution.py::test_sign_flip PASSED            [ 79%]
+tests/test_hierarchical_attribution.py::test_equal_budgets_and_labels PASSED [ 83%]
+tests/test_hierarchical_attribution.py::test_initialization_schedule PASSED [ 87%]
+tests/test_hierarchical_attribution.py::test_replay PASSED               [ 91%]
+tests/test_hierarchical_attribution.py::test_checkpoint PASSED           [ 95%]
+tests/test_hierarchical_attribution.py::test_panel_reconstruction PASSED [100%]
+
+============================== 24 passed in 1.49s ==============================
