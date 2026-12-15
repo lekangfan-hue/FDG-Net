@@ -1,0 +1,16 @@
+{
+  "identical_steps_states_and_gradients": [
+    "U-Hard_126001",
+    "U-Variance_126001",
+    "Anchor-Shuffle_126001",
+    "Panel-Shuffle_126001",
+    "Mechanism-Shuffle_126001",
+    "Global-Shuffle_126001",
+    "U-Hard_126002",
+    "U-Variance_126002",
+    "Anchor-Shuffle_126002",
+    "Panel-Shuffle_126002",
+    "Mechanism-Shuffle_126002",
+    "Global-Shuffle_126002"
+  ]
+}
