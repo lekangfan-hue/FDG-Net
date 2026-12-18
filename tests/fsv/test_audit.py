@@ -64,3 +64,9 @@ def test_correct_mixed():
     pred=np.array([1,-1,1,0,1])
     c=correction(y,t,pred)
     assert c["excluded"]==3 and c["net"]==.5
+
+def test_exact_boundary_half_credit():
+    from experiments.rag_net_variance_attribution.crosscheck import exact_probability
+    k=np.arange(-14,16)
+    x=(.69+k/13440)-.69
+    assert estimate(pd.Series(x,index=SEEDS))["p"]==exact_probability(k)

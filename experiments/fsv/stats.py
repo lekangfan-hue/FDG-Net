@@ -10,10 +10,18 @@ def estimate(d):
     x=d.to_numpy(float)
     assert np.isfinite(x).all()
     x[np.abs(x)<1e-14]=0
+    # Integer half-credit lattice for 20 panels x 168 triplets x two models
+    # and one or three worlds. Avoid splitting exact sign-flip boundary ties.
+    lattice=x*40320
+    counts=np.rint(lattice)
+    statistic=x
+    if np.max(np.abs(lattice-counts))<1e-9:
+        statistic=counts
+        x=counts/40320
     low,high=np.quantile(x[BOOT].mean(1),[.025,.975])
     sd=x.std(ddof=1)
     return dict(n=len(x),mean=x.mean(),sd=sd,low=low,high=high,dz=x.mean()/sd if sd else np.nan,
-                p=exact_sign_flip(x),positive=(x>0).sum(),ties=(x==0).sum(),win_rate=(x>0).mean())
+                p=exact_sign_flip(statistic),positive=(x>0).sum(),ties=(x==0).sum(),win_rate=(x>0).mean())
 
 
 def family(key,deltas):
