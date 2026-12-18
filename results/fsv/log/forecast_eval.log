@@ -1,0 +1,40 @@
+    dataset      task control      mean       sd  n_periods  positive       low      high        p        dz  primary     holm
+electricity      head      M2  0.006723 0.031454         30        21 -0.011817  0.022689 0.455354  0.213729     True 1.000000
+electricity retrieval      M2 -0.000345 0.011773         30        17 -0.006049  0.005230 0.908709 -0.029324     True 1.000000
+    traffic      head      M2  0.022455 0.017387         30        29  0.017861  0.027548 0.000100  1.291479    False 0.001600
+    traffic retrieval      M2  0.011569 0.022715         30        20  0.004205  0.020197 0.005299  0.509315    False 0.026497
+    weather      head      M2 -0.064716 0.055930         30         1 -0.093581 -0.038971 0.000100 -1.157094     True 0.003200
+    weather retrieval      M2  0.002266 0.072652         30        12 -0.033673  0.042578 0.907609  0.031186     True 1.000000
+electricity task          head  retrieval
+method                       
+M1          2.4437     1.9312
+M2          2.4403     1.9309
+M3          2.4315     1.9295
+M6          2.4374     1.9306
+M8          2.4336     1.9313
+SimTS       2.4590     1.8838
+Supervised  2.2776     1.8863
+TS2Vec      2.5835     2.1166
+Teacher     2.5569     1.9219
+weather task          head  retrieval
+method                       
+M1          1.7050     2.4637
+M2          1.7053     2.4632
+M3          1.7054     2.4665
+M6          1.7043     2.4629
+M8          1.7700     2.4610
+SimTS       1.1545     2.2983
+Supervised  1.5854     2.3893
+TS2Vec      1.2617     2.3118
+Teacher     0.8307     2.1148
+traffic task          head  retrieval
+method                       
+M1          3.4303     2.7093
+M2          3.4308     2.7092
+M3          3.4285     2.7072
+M6          3.4289     2.7131
+M8          3.4083     2.6976
+SimTS       3.4709     2.5135
+Supervised  3.0183     2.4803
+TS2Vec      3.3483     2.5281
+Teacher     3.5956     2.6723
