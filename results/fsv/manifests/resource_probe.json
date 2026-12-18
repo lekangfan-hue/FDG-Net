@@ -1,0 +1,21 @@
+{
+  "s": 1501,
+  "world": "grid",
+  "M": 8,
+  "R": 8,
+  "panels": 145,
+  "samples": 1113600,
+  "history_windows": 222720,
+  "train_draws": 921600,
+  "shared_draws": 17817600,
+  "shared_seconds": 30.070120334625244,
+  "score_seconds": 0.13673686981201172,
+  "energy_seconds": 0.47640109062194824,
+  "em_max": 36,
+  "em_residual": 9.999021707918221e-05,
+  "rss_mb": 1137.5078125,
+  "gpu_mb": 200.0703125,
+  "files": {
+    "A8_8.npz": "a870104a570b0dec48266af38681bf7a20ffb16bb1d2afcfb71495db06448f87"
+  }
+}

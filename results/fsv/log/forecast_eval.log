@@ -6,7 +6,7 @@ electricity retrieval      M2 -0.000345 0.011773         30        17 -0.006049 
     weather      head      M2 -0.064716 0.055930         30         1 -0.093581 -0.038971 0.000100 -1.157094     True 0.003200
     weather retrieval      M2  0.002266 0.072652         30        12 -0.033673  0.042578 0.907609  0.031186     True 1.000000
 electricity task          head  retrieval
-method                       
+method
 M1          2.4437     1.9312
 M2          2.4403     1.9309
 M3          2.4315     1.9295
@@ -17,7 +17,7 @@ Supervised  2.2776     1.8863
 TS2Vec      2.5835     2.1166
 Teacher     2.5569     1.9219
 weather task          head  retrieval
-method                       
+method
 M1          1.7050     2.4637
 M2          1.7053     2.4632
 M3          1.7054     2.4665
@@ -28,7 +28,7 @@ Supervised  1.5854     2.3893
 TS2Vec      1.2617     2.3118
 Teacher     0.8307     2.1148
 traffic task          head  retrieval
-method                       
+method
 M1          3.4303     2.7093
 M2          3.4308     2.7092
 M3          3.4285     2.7072

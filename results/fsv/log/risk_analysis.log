@@ -13,7 +13,7 @@ train  True      3600
 val    True       150
 dtype: int64
                   low_disagreement  high_disagreement
-mechanism                                            
+mechanism
 garch                     0.005788           0.002931
 gaussian                       NaN                NaN
 gaussian_mixture               NaN                NaN
