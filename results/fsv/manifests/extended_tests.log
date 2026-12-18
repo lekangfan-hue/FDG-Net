@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0 -- /home/xyl001/zjy_work/FDG-Net-fsv/../FDG-Net/.venv/bin/python
+rootdir: /home/xyl001/zjy_work/FDG-Net-fsv
+configfile: pyproject.toml
+collecting ... collected 15 items
+
+tests/fsv/test_audit.py::test_no_pseudo_replication PASSED               [  6%]
+tests/fsv/test_audit.py::test_leak_guard PASSED                          [ 13%]
+tests/fsv/test_audit.py::test_mass PASSED                                [ 20%]
+tests/fsv/test_audit.py::test_ranking_is_shared PASSED                   [ 26%]
+tests/fsv/test_audit.py::test_rnc_reference PASSED                       [ 33%]
+tests/fsv/test_audit.py::test_exposure PASSED                            [ 40%]
+tests/fsv/test_audit.py::test_correct_mixed PASSED                       [ 46%]
+tests/fsv/test_core.py::test_energy_mmd PASSED                           [ 53%]
+tests/fsv/test_core.py::test_shared PASSED                               [ 60%]
+tests/fsv/test_core.py::test_noise PASSED                                [ 66%]
+tests/fsv/test_core.py::test_arms PASSED                                 [ 73%]
+tests/fsv/test_core.py::test_independence PASSED                         [ 80%]
+tests/fsv/test_core.py::test_spread PASSED                               [ 86%]
+tests/fsv/test_core.py::test_risk PASSED                                 [ 93%]
+tests/fsv/test_core.py::test_budget PASSED                               [100%]
+
+============================== 15 passed in 1.23s ==============================
