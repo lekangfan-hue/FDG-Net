@@ -1,0 +1,17 @@
+........................................................................ [ 75%]
+.....................F.                                                  [100%]
+=================================== FAILURES ===================================
+__________________________________ test_risk ___________________________________
+
+    def test_risk():
+        y=[1,0,1,0,0]
+        r=np.array([4,2,3,3,1])
+        a,_=risk(y,r)
+        assert np.isclose(a['auprc'],average_precision_score(y,r))
+>       assert a["auroc"]==roc_auc_score(y,r)
+E       assert 0.9166666666666666 == 0.9166666666666667
+E        +  where 0.9166666666666667 = roc_auc_score([1, 0, 1, 0, 0], array([4, 2, 3, 3, 1]))
+
+tests/fsv/test_core.py:60: AssertionError
+=========================== short test summary info ============================
+FAILED tests/fsv/test_core.py::test_risk - assert 0.9166666666666666 == 0.916...

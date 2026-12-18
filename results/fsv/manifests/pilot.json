@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "models": 28,
+  "teacher": {
+    "s": 1500,
+    "world": "A",
+    "M": 32,
+    "R": 32,
+    "panels": 145,
+    "samples": 4454400,
+    "history_windows": 890880,
+    "train_draws": 3686400,
+    "wall": 23.69370746612549,
+    "score_seconds": 0.14978384971618652,
+    "em_max": 94,
+    "em_residual": 9.999789979664442e-05,
+    "rss_mb": 963.87109375,
+    "gpu_mb": 138.41015625,
+    "files": {
+      "A32_32.npz": "387380b99144eb4ac94179303f898a2b2be245282cf2e71490aff66d09c83eb3"
+    }
+  },
+  "reference_checks": 145
+}
