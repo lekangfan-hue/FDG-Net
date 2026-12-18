@@ -41,6 +41,7 @@ bash "$d/launch.sh" main,B,C
 ```bash
 bash "$d/expand.sh"
 "$PYTHON" -m experiments.fsv.boundary
+"$PYTHON" -m experiments.fsv.strata
 "$PYTHON" -m experiments.fsv.check_grid
 "$PYTHON" -m experiments.fsv.plots boundary
 "$PYTHON" -m experiments.fsv.fetch

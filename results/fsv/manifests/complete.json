@@ -1,0 +1,63 @@
+{
+  "base": "f0c36094d54bd3ecbf382c37a59415945a378a89",
+  "core_freeze": "bfcc4eeae7df854c994eb50aefae21efb7d4e3d4",
+  "core_stage": "3b17e44aa96e63cb04396c1c18601e93a85fdc11",
+  "integer_fix": "4ab8d5f8ffd81e3a0c4c2a66b13d720f29705f81",
+  "python": "3.10.14",
+  "numpy": "1.26.4",
+  "torch": "2.7.1+cu126",
+  "devices": [
+    "RTX 4090",
+    "RTX 4090"
+  ],
+  "real_device": "CPU 1 thread per process",
+  "seeds": [
+    1501,
+    1502,
+    1503,
+    1504,
+    1505,
+    1506,
+    1507,
+    1508,
+    1509,
+    1510,
+    1511,
+    1512,
+    1513,
+    1514,
+    1515,
+    1516,
+    1517,
+    1518,
+    1519,
+    1520,
+    1521,
+    1522,
+    1523,
+    1524,
+    1525,
+    1526,
+    1527,
+    1528,
+    1529,
+    1530
+  ],
+  "model_seeds": [
+    126001,
+    126002
+  ],
+  "pilot_excluded": 1500,
+  "trained_models": {
+    "core": 1260,
+    "grid_additional": 1920,
+    "transfer": 1200,
+    "downstream": 120
+  },
+  "frozen_random_controls": 60,
+  "formal_optimizer_steps": 720000,
+  "raw_files": 15049,
+  "indexed_files": 15248,
+  "local_bytes": 6158793378,
+  "index_sha256": "1402248c896ffc47bf52afc5e986561f346dd9550ee278ebb75673a6ff61fdfe"
+}

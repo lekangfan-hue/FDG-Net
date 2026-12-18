@@ -1,0 +1,73 @@
+Audit 1501
+Audit 1502
+Audit 1503
+Audit 1504
+Audit 1505
+Audit 1506
+Audit 1507
+Audit 1508
+Audit 1509
+Audit 1510
+Audit 1511
+Audit 1512
+Audit 1513
+Audit 1514
+Audit 1515
+Audit 1516
+Audit 1517
+Audit 1518
+Audit 1519
+Audit 1520
+Audit 1521
+Audit 1522
+Audit 1523
+Audit 1524
+Audit 1525
+Audit 1526
+Audit 1527
+Audit 1528
+Audit 1529
+Audit 1530
+  contrast   n     mean       sd  ...  ties  win_rate  holm  supported
+0      8_8  30  0.00700  0.00368  ...     1   0.96667   0.0       True
+1     8_32  30  0.01743  0.00511  ...     0   1.00000   0.0       True
+2    8_128  30  0.02281  0.00775  ...     0   1.00000   0.0       True
+3     32_8  30  0.00848  0.00532  ...     0   0.93333   0.0       True
+4    32_32  30  0.01582  0.00534  ...     0   1.00000   0.0       True
+5   32_128  30  0.02224  0.00643  ...     0   1.00000   0.0       True
+6    128_8  30  0.00881  0.00486  ...     0   0.93333   0.0       True
+7   128_32  30  0.01385  0.00574  ...     0   1.00000   0.0       True
+8  128_128  30  0.01882  0.00712  ...     0   1.00000   0.0       True
+
+[9 rows x 13 columns]
+          term   n  estimate        sd       low      high         p      holm
+0          rer  30 -0.046030  0.028134 -0.104752  0.004298  0.102490  0.204980
+1        auroc  30  0.003330  0.006213 -0.010046  0.014657  0.590641  0.590641
+2  interaction  30 -0.601794  0.145789 -0.915015 -0.339890  0.000200  0.000600
+           mechanism method  accuracy
+0              garch     M2  0.718105
+1              garch     M3  0.717758
+2              garch     M6  0.716766
+3              garch     M8  0.750546
+4           gaussian     M2  0.640947
+5           gaussian     M3  0.640947
+6           gaussian     M6  0.641518
+7           gaussian     M8  0.664707
+8   gaussian_mixture     M2  0.491419
+9   gaussian_mixture     M3  0.491022
+10  gaussian_mixture     M6  0.491617
+11  gaussian_mixture     M8  0.495288
+12            rs_var     M2  0.647321
+13            rs_var     M3  0.647371
+14            rs_var     M6  0.647867
+15            rs_var     M8  0.665501
+16         student_t     M2  0.720437
+17         student_t     M3  0.720511
+18         student_t     M6  0.717014
+19         student_t     M8  0.751910
+  contrast   n      mean        sd  ...  ties  win_rate          holm  supported
+0    M8-M2  30  0.021944  0.008174  ...     0       1.0  5.587935e-09       True
+1    M8-M3  30  0.022068  0.007721  ...     0       1.0  5.587935e-09       True
+2    M8-M6  30  0.022634  0.008255  ...     0       1.0  5.587935e-09       True
+
+[3 rows x 13 columns]
