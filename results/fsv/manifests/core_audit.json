@@ -1,0 +1,9 @@
+{
+  "checkpoints": 1320,
+  "distinct_histories": 34800,
+  "pools": 90,
+  "max_accuracy_error": 1.1102230246251565e-16,
+  "correction_error": 2.220446049250313e-16,
+  "integer_tests": 11,
+  "prior_shuffles_checked": true
+}

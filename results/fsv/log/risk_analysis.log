@@ -1,0 +1,27 @@
+mechanism method   auroc   auprc    aurc     rer  anchor_auc  anchor_coverage
+      all     R0 0.49827 0.03212 0.03095 0.03123     0.49778          0.45625
+      all     R1 0.96014 0.38282 0.00182 0.03123     0.96617          0.45625
+      all     R2 0.46655 0.03436 0.03716 0.03123     0.40113          0.45625
+      all     R3 0.44366 0.02986 0.03793 0.03123     0.36283          0.45625
+      all     R4 0.96560 0.39590 0.00162 0.03123     0.96555          0.45625
+      all     R5 0.95645 0.39150 0.00229 0.03123     0.95644          0.45625
+      all     R6 0.96560 0.39590 0.00162 0.03123     0.96555          0.45625
+      all     R7 0.44366 0.02986 0.03793 0.03123     0.36283          0.45625
+split  passed
+test   True       600
+train  True      3600
+val    True       150
+dtype: int64
+                  low_disagreement  high_disagreement
+mechanism                                            
+garch                     0.005788           0.002931
+gaussian                       NaN                NaN
+gaussian_mixture               NaN                NaN
+rs_var                    0.007305           0.003517
+student_t                 0.005923           0.002894
+        contrast   n      mean  ...  win_rate          holm  supported
+0     global_auc  30 -0.056335  ...  0.166667  4.583970e-06      False
+1  mechanism_auc  30 -0.137224  ...  0.000000  5.587935e-09      False
+2     anchor_auc  30 -0.137171  ...  0.000000  5.587935e-09      False
+
+[3 rows x 13 columns]

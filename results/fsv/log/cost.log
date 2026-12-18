@@ -1,0 +1,11 @@
+samples          4.008960e+08
+wall             2.845894e+03
+score_seconds    1.571683e+01
+em_max           9.600000e+01
+em_residual      9.999999e-05
+dtype: float64
+updates          201600.000000
+train_seconds      3948.983442
+peak_gpu_mb          76.892090
+peak_rss_mb        1663.007812
+dtype: float64
