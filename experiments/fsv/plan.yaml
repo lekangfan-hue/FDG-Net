@@ -1,0 +1,17 @@
+baseline: f0c36094d54bd3ecbf382c37a59415945a378a89
+pilot: 1500
+seeds: [1501,1530]
+validation_offset: 40
+models: [126001,126002]
+worlds: [A,B,C]
+primary: [M2,M3,M5,M6,M7]
+four: [M2,M3,M6,M8]
+grid: [8,32,128]
+bootstrap_vote: 256
+resamples: 10000
+rng: 126305
+alpha: 0.05
+meaningful: 0.005
+minimum_wins: 24
+balanced_batch: 15
+recall: 2
