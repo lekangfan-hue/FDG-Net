@@ -88,7 +88,7 @@ def prepare(name,dev):
     info={key:np.stack([v[key] for v in rows]) for key in rows[0]}
     cv=np.median(info["variance"])
     info.update(cv=cv,w=(info["y"]!=0)*cv/(cv+info["variance"]))
-    save(path/"samples.npz",x=x[full].astype("f"),future=y[full].astype("f"),teacher=pooled,
+    save(path/"samples.npz",x=x[full].astype("f"),observed_targets=y[full].astype("f"),teacher=pooled,
          index=full,counts=np.array(meta["splits"]),**info)
     seal(path/"teacher.json",[path/"samples.npz"],seconds=time.time()-clock,draws=960*B*C*32,**meta)
     print(name,meta["splits"],meta["missing_rows"],flush=True)
