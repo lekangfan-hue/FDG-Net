@@ -8,7 +8,7 @@ if [[ $task == prepare || $task == confirm ]]; then start=1601; fi
 pids=()
 for ((i=0;i<n;i++)); do
     seeds=()
-    for ((s=start+i;s<start+30;s+=n)); do seeds+=("$s"); done
+    for ((s=start+i;s<start+30;s+=n)); do if [[ "$s" != "${SKIP_SEED:-}" ]]; then seeds+=("$s"); fi; done
     CUDA_VISIBLE_DEVICES=$((i%2)) "${PYTHON:-../FDG-Net/.venv/bin/python}" -u -m experiments.matc.run "$task" "${seeds[@]}" > "results/matc/log/${task}_$i.log" 2>&1 &
     pids+=("$!")
 done
