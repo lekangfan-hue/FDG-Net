@@ -1,0 +1,170 @@
+{
+  "roots": [
+    {
+      "seed": 1601,
+      "roots": 37410,
+      "sha256": "1d88c4c5ed290a81bbff2a9c727af5e3347b8f7fb08b10fc84ff75b52febf7b2"
+    },
+    {
+      "seed": 1602,
+      "roots": 37410,
+      "sha256": "41919d7a76815323d8c4d45e56573924d9a08674b0c073f6105aa60577bb38ff"
+    },
+    {
+      "seed": 1603,
+      "roots": 37410,
+      "sha256": "28a2c15b6ac50143eb2201981d34080dce084bb3baba7cf715cb747a4bbda45f"
+    },
+    {
+      "seed": 1604,
+      "roots": 37410,
+      "sha256": "cbeb51fc66f0bc054d5775297e50c3c4db1d1cb5870a32d011db7fc9b9b1125d"
+    },
+    {
+      "seed": 1605,
+      "roots": 37410,
+      "sha256": "6656973b8d3dc4e5250093f340bb1f68b20c333e3a4473f5db1c74bc47a01778"
+    },
+    {
+      "seed": 1606,
+      "roots": 37410,
+      "sha256": "efde4aebe629ed86acfc7e52805bf1388b23d63feb69c3b261768a155d4668c7"
+    },
+    {
+      "seed": 1607,
+      "roots": 37410,
+      "sha256": "987fee72616d0688abcaa387b58bdcb944ba76b0a7311e0a948334dd395c2c00"
+    },
+    {
+      "seed": 1608,
+      "roots": 37410,
+      "sha256": "d92faa4bc7479b6efc5484748f64f96a30947af7d245e2a8d94158d7adf572ea"
+    },
+    {
+      "seed": 1609,
+      "roots": 37410,
+      "sha256": "facafc827040efa0ee80c2b589001d8db373504842a3e00d3c799532f8d4b2a2"
+    },
+    {
+      "seed": 1610,
+      "roots": 37410,
+      "sha256": "5640131ab3b3d2f6c3c80c3e568c58b9b514314770b24b1995dfffe245afe7b3"
+    },
+    {
+      "seed": 1611,
+      "roots": 37410,
+      "sha256": "31c484f2a87099fd17d59e3ecc489aa4df8b0c505bc8eda21fc1baf9474e03a6"
+    },
+    {
+      "seed": 1612,
+      "roots": 37410,
+      "sha256": "28a2f7fa6064c4be3f916c1dd9dde75a0536d6d8e5124a0516b83cfce72d09ef"
+    },
+    {
+      "seed": 1613,
+      "roots": 37410,
+      "sha256": "035e19dc6b045da2f580b8a25a9daa59121d5527afa04aa3100d3cec2f64da19"
+    },
+    {
+      "seed": 1614,
+      "roots": 37410,
+      "sha256": "4c320ac7870e96f86d35d1705d0fa32022d80071b611a38e2d66a60d05dca971"
+    },
+    {
+      "seed": 1615,
+      "roots": 37410,
+      "sha256": "f24690b8869c28e0a7b0e711b489567e9653b477eacaceb95d9295d7e82795d6"
+    },
+    {
+      "seed": 1616,
+      "roots": 37410,
+      "sha256": "04ecd521fa475d5356bad342eb89d0176e1a789bc803a44ef7a98ac716e65893"
+    },
+    {
+      "seed": 1617,
+      "roots": 37410,
+      "sha256": "99985367c1815d09a5707e5d4dd871e18357dda1676ea57e5ccc1e327fa4f6bb"
+    },
+    {
+      "seed": 1618,
+      "roots": 37410,
+      "sha256": "5a7966399fa538235d5aa65d811b8169aa48567779ad62d60884e4c113585a64"
+    },
+    {
+      "seed": 1619,
+      "roots": 37410,
+      "sha256": "eec58ca013ebdd259c5a59ca920f521c78c2fdca39e724dd4d73ed965121ea76"
+    },
+    {
+      "seed": 1620,
+      "roots": 37410,
+      "sha256": "d672d307b15a16a17331ca391975b5dc77581c9b4eda68d1772813d0c9d1d2d5"
+    },
+    {
+      "seed": 1621,
+      "roots": 37410,
+      "sha256": "14a5a16a6d030e8e3f9a43fb109594e05dbd9054a98bb51550d5531b47c6f267"
+    },
+    {
+      "seed": 1622,
+      "roots": 37410,
+      "sha256": "763a1f8ec2a49db3df6a3192e26a6241de32c14951db98e05da0911288c98de0"
+    },
+    {
+      "seed": 1623,
+      "roots": 37410,
+      "sha256": "6abb02b4a477d0f8b53b4b693882d04f45b6f4d29b7035c637cf1cd0d71d7cda"
+    },
+    {
+      "seed": 1624,
+      "roots": 37410,
+      "sha256": "3882325dcfc904bef1781efdf33b0ed8c7ee10246a38636d635dc3edb59b90e2"
+    },
+    {
+      "seed": 1625,
+      "roots": 37410,
+      "sha256": "73f061a05a6bc2e020da2314887f7e78dff8bba306d19b3374909c7bdc081d09"
+    },
+    {
+      "seed": 1626,
+      "roots": 37410,
+      "sha256": "9ccb613ba2538fa65db2f57f6f39291239872807e08da4bb28a2e72c916a3738"
+    },
+    {
+      "seed": 1627,
+      "roots": 37410,
+      "sha256": "8cc1371a64983deac52e3665bc5fc0fe97698e3463541a380964aa8b202d7db4"
+    },
+    {
+      "seed": 1628,
+      "roots": 37410,
+      "sha256": "90aca60b86b5769e0bdb60d57f07bff7b165ec42ee81433fdff35d04493bfb71"
+    },
+    {
+      "seed": 1629,
+      "roots": 37410,
+      "sha256": "70dff71fe323b7b8ea8e944d122e2e11f492dcb80eb4467d630d420352e0e73b"
+    },
+    {
+      "seed": 1630,
+      "roots": 37410,
+      "sha256": "7ea544ab20d8528eec734d705adb9e53a29791a813c6697a5366c7af6f431be9"
+    }
+  ],
+  "unique": 1122300,
+  "old_ranges": [
+    [
+      1300,
+      1330
+    ],
+    [
+      1400,
+      1430
+    ],
+    [
+      1500,
+      1530
+    ]
+  ],
+  "collisions": []
+}

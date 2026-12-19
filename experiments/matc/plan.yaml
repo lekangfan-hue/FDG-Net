@@ -1,0 +1,19 @@
+baseline: d3cddb6c967d6498a9d779f9332daa5edeb017d1
+followup: [1501, 1530]
+confirmation: [1601, 1630]
+models: [126001,126002]
+factors:
+  S0: [1,1,1,1,1]
+  S1: [2,2,2,2,2]
+  S2: [1,0.5,2,2,1]
+  S3: [1,2,0.5,0.5,1]
+diagnostics: [0,20,40,80,120,160]
+steps: 160
+scale: [S0-S2,S0-S3,S4-S6,S5-S6]
+factorial: [B-A,D-C,interaction,E-D,D-F]
+confirmation_family: [S0-S2,S0-S3,S4-S6,S5-S6,D-C,G2-C_gmm]
+gmm: [G2-C_gmm,G1-G2,SingleU-A_gmm,SingleN-N_gmm]
+minimum: 0.005
+min_wins: 24
+resamples: 10000
+alpha: 0.05
