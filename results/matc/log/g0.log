@@ -1,0 +1,5 @@
+            accuracy  teacher_accuracy  max_abs_error  mismatches    min_margin  max_mismatch
+split
+test             1.0          0.941716   2.581269e-15           0  1.547977e-08           0.0
+train            1.0          0.940146   2.803313e-15           0  3.184755e-09           0.0
+validation       1.0          0.942063   2.414735e-15           0  1.148220e-08           0.0
