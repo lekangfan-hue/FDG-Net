@@ -1,0 +1,41 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0 -- /home/xyl001/zjy_work/FDG-Net-matc/../FDG-Net/.venv/bin/python
+rootdir: /home/xyl001/zjy_work/FDG-Net-matc
+configfile: pyproject.toml
+collecting ... collected 33 items
+
+tests/matc/test_matc.py::test_transform[0.5] PASSED                      [  3%]
+tests/matc/test_matc.py::test_transform[2] PASSED                        [  6%]
+tests/matc/test_matc.py::test_transform[3.7] PASSED                      [  9%]
+tests/matc/test_matc.py::test_native PASSED                              [ 12%]
+tests/matc/test_matc.py::test_scales[S4] PASSED                          [ 15%]
+tests/matc/test_matc.py::test_scales[S5] PASSED                          [ 18%]
+tests/matc/test_matc.py::test_isolation PASSED                           [ 21%]
+tests/matc/test_matc.py::test_factorial_and_reversal PASSED              [ 24%]
+tests/matc/test_matc.py::test_exposure[126001] PASSED                    [ 27%]
+tests/matc/test_matc.py::test_exposure[126002] PASSED                    [ 30%]
+tests/matc/test_matc.py::test_probe_unchanged PASSED                     [ 33%]
+tests/matc/test_matc.py::test_quadratic PASSED                           [ 36%]
+tests/matc/test_matc.py::test_streams_and_no_leak PASSED                 [ 39%]
+tests/matc/test_matc.py::test_independent_means PASSED                   [ 42%]
+tests/fsv/test_audit.py::test_no_pseudo_replication PASSED               [ 45%]
+tests/fsv/test_audit.py::test_leak_guard PASSED                          [ 48%]
+tests/fsv/test_audit.py::test_mass PASSED                                [ 51%]
+tests/fsv/test_audit.py::test_ranking_is_shared PASSED                   [ 54%]
+tests/fsv/test_audit.py::test_rnc_reference PASSED                       [ 57%]
+tests/fsv/test_audit.py::test_exposure PASSED                            [ 60%]
+tests/fsv/test_audit.py::test_correct_mixed PASSED                       [ 63%]
+tests/fsv/test_audit.py::test_exact_boundary_half_credit PASSED          [ 66%]
+tests/fsv/test_core.py::test_energy_mmd PASSED                           [ 69%]
+tests/fsv/test_core.py::test_shared PASSED                               [ 72%]
+tests/fsv/test_core.py::test_noise PASSED                                [ 75%]
+tests/fsv/test_core.py::test_arms PASSED                                 [ 78%]
+tests/fsv/test_core.py::test_independence PASSED                         [ 81%]
+tests/fsv/test_core.py::test_spread PASSED                               [ 84%]
+tests/fsv/test_core.py::test_risk PASSED                                 [ 87%]
+tests/fsv/test_core.py::test_budget PASSED                               [ 90%]
+tests/fsv/test_downstream.py::test_fair PASSED                           [ 93%]
+tests/fsv/test_downstream.py::test_singleton PASSED                      [ 96%]
+tests/fsv/test_downstream.py::test_time_isolation PASSED                 [100%]
+
+============================== 33 passed in 2.34s ==============================
