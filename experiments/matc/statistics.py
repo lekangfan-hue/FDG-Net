@@ -38,8 +38,10 @@ def wide_scores(data,metric='accuracy'):
     for k in ('A','C','N'):
         if k in g:
             wide[k+'_gmm']=g[k]
-    if 'G2' in g:
-        wide['G2']=g['G2']
+    # All single-model arms in the GMM family must restrict both sides to GMM.
+    for k in ('G2','SingleU','SingleN'):
+        if k in g:
+            wide[k]=g[k]
     return wide
 
 def contrasts(w,names):

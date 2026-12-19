@@ -135,3 +135,11 @@ def test_independent_means():
         wide_scores(pd.concat([data,data]))
     with pytest.raises(AssertionError):
         estimate(pd.Series(np.zeros(60)))
+
+def test_gmm_family_uses_gmm_on_both_sides():
+    rows=[dict(seed=s,mechanism=f,model=m,arm=k,accuracy=(.5 if f==F[1] else .95),
+               split='test') for s in SEEDS for m in PLAN['models'] for f in F
+          for k in ('A','N','SingleU','SingleN','C','G2')]
+    w=wide_scores(pd.DataFrame(rows))
+    assert (w.SingleU==w.A_gmm).all() and (w.SingleN==w.N_gmm).all()
+    assert (w.G2==w.C_gmm).all() and (w.A>w.A_gmm).all()

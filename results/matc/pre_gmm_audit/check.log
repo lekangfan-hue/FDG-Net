@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/xyl001/anaconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/xyl001/anaconda3/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/xyl001/zjy_work/FDG-Net-matc/experiments/matc/check.py", line 119, in <module>
+    run('confirmation' if 'confirm' in sys.argv else 'followup')
+  File "/home/xyl001/zjy_work/FDG-Net-matc/experiments/matc/check.py", line 113, in run
+    assert abs(delta-row.mean)<1e-13 and abs(p-row.p)<1e-13
+AssertionError
