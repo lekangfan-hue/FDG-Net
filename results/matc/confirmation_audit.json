@@ -1,0 +1,43 @@
+{
+  "unique_histories": 69600,
+  "score_rows": 2460,
+  "max_abs_error": 2.220446049250313e-16,
+  "integer_checks": [
+    {
+      "family": "primary",
+      "contrast": "S0-S2",
+      "mean": 0.02931547619047619,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "primary",
+      "contrast": "S0-S3",
+      "mean": -0.00890873015873016,
+      "p": 5.587935447692871e-09
+    },
+    {
+      "family": "primary",
+      "contrast": "S4-S6",
+      "mean": 0.015714285714285712,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "primary",
+      "contrast": "S5-S6",
+      "mean": 0.015982142857142858,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "primary",
+      "contrast": "D-C",
+      "mean": 0.018154761904761906,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "primary",
+      "contrast": "G2-C_gmm",
+      "mean": 0.030357142857142853,
+      "p": 3.466382622718811e-06
+    }
+  ]
+}

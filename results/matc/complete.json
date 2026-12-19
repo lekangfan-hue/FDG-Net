@@ -1,0 +1,22 @@
+{
+  "baseline": "d3cddb6c967d6498a9d779f9332daa5edeb017d1",
+  "protocol_freeze": "d3176d5b2e86d98b1d9adce21e69bb3576e7d5eb",
+  "files": 9152,
+  "inherited": 1080,
+  "executed_models": 2460,
+  "optimizer_updates": 393600,
+  "followup": 1920,
+  "confirmation": 540,
+  "trajectory_replays": 120,
+  "reused_records": 180,
+  "local_matc_bytes": 4013207480,
+  "sha256": "9bcea6a186ff65ed887562643d2dc7ac2c614e50cf2be8e1c2231b84e39fa60f",
+  "python": "3.10.14",
+  "numpy": "1.26.4",
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "gpus": [
+    "RTX 4090",
+    "RTX 4090"
+  ]
+}

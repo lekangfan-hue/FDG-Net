@@ -43,6 +43,8 @@ def scale(early=False):
     df=table(stage+'_weight_summary')
     weights=df.pivot(index='arm',columns='mechanism',values='mass')[F]
     score=table(stage+'_mechanisms').query("split=='test'").pivot(index='arm',columns='mechanism',values='accuracy')[F]
+    score=score.loc[weights.index]
+    assert score.shape==(6,5) and np.isfinite(score.values).all()
     fig,(a,b,c)=plt.subplots(1,3,figsize=(13.8,3.9),layout='constrained')
     cells(a,weights.values*100,20,'Training weight share (%)','.1f')
     cells(b,(score-score.loc['S6']).values*100,0,'Accuracy vs. U-Hard (pp)','+.1f')
