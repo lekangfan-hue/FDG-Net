@@ -1,0 +1,115 @@
+{
+  "unique_histories": 69600,
+  "score_rows": 6660,
+  "max_abs_error": 2.220446049250313e-16,
+  "integer_checks": [
+    {
+      "family": "scale",
+      "contrast": "S0-S2",
+      "mean": 0.027137896825396825,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "scale",
+      "contrast": "S0-S3",
+      "mean": -0.009439484126984126,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "scale",
+      "contrast": "S4-S6",
+      "mean": 0.015074404761904761,
+      "p": 1.862645149230957e-08
+    },
+    {
+      "family": "scale",
+      "contrast": "S5-S6",
+      "mean": 0.013174603174603174,
+      "p": 5.587935447692871e-09
+    },
+    {
+      "family": "factorial",
+      "contrast": "B-A",
+      "mean": 0.017797619047619048,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "factorial",
+      "contrast": "D-C",
+      "mean": 0.01658234126984127,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "factorial",
+      "contrast": "interaction",
+      "mean": -0.0012152777777777778,
+      "p": 0.1725451573729515
+    },
+    {
+      "family": "factorial",
+      "contrast": "E-D",
+      "mean": 0.00034722222222222224,
+      "p": 0.7042578347027302
+    },
+    {
+      "family": "factorial",
+      "contrast": "D-F",
+      "mean": 0.0351140873015873,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "factorial_masked",
+      "contrast": "B-A",
+      "mean": 0.017425595238095237,
+      "p": 3.725290298461914e-09
+    },
+    {
+      "family": "factorial_masked",
+      "contrast": "D-C",
+      "mean": 0.017638888888888888,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "factorial_masked",
+      "contrast": "interaction",
+      "mean": 0.0002132936507936508,
+      "p": 0.806543655693531
+    },
+    {
+      "family": "factorial_masked",
+      "contrast": "E-D",
+      "mean": 0.0009474206349206349,
+      "p": 0.23953229002654552
+    },
+    {
+      "family": "factorial_masked",
+      "contrast": "D-F",
+      "mean": 0.0364484126984127,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "gmm",
+      "contrast": "G2-C_gmm",
+      "mean": 0.035168650793650794,
+      "p": 0.0002092607319355011
+    },
+    {
+      "family": "gmm",
+      "contrast": "G1-G2",
+      "mean": 0.25972222222222224,
+      "p": 1.862645149230957e-09
+    },
+    {
+      "family": "gmm",
+      "contrast": "SingleU-A_gmm",
+      "mean": 0.0294890873015873,
+      "p": 0.002152256667613983
+    },
+    {
+      "family": "gmm",
+      "contrast": "SingleN-N_gmm",
+      "mean": 0.03184523809523809,
+      "p": 0.0018113534897565842
+    }
+  ]
+}

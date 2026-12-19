@@ -29,6 +29,7 @@ bash "$d/launch.sh" diagnosis
 "$PYTHON" -m experiments.matc.gmm
 WORKERS=3 bash "$d/launch.sh" prepare
 "$PYTHON" -m experiments.matc.gmm confirm
+"$PYTHON" -m experiments.matc.shares
 "$PYTHON" -m experiments.matc.evaluate
 "$PYTHON" -m experiments.matc.dynamics
 CUDA_VISIBLE_DEVICES=1 "$PYTHON" -m experiments.matc.check_gradients
