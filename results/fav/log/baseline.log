@@ -1,0 +1,70 @@
+## fav-final-algorithm-validation
+?? experiments/fav/
+?? results/fav/
+eae263dc031284bac40db891b83a5b2eec5febd8
+eae263dc031284bac40db891b83a5b2eec5febd8
+eae263d Complete MATC independent confirmation, theory, figures and verified evidence matrix
+6d8bf51 Archive verified paired follow-up, reference sensitivity and dynamic diagnostics
+7498545 Restrict both sides of single-model contrasts to GMM and preserve rejected initial tables
+d3f32a9 Reconstruct all 240 first updates and endpoint gradients independently
+7bd23a2 Verify independent streams and add cost, gradient and artifact reporting
+434b04b Derive invariance and mixture geometry and add independent integer reconstruction
+99bc38c Independently integrate GMM quadratic form, test isolation, and evaluate scale contrasts
+3c6a56f Implement paired Oracle factorial, matched single exposures, fixed probes and historical features
+2932889 Verify squared Energy interventions and isolate all new artifacts from FSV
+d3176d5 Freeze MATC contrasts, scale rules, seed audit and attribution protocol before fitting
+* fav-final-algorithm-validation
++ fsv-final-validation
+  main
++ matc-mechanism-closure
+  paper-mc-pos
++ phase6-hierarchical-attribution
++ rag-net-v1
++ rag-net-v1.1-u-variance-attribution
++ ucogl-d1-d2-diagnostic
+  ucogl-final-validation
+  v2.1-statistical-reliability
+  v2.2-finite-sample-geometry
+  v2.2.1-condition-aware-geometry
+  v2.3-finite-sample-geometry
+  v2.3.1-robustness-completion
++ v2.3.1-robustness-lmr-design
++ v2.3.2-r1-em-independence
++ v2.3.2-theory-validation
+  remotes/origin/fsv-final-validation
+  remotes/origin/main
+  remotes/origin/matc-mechanism-closure
+  remotes/origin/paper-mc-pos
+  remotes/origin/phase6-hierarchical-attribution
+  remotes/origin/rag-net-v1
+  remotes/origin/rag-net-v1.1-u-variance-attribution
+  remotes/origin/ucogl-d1-d2-diagnostic
+  remotes/origin/ucogl-final-validation
+  remotes/origin/v2.1-statistical-reliability
+  remotes/origin/v2.2-finite-sample-geometry
+  remotes/origin/v2.2.1-condition-aware-geometry
+  remotes/origin/v2.3-finite-sample-geometry
+  remotes/origin/v2.3.1-robustness-completion
+  remotes/origin/v2.3.1-robustness-lmr-design
+  remotes/origin/v2.3.2-r1-em-independence
+  remotes/origin/v2.3.2-theory-validation
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  1.8T  1.6T  143G  92% /
+index, name, utilization.gpu [%], memory.free [MiB]
+0, NVIDIA GeForce RTX 4090, 45 %, 21759 MiB
+1, NVIDIA GeForce RTX 4090, 0 %, 24077 MiB
+2.7.1+cu126 12.6 2
+a37e3a384b80706fedf906890cba03522cc9c88f516164d6adf94365c89da345  reports/fsv/final_scientific_report.md
+6e158f1ea4585f5b40e3a6838d3133b54ed554d6077ef81264868d8501ec1933  reports/fsv/claim_evidence_matrix.md
+7b9e25a52bc3447c5c1a9eefc7706c79b43b63822a9612e1d5943aaa7a95e4b7  reports/fsv/protocol.md
+05d285c2b8f9d2944f5445bc6adba32304b5d095f306af1df5906415c242002c  reports/fsv/methods.md
+62ab90c192c1c59a32381b522b47f6a7710bb03cb65d4b06f3ee85153eb3eb3e  reports/matc/matc_final_report.md
+b64df62b49da3aecbcc702b31d0383b568d8017796b1c7ede7dd4f8983cbcfbf  reports/matc/matc_theoretical_analysis.md
+f96589d790ac48740d2f67d77301a50fd831e1588d8d26ee0069e57e9f6321bd  reports/matc/matc_protocol.md
+4609c8a09fd7d328b664349d9ac862757fd0422a93cad653107e7d6ed23db952  reports/matc/claim_evidence_matrix.md
+94b0d1b94014fd39fffd44d2b3f4b02dc85fff59f4158786ef34c8079aa823fd  experiments/matc/scale.py
+8cfd44660e56f45f7de6f59f46d918e22ece61f39014030401a5581e92909c23  experiments/matc/train.py
+9282f4572d28ee5fb7442201a414ad7501cf2c9ebfc0cc20f1d7f03c707885cf  experiments/matc/gmm.py
+680a78b27a8027fada538335787deb2349a0607963c975fb15bac668356b23c5  experiments/matc/check.py
+b16c68fae1a0a3f25714473b88f45f13e6209c77aeda264029a081c305303741  experiments/fsv/train.py
+c224092d97c7fe47e93062487e1d5e48507d49b99093fa0e7c576c56c41b8070  experiments/fsv/evaluate.py
