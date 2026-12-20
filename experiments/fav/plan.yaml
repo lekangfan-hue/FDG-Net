@@ -1,0 +1,27 @@
+base: eae263dc031284bac40db891b83a5b2eec5febd8
+seeds: [1701,1730]
+models: [126001,126002]
+encoder: {hidden_dim: 64, num_heads: 4, num_layers: 2, patch_size: 4, patch_stride: 2, dropout: 0.1}
+embedding_dim: 32
+stat: [11,32,16]
+projection_seed: 127011
+panel_scale_seed: 127012
+optimizer: {lr: 0.001, weight_decay: 0.0001}
+tau: 0.15
+steps: 160
+core: [A,B,C,D,E,F,G,H,I,J,K,L1,L2,L3,L4]
+primary: [G-A,G-E,I-H,I-G,I-J,I-A,I-B]
+components: [G-F,G-B,G-C,G-D,H-A,K-G,interaction]
+external: [I-L1,I-L2,I-L3,I-L4]
+ni: [G-B,G-C,G-D,G-E,G-F]
+corners: [[8,8],[8,128],[128,8],[128,128]]
+four: [A,G,H,I]
+boundary: [I-A,G-A,I-H,I-G]
+interventions: [S2,S3,I2]
+replay: [1701,1702,1703,1704,1705]
+bootstrap: 10000
+bootstrap_seed: 126305
+margin: 0.005
+alpha: 0.05
+positive: 24
+real: {seeds: [126001,126002,126003,126004,126005], periods: 30, block: 3, rng: 126306}

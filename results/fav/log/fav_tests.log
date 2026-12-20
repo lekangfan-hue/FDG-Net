@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0 -- /home/xyl001/zjy_work/FDG-Net-fav/../FDG-Net/.venv/bin/python
+rootdir: /home/xyl001/zjy_work/FDG-Net-fav
+configfile: pyproject.toml
+collecting ... collected 18 items
+
+tests/fav/test_protocol.py::test_panel_scale_invariance[I0] PASSED       [  5%]
+tests/fav/test_protocol.py::test_panel_scale_invariance[S2] PASSED       [ 11%]
+tests/fav/test_protocol.py::test_panel_scale_invariance[S3] PASSED       [ 16%]
+tests/fav/test_protocol.py::test_panel_scale_invariance[I2] PASSED       [ 22%]
+tests/fav/test_protocol.py::test_weight_invariance PASSED                [ 27%]
+tests/fav/test_protocol.py::test_loss_invariance PASSED                  [ 33%]
+tests/fav/test_protocol.py::test_gradient_invariance PASSED              [ 38%]
+tests/fav/test_protocol.py::test_degenerate_scale PASSED                 [ 44%]
+tests/fav/test_protocol.py::test_panel_mass_conservation PASSED          [ 50%]
+tests/fav/test_protocol.py::test_group_label_free PASSED                 [ 55%]
+tests/fav/test_protocol.py::test_train_only_standardization PASSED       [ 61%]
+tests/fav/test_protocol.py::test_feature_correctness PASSED              [ 66%]
+tests/fav/test_protocol.py::test_no_oracle_leakage PASSED                [ 72%]
+tests/fav/test_protocol.py::test_parameter_budget PASSED                 [ 77%]
+tests/fav/test_protocol.py::test_schedule_matching PASSED                [ 83%]
+tests/fav/test_protocol.py::test_seed_independence PASSED                [ 88%]
+tests/fav/test_protocol.py::test_paired_statistics PASSED                [ 94%]
+tests/fav/test_protocol.py::test_no_pseudo_replication PASSED            [100%]
+
+============================== 18 passed in 1.78s ==============================
