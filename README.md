@@ -1,4 +1,22 @@
-# FDG-Net Stage 1: DGCE & FDAR
+# FDG-Net · Future Distribution Geometry Network
+
+## Final algorithm validation
+
+The frozen model combines scale-invariant hierarchical geometry learning (SIHG) with a statistical structure-guided encoder (SSGE). The final study evaluates conditional distribution geometry with 30 independent synthetic seeds, two starts per seed and three chronological downstream datasets.
+
+**Decision C** focuses the paper on statistical geometry learning. Held-out triplet accuracy was 76.561% versus 68.176% for equal weighting on the original encoder. SIHG preserves supervision scale invariance and improves over equal weighting. It did not pass the full prespecified comparison against alternative weighting strategies. Real forecasting gains were inconsistent.
+
+[Scientific report](reports/fav/final_scientific_report.md) · [Decision](reports/fav/FINAL_RESEARCH_DECISION.md) · [Frozen protocol](reports/fav/frozen_protocol.md) · [Evidence matrix](reports/fav/claim_evidence_matrix.md) · [Reproduction](reports/fav/REPRODUCE.md)
+
+[15-arm results](reports/fav/E3_final_ablation_report.md) · [Paired data](results/fav/primary_pairs.csv) · [All figures](figures/fav/) · [Artifact index](results/fav/artifact_manifest.csv)
+
+The study trained 3,555 new models and reused 15 supervised baselines. Model checkpoints and simulation caches remain on the experiment host. The Git branch includes their hashes and the tables required for the paper.
+
+![FDG-Net study design](figures/fav/figure_01.png)
+
+---
+
+## Historical Stage 1 overview
 
 **Future Distribution Geometry-aware Network (未来条件分布几何感知网络)** — Stage 1 standalone research repository investigating:
 

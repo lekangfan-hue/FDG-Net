@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/home/xyl001/anaconda3/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/xyl001/anaconda3/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/experiments/fav/analysis.py", line 158, in <module>
+    transfer(test)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/experiments/fav/analysis.py", line 75, in transfer
+    worst=rows.loc[g.accuracy.idxmin()].copy()
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1361, in __getattr__
+    return self[attr]
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/pandas/core/groupby/generic.py", line 1951, in __getitem__
+    return super().__getitem__(key)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/pandas/core/base.py", line 234, in __getitem__
+    raise IndexError(f"Column(s) {self._selection} already selected")
+IndexError: Column(s) ['accuracy', 'spearman', 'stable_acc', 'near', 'effective_rank', 'dist_var'] already selected
+Completed transfer and subsequent tables after indexing fix

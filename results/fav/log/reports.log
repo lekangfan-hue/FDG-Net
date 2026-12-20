@@ -1,0 +1,1 @@
+FileNotFoundError in reports.py effects(factorial) for factorial_statistics.csv. Corrected report reader to factorial_results.csv. No effect on training, data or inference.

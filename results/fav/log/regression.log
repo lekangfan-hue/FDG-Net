@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.10.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/xyl001/zjy_work/FDG-Net-fav
+configfile: pyproject.toml
+collected 129 items
+
+tests/test_rag_budget_matching.py ....                                   [  3%]
+tests/test_rag_estimators.py ...                                         [  5%]
+tests/test_rag_evaluation.py ...                                         [  7%]
+tests/test_rag_loss.py ...                                               [ 10%]
+tests/test_rag_nested_variance.py ..                                     [ 11%]
+tests/test_rag_no_leakage.py ..                                          [ 13%]
+tests/test_rag_reliability.py ..                                         [ 14%]
+tests/test_rag_variance_attribution.py ................                  [ 27%]
+tests/test_hierarchical_attribution.py ........................          [ 45%]
+tests/test_em_replicate_independence.py ............                     [ 55%]
+tests/test_nested_variance_unbiasedness.py ......                        [ 59%]
+tests/fsv/test_audit.py ........                                         [ 65%]
+tests/fsv/test_core.py ........                                          [ 72%]
+tests/fsv/test_downstream.py ...                                         [ 74%]
+tests/matc/test_matc.py ...............                                  [ 86%]
+tests/fav/test_protocol.py ..................                            [100%]
+
+============================= 129 passed in 3.03s ==============================

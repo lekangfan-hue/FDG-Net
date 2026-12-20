@@ -1,0 +1,11 @@
+{
+  "test_rows": 12600,
+  "synthetic": 3480,
+  "real": 75,
+  "states": 3555,
+  "primary_recomputed": 7,
+  "bootstrap_recomputed": 7,
+  "exact_dp": 7,
+  "downstream_means": 30,
+  "passed": true
+}

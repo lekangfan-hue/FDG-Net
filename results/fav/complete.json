@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "base": "eae263dc031284bac40db891b83a5b2eec5febd8",
+  "protocol": "f264a68bc86afce91b91333641859d1cc2fda340",
+  "data_seeds": [
+    1701,
+    1702,
+    1703,
+    1704,
+    1705,
+    1706,
+    1707,
+    1708,
+    1709,
+    1710,
+    1711,
+    1712,
+    1713,
+    1714,
+    1715,
+    1716,
+    1717,
+    1718,
+    1719,
+    1720,
+    1721,
+    1722,
+    1723,
+    1724,
+    1725,
+    1726,
+    1727,
+    1728,
+    1729,
+    1730
+  ],
+  "initializations": [
+    126001,
+    126002
+  ],
+  "synthetic": {
+    "center": 900,
+    "rescaled": 420,
+    "grid": 960,
+    "transfer": 1200
+  },
+  "real_new": 75,
+  "real_supervised_reused": 15,
+  "trained": 3555,
+  "updates": 568800,
+  "figures": 9,
+  "files": 11999,
+  "manifest_sha256": "b76f2f0305ec0fe0b33da0c80cc46b6d85da244b12994a1715fc87a7f53be64b",
+  "areas": {
+    "inherited": 78,
+    "local": 11769,
+    "repository": 152
+  },
+  "workspace": "/home/xyl001/zjy_work/FDG-Net-fav",
+  "local": "/home/xyl001/zjy_work/FDG-Net-fav/results/fav/raw",
+  "inherited": "/home/xyl001/zjy_work/FDG-Net-fsv/results/fsv/raw",
+  "decision": "# C 类 · 统计几何学习机制研究"
+}

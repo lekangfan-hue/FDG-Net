@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="872.39952pt" height="404.39952pt" viewBox="0 0 872.39952 404.39952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-20T14:34:24.117236</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.5.3, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 404.39952
+L 872.39952 404.39952
+L 872.39952 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 28.649988 184.075231
+L 230.279875 184.075231
+Q 246.581866 184.075231 246.581866 177.355344
+L 246.581866 64.178305
+Q 246.581866 57.458418 230.279875 57.458418
+L 28.649988 57.458418
+Q 12.347997 57.458418 12.347997 64.178305
+L 12.347997 177.355344
+Q 12.347997 184.075231 28.649988 184.075231
+z
+" clip-path="url(#p8f53cac78e)" style="fill: #286c99; fill-opacity: 0.047059; stroke: #286c99; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 311.78983 184.075231
+L 547.739698 184.075231
+Q 564.041688 184.075231 564.041688 177.355344
+L 564.041688 64.178305
+Q 564.041688 57.458418 547.739698 57.458418
+L 311.78983 57.458418
+Q 295.487839 57.458418 295.487839 64.178305
+L 295.487839 177.355344
+Q 295.487839 184.075231 311.78983 184.075231
+z
+" clip-path="url(#p8f53cac78e)" style="fill: #087965; fill-opacity: 0.047059; stroke: #087965; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 28.649988 352.072398
+L 230.279875 352.072398
+Q 246.581866 352.072398 246.581866 345.352512
+L 246.581866 232.175472
+Q 246.581866 225.455586 230.279875 225.455586
+L 28.649988 225.455586
+Q 12.347997 225.455586 12.347997 232.175472
+L 12.347997 345.352512
+Q 12.347997 352.072398 28.649988 352.072398
+z
+" clip-path="url(#p8f53cac78e)" style="fill: #286c99; fill-opacity: 0.047059; stroke: #286c99; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 311.78983 352.072398
+L 547.739698 352.072398
+Q 564.041688 352.072398 564.041688 345.352512
+L 564.041688 232.175472
+Q 564.041688 225.455586 547.739698 225.455586
+L 311.78983 225.455586
+Q 295.487839 225.455586 295.487839 232.175472
+L 295.487839 345.352512
+Q 295.487839 352.072398 311.78983 352.072398
+z
+" clip-path="url(#p8f53cac78e)" style="fill: #087965; fill-opacity: 0.047059; stroke: #087965; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 629.249652 267.189619
+L 839.459534 267.189619
+Q 855.761525 267.189619 855.761525 260.469732
+L 855.761525 147.292693
+Q 855.761525 140.572806 839.459534 140.572806
+L 629.249652 140.572806
+Q 612.947661 140.572806 612.947661 147.292693
+L 612.947661 260.469732
+Q 612.947661 267.189619 629.249652 267.189619
+z
+" clip-path="url(#p8f53cac78e)" style="fill: #142f49; fill-opacity: 0.047059; stroke: #142f49; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #286c99; font: 700 11.3px 'DejaVu Sans'; text-anchor: start" x="33.797985" y="90.448452" transform="rotate(-0, 33.797985, 90.448452)">01    Sampling uncertainty</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(33.797985 120.5346)">Auxiliary histories and futures</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(33.797985 134.551037)">24 blocks × 5 replicates</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(33.797985 148.567475)">U distances, gaps and variance</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #087965; font: 700 11.3px 'DejaVu Sans'; text-anchor: start" x="316.937827" y="90.448452" transform="rotate(-0, 316.937827, 90.448452)">02    SIHG supervision</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(316.937827 122.2636)">Divide variance by panel mean Ŝ²</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(316.937827 136.280037)">Average weights within panel</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(316.937827 150.296475)">Normalize mass across the batch</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #286c99; font: 700 11.3px 'DejaVu Sans'; text-anchor: start" x="33.797985" y="258.445619" transform="rotate(-0, 33.797985, 258.445619)">03    Observable history</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(33.797985 288.531767)">Eight steps, four channels</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(33.797985 302.548205)">Raw sequence and condition</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(33.797985 316.564642)">11 second-order statistics</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #087965; font: 700 11.3px 'DejaVu Sans'; text-anchor: start" x="316.937827" y="258.445619" transform="rotate(-0, 316.937827, 258.445619)">04    SSGE representation</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(316.937827 288.531767)">Sequence vector 32 + statistics 16</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(316.937827 302.548205)">Linear fusion and unit norm</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(316.937827 316.564642)">Euclidean distance differences</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #142f49; font: 700 11.3px 'DejaVu Sans'; text-anchor: start" x="634.397649" y="173.56284" transform="rotate(-0, 634.397649, 173.56284)">05    Geometry learning</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(634.397649 203.648988)">Equal triplet loss within panels</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(634.397649 217.665425)">Weighted mean across panels</text>
+    <text style="fill: #142f49; font: 10.4px 'DejaVu Sans'" transform="translate(634.397649 231.681863)">160 paired AdamW updates</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 249.441638 120.766824
+Q 271.035938 120.766824 291.064992 120.766824
+" style="fill: none; stroke: #657386; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 287.064992 118.766824
+L 291.064992 120.766824
+L 287.064992 122.766824
+L 287.064992 118.766824
+z
+" style="fill: #657386; stroke: #657386; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 249.441638 290.532383
+Q 271.035938 290.532383 291.064992 290.532383
+" style="fill: none; stroke: #657386; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 287.064992 288.532383
+L 291.064992 290.532383
+L 287.064992 292.532383
+L 287.064992 288.532383
+z
+" style="fill: #657386; stroke: #657386; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 566.227482 122.259552
+Q 588.493761 147.291665 609.71974 171.154257
+" style="fill: none; stroke: #657386; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 608.555609 166.836295
+L 609.71974 171.154257
+L 605.566892 169.494785
+L 608.555609 166.836295
+z
+" style="fill: #657386; stroke: #657386; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 566.181398 288.995402
+Q 588.495269 262.237411 609.80668 236.681533
+" style="fill: none; stroke: #657386; stroke-width: 1.4; stroke-linecap: round"/>
+    <path d="M 605.708886 238.472645
+L 609.80668 236.681533
+L 608.780893 241.034435
+L 605.708886 238.472645
+z
+" style="fill: #657386; stroke: #657386; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="fill: #ad492d; font: 700 10px 'DejaVu Sans'; text-anchor: start" x="624.959654" y="304.679513" transform="rotate(-0, 624.959654, 304.679513)">Evaluation</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #142f49; font: 10px 'DejaVu Sans'" transform="translate(624.959654 333.498645)">Held-out rankings, transfer,</text>
+    <text style="fill: #142f49; font: 10px 'DejaVu Sans'" transform="translate(624.959654 344.696458)">forecasting and retrieval</text>
+   </g>
+  </g>
+  <g id="text_13">
+   <text style="fill: #142f49; font: 700 16px 'DejaVu Sans'; text-anchor: start" x="17.15976" y="19.3575" transform="rotate(-0, 17.15976, 19.3575)">01    FDG-Net   /   From finite histories to future distribution geometry</text>
+  </g>
+  <g id="text_14">
+   <text style="fill: #657386; font: 9px 'DejaVu Sans'; text-anchor: middle" x="436.19976" y="395.327801" transform="rotate(-0, 436.19976, 395.327801)">Only finite supervision enters training. Oracle geometry is reserved for evaluation.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8f53cac78e">
+   <rect x="7.2" y="28.81048" width="857.99952" height="353.678247"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,482 @@
+[
+  {
+    "seconds": 3.5436391830444336,
+    "draws": 3686400,
+    "dataset": "electricity",
+    "columns": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "start": "2016-07-01 02:00:00",
+    "end": "2019-07-02 01:00:00",
+    "rows": 26304,
+    "regular_rows": 26304,
+    "missing_rows": 0,
+    "file_sha256": "7e45845d54c5219bad0ae6bc1b5316cf8ff9cead5d33fa998a5a51c2e4a497ad",
+    "url": "https://huggingface.co/datasets/dunzane/time-series-dataset/resolve/main/LSF/electricity/electricity.csv",
+    "segments": [
+      0,
+      7891,
+      9469,
+      11047,
+      12625,
+      14204,
+      15782,
+      18412,
+      21043,
+      26304
+    ],
+    "folds": [
+      [
+        7890,
+        7891,
+        9468,
+        7876
+      ],
+      [
+        9468,
+        9469,
+        11046,
+        9454
+      ],
+      [
+        11046,
+        11047,
+        12624,
+        11032
+      ],
+      [
+        12624,
+        12625,
+        14203,
+        12610
+      ],
+      [
+        14203,
+        14204,
+        15781,
+        14189
+      ]
+    ],
+    "splits": [
+      960,
+      327,
+      327,
+      656
+    ],
+    "mean": [
+      25.585223672538334,
+      109.44227601064505,
+      34.08237232289951,
+      392.2343175769864
+    ],
+    "std": [
+      24.419312139330017,
+      27.450766879937035,
+      87.2264639918899,
+      142.40412104245635
+    ],
+    "files": {
+      "samples.npz": "bc4b357f1a138b24c5d91aace736f3877194cd78a5c8271413edca2bdd8e5501"
+    }
+  },
+  {
+    "train_seconds": 1.6970112323760986,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126001,
+    "dataset": "electricity",
+    "rss_mb": 678.3515625,
+    "files": {
+      "Supervised_126001.pt": "95b7b46e42af4d4561746516f0ffcd7875e6ba5f93748653e2c01a731fb1e44b",
+      "Supervised_126001.csv": "a63a5cc63584b5fa65d8dffdf0657904f05f719b758a4ed21b03f67ddf6c646a",
+      "Supervised_126001.npz": "9479e0c5f5f6327c83939c2c5368b673256592ce151561948fb347f47044647c"
+    }
+  },
+  {
+    "train_seconds": 2.0186092853546143,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126002,
+    "dataset": "electricity",
+    "rss_mb": 670.546875,
+    "files": {
+      "Supervised_126002.pt": "89f64cbf731d030553214929844d01b9ce2a6cbe6eaa37499a8766d30b03dfff",
+      "Supervised_126002.csv": "96e468aaec606f35dd9151422a400c3aa81f2a6a23eeacc907fece9153da1b40",
+      "Supervised_126002.npz": "b7204840830114122b1e533a360d7da86471e9ed232111e862f2526beea60ad3"
+    }
+  },
+  {
+    "train_seconds": 2.732125759124756,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126003,
+    "dataset": "electricity",
+    "rss_mb": 670.48046875,
+    "files": {
+      "Supervised_126003.pt": "1555c5a530b26b3881ee136c651f5cd4e288980790801c85660db62990e1397f",
+      "Supervised_126003.csv": "b9c8de3a2041787033a876ff1eb8ab56a8c91ecd6b2fc5ff90d21346408dea78",
+      "Supervised_126003.npz": "2fd6835a2659b691e38645b8c14553186f6682dcc8d3e16ef1f5cd5ebf212545"
+    }
+  },
+  {
+    "train_seconds": 3.6366612911224365,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126004,
+    "dataset": "electricity",
+    "rss_mb": 669.921875,
+    "files": {
+      "Supervised_126004.pt": "a9ee53d7bc7ff057c4fb959586c574f20cd898a1e345288c8960102a1be74789",
+      "Supervised_126004.csv": "994a70ed231504c966586b9876fa35a6c4ce220e5e46ad387a8fe23cdd551e87",
+      "Supervised_126004.npz": "13e33debd2ee88ac49f848978a2a227c06110279e12c33dab7c756233e3f8e66"
+    }
+  },
+  {
+    "train_seconds": 1.8554785251617432,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126005,
+    "dataset": "electricity",
+    "rss_mb": 671.26171875,
+    "files": {
+      "Supervised_126005.pt": "e9c36dbffa09a49fcf991f00958527d1034425aac6ef2df570e47c24c9801f2f",
+      "Supervised_126005.csv": "a8429fb5e85bf6920be7f8da3c8dd0dd871d29b90ce0c9ee29f8812d997dfec0",
+      "Supervised_126005.npz": "91a9b70f329b30996ea161a264b97eebcb5859a6efd4082b05e6dbddfcfb216a"
+    }
+  },
+  {
+    "train_seconds": 4.76837158203125e-07,
+    "steps": 0,
+    "method": "Teacher",
+    "seed": 126001,
+    "dataset": "electricity",
+    "rss_mb": 535.4609375,
+    "files": {
+      "Teacher_126001.csv": "4fbfe35889023886bc057c9cf13102bbf117d2df5e95070e00b4f78a9f7b6af1",
+      "Teacher_126001.npz": "a64663bd11dd0cc030d38fe63181ffe09f4534ab42abbd92df2cf2419612c439"
+    }
+  },
+  {
+    "seconds": 4.232934474945068,
+    "draws": 3686400,
+    "dataset": "weather",
+    "columns": [
+      "p (mbar)",
+      "T (degC)",
+      "rh (%)",
+      "wv (m/s)"
+    ],
+    "start": "2020-01-01 00:10:00",
+    "end": "2021-01-01 00:00:00",
+    "rows": 52696,
+    "regular_rows": 52704,
+    "missing_rows": 10,
+    "file_sha256": "34ee981d07313e51da2a50bb600072c8ae4a69cb4b0651f4cb93a069d7a2ba63",
+    "url": "https://huggingface.co/datasets/dunzane/time-series-dataset/resolve/main/LSF/weather/weather.csv",
+    "segments": [
+      0,
+      15811,
+      18973,
+      22135,
+      25297,
+      28460,
+      31622,
+      36892,
+      42163,
+      52704
+    ],
+    "folds": [
+      [
+        15810,
+        15811,
+        18972,
+        15780
+      ],
+      [
+        18972,
+        18973,
+        22134,
+        18942
+      ],
+      [
+        22134,
+        22135,
+        25296,
+        22080
+      ],
+      [
+        25296,
+        25297,
+        28459,
+        25242
+      ],
+      [
+        28459,
+        28460,
+        31621,
+        28405
+      ]
+    ],
+    "splits": [
+      960,
+      657,
+      657,
+      1316
+    ],
+    "mean": [
+      991.9730105622667,
+      5.6237619378913415,
+      70.18456897096958,
+      2.5849803921568624
+    ],
+    "std": [
+      10.788909815094573,
+      4.8440827319921524,
+      16.230440194354156,
+      1.8884128761036012
+    ],
+    "files": {
+      "samples.npz": "f095394d9ca1440cda26e3563e398f6ba8706a5fa9c1a2771a32bc3739e1a105"
+    }
+  },
+  {
+    "train_seconds": 1.8304083347320557,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126001,
+    "dataset": "weather",
+    "rss_mb": 737.59375,
+    "files": {
+      "Supervised_126001.pt": "75c36cdc17aef659b57ebc8e370fab9d3af419b93d9a698765c0f392e13571e0",
+      "Supervised_126001.csv": "6358373d62df4a467bb88e9fcd6fa3f4f468a9d5956cbac59629714b7f5ceb98",
+      "Supervised_126001.npz": "92190a258321be6b0b033ade6a1e06b130961c24044936b6d66595ee70b9afaa"
+    }
+  },
+  {
+    "train_seconds": 1.2878305912017822,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126002,
+    "dataset": "weather",
+    "rss_mb": 728.78125,
+    "files": {
+      "Supervised_126002.pt": "0cca0c00c9e81989c8a8ec1433820823fcf1d2a37664a604ac772ebfd90488a1",
+      "Supervised_126002.csv": "660a5784e27b94a32ec3d5f6202f99eee24575555ef56edc1c5170da74e66207",
+      "Supervised_126002.npz": "e230009c1c4b797b3c737ddf58de92f1aa12a8209d27b1c507e6417d1648a855"
+    }
+  },
+  {
+    "train_seconds": 2.759939193725586,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126003,
+    "dataset": "weather",
+    "rss_mb": 726.22265625,
+    "files": {
+      "Supervised_126003.pt": "86cb57b1b1e857498675bc97da4c69a97e71469c1e4918d1eac6032afedb703f",
+      "Supervised_126003.csv": "35570c2289f951c216be26c8be7a041e8ceb2ab405ae008ea1ca6b96ebfc50b3",
+      "Supervised_126003.npz": "9dd625e01b9f3d4c77c9c26df3dcec388e55f7cdde8f485cf0d7929752b25786"
+    }
+  },
+  {
+    "train_seconds": 1.2750988006591797,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126004,
+    "dataset": "weather",
+    "rss_mb": 729.14453125,
+    "files": {
+      "Supervised_126004.pt": "63fd16511cce8e30dcb48992a470181e31f41d1c94d0054f42b3a88a39296d71",
+      "Supervised_126004.csv": "a437eb4d573d70cb39b8c06edb09405b1f0ff27a67b1ec326c6ef5ebc3bade5d",
+      "Supervised_126004.npz": "a7cd1eda6fa6b4609566ccc146b75f32b218ec91bc2492e5409d2b8b532f94e0"
+    }
+  },
+  {
+    "train_seconds": 1.287656307220459,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126005,
+    "dataset": "weather",
+    "rss_mb": 731.46875,
+    "files": {
+      "Supervised_126005.pt": "d02d4e4cc66cd8870950488646afebd7f568512f566dd18ecdac41e53bf5249e",
+      "Supervised_126005.csv": "917a3d96779043d7c7fd790156c4099b43304e0289a29d0149721663e350cf95",
+      "Supervised_126005.npz": "787d62469b5f977f4ea7690a61ef473b06627f6d06841c9cc8bc0a4f156f1c39"
+    }
+  },
+  {
+    "train_seconds": 7.152557373046875e-07,
+    "steps": 0,
+    "method": "Teacher",
+    "seed": 126001,
+    "dataset": "weather",
+    "rss_mb": 736.0703125,
+    "files": {
+      "Teacher_126001.csv": "79d66a6ca93449c02d2ba33b39fdca0b72f15f75cb936c64f1e936efb79f741b",
+      "Teacher_126001.npz": "f8022214baa8c52ae10e0d8e60bd03ec18d408df44131e9aa1d535b7341ec0bd"
+    }
+  },
+  {
+    "seconds": 3.0097339153289795,
+    "draws": 3686400,
+    "dataset": "traffic",
+    "columns": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "start": "2016-07-01 02:00:00",
+    "end": "2018-07-02 01:00:00",
+    "rows": 17544,
+    "regular_rows": 17544,
+    "missing_rows": 0,
+    "file_sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+    "url": "https://huggingface.co/datasets/dunzane/time-series-dataset/resolve/main/LSF/traffic/traffic.csv",
+    "segments": [
+      0,
+      5263,
+      6315,
+      7368,
+      8421,
+      9473,
+      10526,
+      12280,
+      14035,
+      17544
+    ],
+    "folds": [
+      [
+        5262,
+        5263,
+        6314,
+        5248
+      ],
+      [
+        6314,
+        6315,
+        7367,
+        6300
+      ],
+      [
+        7367,
+        7368,
+        8420,
+        7353
+      ],
+      [
+        8420,
+        8421,
+        9472,
+        8406
+      ],
+      [
+        9472,
+        9473,
+        10525,
+        9458
+      ]
+    ],
+    "splits": [
+      960,
+      218,
+      218,
+      437
+    ],
+    "mean": [
+      0.045285350560516816,
+      0.04705152954588638,
+      0.10451115333460004,
+      0.054898574957248716
+    ],
+    "std": [
+      0.053114319007466056,
+      0.05067644528031487,
+      0.08352508795754968,
+      0.03298954705017563
+    ],
+    "files": {
+      "samples.npz": "d1e31cc36274efb2e2b3694de9cd16f2ec1516bc37f2a24db47afeeeb8c28131"
+    }
+  },
+  {
+    "train_seconds": 1.2114040851593018,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126001,
+    "dataset": "traffic",
+    "rss_mb": 738.28125,
+    "files": {
+      "Supervised_126001.pt": "a9e5e74d93ef115935fecbf151d9ef2a8b944f591bad6ad53d4b7597ad686e64",
+      "Supervised_126001.csv": "e74d9b000a88f0756cada87e7f8923a51f9b38cf26682a636300496a22b73583",
+      "Supervised_126001.npz": "29d6fa5e73d901c0d662f14628adb1cd391e49d93acc607742fc713b5fbc5b8a"
+    }
+  },
+  {
+    "train_seconds": 1.2328510284423828,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126002,
+    "dataset": "traffic",
+    "rss_mb": 728.78125,
+    "files": {
+      "Supervised_126002.pt": "00076e312339d16f7b14e980b77b57be316f885a5fca3166e42af8f8d5538f9c",
+      "Supervised_126002.csv": "544a1569bb56c4fc0b9df2d84445541ecef6fdb900c5e0af9ea5c7ce7116bae1",
+      "Supervised_126002.npz": "26329b3cccadb76300f9cb1d32991231a39ea2f18ae321bf625e2cd244e3719d"
+    }
+  },
+  {
+    "train_seconds": 1.1611967086791992,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126003,
+    "dataset": "traffic",
+    "rss_mb": 731.38671875,
+    "files": {
+      "Supervised_126003.pt": "f32c4f6d0ff3ce961d7a7a2f155b8aa7be40f44dfb7abb701170898fb2ca0f53",
+      "Supervised_126003.csv": "024012ccef302b9717d745bedb69da1488c746e6a1051b81f252bcdc8935bdbd",
+      "Supervised_126003.npz": "e04023057200ac99214c20a64bac2cecbac4bfe42cdc4d50c82c50cfdd502b7d"
+    }
+  },
+  {
+    "train_seconds": 1.248734951019287,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126004,
+    "dataset": "traffic",
+    "rss_mb": 729.14453125,
+    "files": {
+      "Supervised_126004.pt": "2b698cb7724e320046194f30d7547b46eee2ed38d7f02221a15d67cc2447cf2d",
+      "Supervised_126004.csv": "ad0a4bd35ce94f1d6230b967a0c563857036b85056a7450421fda756b5a7aa5c",
+      "Supervised_126004.npz": "5247c5e76777ecdc678fe68d82f92ebfbea84e19933d973d6915cdab8fc88bf7"
+    }
+  },
+  {
+    "train_seconds": 1.230703353881836,
+    "steps": 160,
+    "method": "Supervised",
+    "seed": 126005,
+    "dataset": "traffic",
+    "rss_mb": 732.84765625,
+    "files": {
+      "Supervised_126005.pt": "038bfa8fe6f591a9aabed72e5502769dff8f0a460630410687b3d52a5b70304d",
+      "Supervised_126005.csv": "44d3b38576280e03694bf8bb3a5127255902f76baf7d7784d6c4dca9608a6385",
+      "Supervised_126005.npz": "7ccac8e717b4a064f3cca5490e9ee408855db38443256fe8edbe92aca3a5c649"
+    }
+  },
+  {
+    "train_seconds": 4.76837158203125e-07,
+    "steps": 0,
+    "method": "Teacher",
+    "seed": 126001,
+    "dataset": "traffic",
+    "rss_mb": 738.28125,
+    "files": {
+      "Teacher_126001.csv": "808148924b2d94f02991e03478d801ac195654d9e88aed6cba2cd857e0a95202",
+      "Teacher_126001.npz": "8acff2305e2a978eecf794f544b2a44420418702a0e79eb1e02b068306c2824a"
+    }
+  }
+]
