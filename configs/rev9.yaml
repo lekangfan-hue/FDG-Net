@@ -1,0 +1,35 @@
+fav: dbff127c1fa0fea065ef688edade8f9c7caf3ff7
+official: 21b050fc230d35c7e1c4507c8da3dcd81dc9e1b9
+mirror: d89ac15b2bc948a00a06df6f880f8fdbff33bc5f
+datasets: [ETTh1, ETTh2, ETTm1, ETTm2, ECL, Traffic, Weather, PEMS03, PEMS08]
+seeds: [126001,126002,126003,126004,126005]
+arms: [A,B,E,F,G,H,I,J,K,SSGE_S5]
+channels_sensitivity: [ECL,Traffic,PEMS03,PEMS08]
+G: {length: 8, horizon: 8, B: 24, C: 5, R: 32, splits: [0,30,36,42,48,54,60,70,80,100], per_fold: 192, batch: 12, steps: 160}
+states: {k: 8, seed: 1701, n_init: 20, minimum: 4, samples: 8, coverage: 0.60, min_blocks: 3, order: 0.8, rho: 0.7, tie: 1.0e-12}
+roles: [Query,RefA,RefB]
+blocks: [8,16]
+R: [4,8,16,32]
+repeats: 200
+bootstrap: {samples: 10000, cycles: 2, minimum: 8, valid: 0.90, p: 0.05, pp: 1.0}
+primary: [I-A,I-H,I-G,I-SSGE_S5]
+secondary: [H-A,G-A,I-J,I-K,G-F,G-E,interaction]
+seed_scale: 91703
+seed_sampling: 91704
+seed_boot: 91705
+P: {models: [DF,DistDF,A,H,I,SSGE_S5,Random], seeds: [126001,126002,126003], lookback: 96, test_drop_last: false, pretrained_per_group: 4}
+implementation:
+  state_fit: all valid history-only starts in first 30 percent
+  role_grid: retain absolute nominal block numbers across missing windows
+  coverage: observations in eligible states divided by valid windows in the three roles
+  train_library: 960 training histories, greedy distance order with disjoint future targets
+  bootstrap: circular two-cycle starts, last partial cycle retained, count full cycles for eligibility, require two reference observations and one Query
+  CI: percentile conditional on fitted models, require coverage and blocks and AB stability for confirmation
+  margin: per-anchor rank quartiles, exchange refs before averaging
+  neighbor_agreement: recall at one and two
+  P2_random: fixed untrained SSGE with paired seed
+  P2_group_folds: project G 0-60 percent split onto the official P training interval
+  P_sampling: common per-seed epoch permutations for train and validation, test all origins, evaluation vectorized
+  missing: keep first duplicate on nominal grid and exclude all windows touching missing or -9999
+  aggregation: available datasets only with denominators, no imputation
+  report: rendering excluded from executable hash, archived separately

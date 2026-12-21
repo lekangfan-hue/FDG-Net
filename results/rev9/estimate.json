@@ -1,0 +1,232 @@
+{
+  "tasks": {
+    "P1": 216,
+    "P2": 540,
+    "main": 450,
+    "mid": 60,
+    "pretrain": 5328,
+    "scale": 36
+  },
+  "P_max_steps": 37554720,
+  "hypothetical_gpu_hours_at_10ms": 104.31866666666667,
+  "G_teacher_draws": 47923200,
+  "P_teacher_draws": 1636761600,
+  "P_table": [
+    {
+      "dataset": "ETTh1",
+      "h": 96,
+      "steps": 66,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTh1",
+      "h": 192,
+      "steps": 65,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTh1",
+      "h": 336,
+      "steps": 64,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTh1",
+      "h": 720,
+      "steps": 61,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTh2",
+      "h": 96,
+      "steps": 66,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTh2",
+      "h": 192,
+      "steps": 65,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTh2",
+      "h": 336,
+      "steps": 64,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTh2",
+      "h": 720,
+      "steps": 61,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTm1",
+      "h": 96,
+      "steps": 268,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTm1",
+      "h": 192,
+      "steps": 267,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTm1",
+      "h": 336,
+      "steps": 266,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTm1",
+      "h": 720,
+      "steps": 263,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTm2",
+      "h": 96,
+      "steps": 268,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTm2",
+      "h": 192,
+      "steps": 267,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTm2",
+      "h": 336,
+      "steps": 266,
+      "epochs": 100
+    },
+    {
+      "dataset": "ETTm2",
+      "h": 720,
+      "steps": 263,
+      "epochs": 100
+    },
+    {
+      "dataset": "ECL",
+      "h": 96,
+      "steps": 1138,
+      "epochs": 10
+    },
+    {
+      "dataset": "ECL",
+      "h": 192,
+      "steps": 1132,
+      "epochs": 10
+    },
+    {
+      "dataset": "ECL",
+      "h": 336,
+      "steps": 1123,
+      "epochs": 10
+    },
+    {
+      "dataset": "ECL",
+      "h": 720,
+      "steps": 1099,
+      "epochs": 10
+    },
+    {
+      "dataset": "Traffic",
+      "h": 96,
+      "steps": 1511,
+      "epochs": 100
+    },
+    {
+      "dataset": "Traffic",
+      "h": 192,
+      "steps": 749,
+      "epochs": 100
+    },
+    {
+      "dataset": "Traffic",
+      "h": 336,
+      "steps": 740,
+      "epochs": 100
+    },
+    {
+      "dataset": "Traffic",
+      "h": 720,
+      "steps": 716,
+      "epochs": 100
+    },
+    {
+      "dataset": "Weather",
+      "h": 96,
+      "steps": 523,
+      "epochs": 100
+    },
+    {
+      "dataset": "Weather",
+      "h": 192,
+      "steps": 1002,
+      "epochs": 100
+    },
+    {
+      "dataset": "Weather",
+      "h": 336,
+      "steps": 939,
+      "epochs": 100
+    },
+    {
+      "dataset": "Weather",
+      "h": 720,
+      "steps": 400,
+      "epochs": 100
+    },
+    {
+      "dataset": "PEMS03",
+      "h": 12,
+      "steps": 488,
+      "epochs": 100
+    },
+    {
+      "dataset": "PEMS03",
+      "h": 24,
+      "steps": 487,
+      "epochs": 100
+    },
+    {
+      "dataset": "PEMS03",
+      "h": 36,
+      "steps": 974,
+      "epochs": 100
+    },
+    {
+      "dataset": "PEMS03",
+      "h": 48,
+      "steps": 973,
+      "epochs": 100
+    },
+    {
+      "dataset": "PEMS08",
+      "h": 12,
+      "steps": 1325,
+      "epochs": 100
+    },
+    {
+      "dataset": "PEMS08",
+      "h": 24,
+      "steps": 1324,
+      "epochs": 100
+    },
+    {
+      "dataset": "PEMS08",
+      "h": 36,
+      "steps": 1322,
+      "epochs": 100
+    },
+    {
+      "dataset": "PEMS08",
+      "h": 48,
+      "steps": 1321,
+      "epochs": 100
+    }
+  ]
+}

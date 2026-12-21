@@ -1,0 +1,14 @@
+raw/
+smoke/
+*/G/
+*/scale/
+*/P/
+*/pretrain/
+runtime.lock
+split_manifest.csv
+*/summary/
+*/protocol/
+*/runtime_v1/
+*/P1_gpu*.log
+*/P2_gpu*.log
+*/pretrain_gpu*.log

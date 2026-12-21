@@ -1,0 +1,60 @@
+{'dataset': 'ETTh1', 'horizon': 96, 'batch': 128, 'P1_peak_MiB': 506.15771484375, 'P2_head_peak_MiB': 504.05419921875}
+{'dataset': 'ETTh1', 'horizon': 192, 'batch': 128, 'P1_peak_MiB': 514.265625, 'P2_head_peak_MiB': 508.0009765625}
+{'dataset': 'ETTh1', 'horizon': 336, 'batch': 128, 'P1_peak_MiB': 533.51904296875, 'P2_head_peak_MiB': 515.51220703125}
+{'dataset': 'ETTh1', 'horizon': 720, 'batch': 128, 'P1_peak_MiB': 598.5654296875, 'P2_head_peak_MiB': 542.873046875}
+{'dataset': 'ETTh2', 'horizon': 96, 'batch': 128, 'P1_peak_MiB': 727.86083984375, 'P2_head_peak_MiB': 727.77685546875}
+{'dataset': 'ETTh2', 'horizon': 192, 'batch': 128, 'P1_peak_MiB': 733.13037109375, 'P2_head_peak_MiB': 733.23974609375}
+{'dataset': 'ETTh2', 'horizon': 336, 'batch': 128, 'P1_peak_MiB': 533.51904296875, 'P2_head_peak_MiB': 515.51220703125}
+{'dataset': 'ETTh2', 'horizon': 720, 'batch': 128, 'P1_peak_MiB': 598.5654296875, 'P2_head_peak_MiB': 542.873046875}
+{'dataset': 'ETTm1', 'horizon': 96, 'batch': 128, 'P1_peak_MiB': 507.8193359375, 'P2_head_peak_MiB': 506.0283203125}
+{'dataset': 'ETTm1', 'horizon': 192, 'batch': 128, 'P1_peak_MiB': 515.92724609375, 'P2_head_peak_MiB': 509.97509765625}
+{'dataset': 'ETTm1', 'horizon': 336, 'batch': 128, 'P1_peak_MiB': 535.80419921875, 'P2_head_peak_MiB': 515.84326171875}
+{'dataset': 'ETTm1', 'horizon': 720, 'batch': 128, 'P1_peak_MiB': 791.0625, 'P2_head_peak_MiB': 776.5615234375}
+{'dataset': 'ETTm2', 'horizon': 96, 'batch': 128, 'P1_peak_MiB': 731.16064453125, 'P2_head_peak_MiB': 731.07666015625}
+{'dataset': 'ETTm2', 'horizon': 192, 'batch': 128, 'P1_peak_MiB': 736.43017578125, 'P2_head_peak_MiB': 736.53955078125}
+{'dataset': 'ETTm2', 'horizon': 336, 'batch': 128, 'P1_peak_MiB': 534.73291015625, 'P2_head_peak_MiB': 515.650390625}
+{'dataset': 'ETTm2', 'horizon': 720, 'batch': 128, 'P1_peak_MiB': 604.076171875, 'P2_head_peak_MiB': 545.5634765625}
+{'dataset': 'ECL', 'horizon': 96, 'batch': 16, 'P1_peak_MiB': 3139.2177734375, 'P2_head_peak_MiB': 3108.74365234375}
+{'dataset': 'ECL', 'horizon': 192, 'batch': 16, 'P1_peak_MiB': 3323.25341796875, 'P2_head_peak_MiB': 3114.587890625}
+{'dataset': 'ECL', 'horizon': 336, 'batch': 16, 'P1_peak_MiB': 3727.171875, 'P2_head_peak_MiB': 3124.70556640625}
+{'dataset': 'ECL', 'horizon': 720, 'batch': 16, 'P1_peak_MiB': 5553.79833984375, 'P2_head_peak_MiB': 3155.09130859375}
+Traceback (most recent call last):
+  File "/home/xyl001/zjy_work/FDG-Net-fav/tests/rev9/resource_check.py", line 38, in <module>
+    res=check_batch(data,x,stamp,n,h,dev)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/tests/rev9/resource_check.py", line 10, in check_batch
+    pred=model(u,mark,None,None)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/results/rev9/raw/official/models/TimeBridge.py", line 70, in forward
+    dec_out = self.forecast(x_enc, x_mark_enc, x_dec, x_mark_dec)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/results/rev9/raw/official/models/TimeBridge.py", line 64, in forecast
+    enc_out = self.encoder(x_enc)[0][:, :self.c_in, ...]
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/results/rev9/raw/official/layers/TimeBridge_EncDec.py", line 95, in forward
+    x, attn = attn_layer(x, attn_mask=attn_mask, tau=tau, delta=delta)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/results/rev9/raw/official/layers/TimeBridge_EncDec.py", line 224, in forward
+    new_x = self.axial_attn(x)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/results/rev9/raw/official/layers/TimeBridge_EncDec.py", line 241, in axial_attn
+    new_x = self.attention1(new_x, new_x, new_x)[0]
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xyl001/zjy_work/FDG-Net-fav/results/rev9/raw/official/layers/TimeBridge_EncDec.py", line 30, in forward
+    v = self.v_proj(v).reshape(B, S, H, -1)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xyl001/anaconda3/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 125, in forward
+    return F.linear(input, self.weight, self.bias)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 114.00 MiB. GPU 0 has a total capacity of 23.53 GiB of which 7.86 GiB is free. Process 108782 has 1.95 GiB memory in use. Process 191043 has 2.94 GiB memory in use. Including non-PyTorch memory, this process has 10.56 GiB memory in use. 10.12 GiB allowed; Of the allocated memory 9.46 GiB is allocated by PyTorch, and 602.19 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

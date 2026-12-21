@@ -1,0 +1,11 @@
+Mon Dec 21 18:53:24 CST 2026
+stage     status  
+P1        COMPLETE      20
+          PENDING      196
+P2        PENDING      540
+main      COMPLETE     450
+mid       COMPLETE      60
+pretrain  PENDING     5328
+scale     COMPLETE      36
+dtype: int64
+INCOMPLETE: pending or failed jobs retained in job_status.csv

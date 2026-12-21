@@ -1,0 +1,13 @@
+{
+  "protocol": "e1fa59ec666750b882cc1f465982ef9a56f2de7c83015c3bf87d04cf251011c0",
+  "sha256": {
+    "scripts/rev9/memory.py": "f7f74bf955ced531dd589c442f1beeac33c62578fbcb8f806e32571faa25ae86",
+    "scripts/rev9/runtime.py": "e86867ddaa08355c883300c8738df250ea2452d8f469ecd89e8329546ebc6169",
+    "scripts/rev9/launch.sh": "a03529e62f2c93cfa444984d07ceaf525b799b1266c8a1d159fa1210b2ae4e67",
+    "tests/rev9/resource_check.py": "fc98b92259e87ecced0e93b86b84e7996a9854d48da486ad200b2edc10c5d77c",
+    "tests/rev9/verify_memory.py": "3badeb5aa66a74aa254d27a4754deb2302231c588fca394859fb4f705ff6d115",
+    "results/rev9/Traffic_memory_equivalence.csv": "daf4c55b76257a9600a8cd7d5796f5a452f8492ced5edb609c53568cf1d79f5f",
+    "results/rev9/P_training_batch_check.csv": "28e72878a2b075b985f9794458fb39edd0711f32b295b55a27bc951256659698"
+  },
+  "difference": "Traffic only: rematerialize TimeBridge encoder blocks and attention mixers, preserve_rng_state=True. CUDA allocator expandable segments. No batch or method changes."
+}

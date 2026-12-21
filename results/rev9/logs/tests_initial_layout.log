@@ -1,0 +1,45 @@
+.........F.......                                                        [100%]
+=================================== FAILURES ===================================
+_________________________________ test_perturb _________________________________
+
+    def test_perturb():
+        d=read(cache('ETTh1'))
+        t=d['val8'][0]
+        b=dict(d,x=d['x'].copy())
+        b['x'][t+8:]+=1000
+        for k in ('x','stats','placebo'):
+            np.testing.assert_array_equal(features(d,[t])[k],features(b,[t])[k])
+        # Replay the complete real training teacher on original and changed futures.
+        dev=env()
+        a=teacher(d,'ETTh1',dev)
+        altered=teacher(b,'ETTh1',dev)
+>       for k in a:np.testing.assert_array_equal(a[k],altered[k])
+
+tests/rev9/test_rev9.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (<built-in function eq>, array([[[[ 9.70534494e-02,  4.30983473e-02,  1.75980454e-02, ...,
+           6.47829907e-02, ....17185707e+00,  2.29358216e+00,  1.57974941e+00, ...,
+           1.57359235e-01,  3.92576474e-01,  2.53927789e-01]]]]))
+kwds = {'err_msg': '', 'verbose': True, 'header': 'Arrays are not equal', 'strict': False}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+>           return func(*args, **kwds)
+E           AssertionError: 
+E           Arrays are not equal
+E           
+E           Mismatched elements: 125 / 403200 (0.031%)
+E           Max absolute difference: 1.23174923e-09
+E           Max relative difference: 7.13818194e-08
+E            x: array([[[[ 9.705345e-02,  4.309835e-02,  1.759805e-02, ...,
+E                      6.478299e-02,  5.218805e-01,  6.351179e-01],
+E                    [ 1.100374e-02,  1.617406e-02,  3.607656e-02, ...,...
+E            y: array([[[[ 9.705345e-02,  4.309835e-02,  1.759805e-02, ...,
+E                      6.478299e-02,  5.218805e-01,  6.351179e-01],
+E                    [ 1.100374e-02,  1.617406e-02,  3.607656e-02, ...,...
+
+../../anaconda3/lib/python3.10/contextlib.py:79: AssertionError
+=========================== short test summary info ============================
+FAILED tests/rev9/test_rev9.py::test_perturb - AssertionError: 

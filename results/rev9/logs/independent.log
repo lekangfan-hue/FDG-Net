@@ -1,0 +1,10 @@
+ETTh1 {'K': 2, 'P_groups': 2}
+ETTh2 {'K': 2, 'P_groups': 2}
+ETTm1 {'K': 8, 'valid': 9815, 'expanded_samples': 10, 'P_groups': 2}
+ETTm2 {'K': 4, 'valid': 9739, 'expanded_samples': 10, 'P_groups': 2}
+ECL {'K': 4, 'valid': 9015, 'expanded_samples': 10, 'P_groups': 81}
+Traffic {'K': 2, 'P_groups': 216}
+Weather {'K': 5, 'valid': 9780, 'expanded_samples': 10, 'P_groups': 6}
+PEMS03 {'K': 5, 'valid': 9992, 'expanded_samples': 10, 'P_groups': 90}
+PEMS08 {'K': 4, 'valid': 9996, 'expanded_samples': 10, 'P_groups': 43}
+{'protocol': 'e1fa59ec666750b882cc1f465982ef9a56f2de7c83015c3bf87d04cf251011c0', 'timestamp': '2026-12-21 19:00:31 +0800', 'G_model_hashes': 546, 'datasets': {'ETTh1': {'K': 2, 'P_groups': 2}, 'ETTh2': {'K': 2, 'P_groups': 2}, 'ETTm1': {'K': 8, 'valid': 9815, 'expanded_samples': 10, 'P_groups': 2}, 'ETTm2': {'K': 4, 'valid': 9739, 'expanded_samples': 10, 'P_groups': 2}, 'ECL': {'K': 4, 'valid': 9015, 'expanded_samples': 10, 'P_groups': 81}, 'Traffic': {'K': 2, 'P_groups': 216}, 'Weather': {'K': 5, 'valid': 9780, 'expanded_samples': 10, 'P_groups': 6}, 'PEMS03': {'K': 5, 'valid': 9992, 'expanded_samples': 10, 'P_groups': 90}, 'PEMS08': {'K': 4, 'valid': 9996, 'expanded_samples': 10, 'P_groups': 43}}, 'P_jobs': 14, 'P_origins': 56270, 'holm': 36}

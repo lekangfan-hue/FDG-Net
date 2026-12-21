@@ -1,0 +1,10 @@
+Collecting POT
+  Downloading pot-0.9.7.post1-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (32.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 32.9/32.9 MB 10.9 MB/s eta 0:00:00
+Collecting torch-dct
+  Downloading torch_dct-0.1.6-py3-none-any.whl (5.1 kB)
+Installing collected packages: torch-dct, POT
+Successfully installed POT-0.9.7.post1 torch-dct-0.1.6
+
+[notice] A new release of pip is available: 23.0.1 -> 26.3.1
+[notice] To update, run: /home/xyl001/zjy_work/FDG-Net-fav/../FDG-Net/.venv/bin/python -m pip install --upgrade pip

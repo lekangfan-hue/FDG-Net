@@ -1,0 +1,39 @@
+dataset,R,subset,K,coverage,status,mae,disagreement,q0,q1,q2,q3,reason
+ECL,4,available,4,0.9390243902439024,OK,0.1695872432873094,0.181875,0.406875,0.080625,0.058125,,
+ECL,8,available,4,0.9390243902439024,OK,0.1068095497710511,0.1291666666666667,0.37,0.010625,0.006875,,
+ETTm1,4,available,8,1,OK,0.4128422321063023,0.1843303571428571,0.34046875,0.2200625,0.0999375,0.045625,
+ETTm1,8,available,8,1,OK,0.3136256788706653,0.1298065476190476,0.28453125,0.1446875,0.0409375,0.018125,
+ETTm1,16,available,7,0.9667049368541906,OK,0.2601402204170848,0.07571428571428562,0.2107142857142857,0.05946428571428568,0.009107142857142854,0.006190476190476188,
+ETTm2,4,available,4,0.965556831228473,OK,0.2777649685549655,0.115,0.260625,0.07625,0.008125,,
+ETTm2,8,available,4,0.965556831228473,OK,0.1995128268594529,0.1004166666666667,0.26875,0.031875,0.000625,,
+PEMS03,4,available,5,0.7859327217125383,OK,0.1975767528393321,0.04916666666666658,0.13725,0.0125,0.004,0,
+PEMS03,8,available,5,0.7859327217125383,OK,0.1373244044992594,0.0284999999999999,0.08550000000000001,0,0,0,
+PEMS08,4,available,4,0.7488789237668162,OK,0.217214864267132,0.08812499999999998,0.14125,0.091875,0.03125,,
+PEMS08,8,available,4,0.7488789237668162,OK,0.1923308053149345,0.07854166666666665,0.13,0.1,0.005625,,
+Weather,4,available,5,0.9483282674772036,OK,0.1937027456657783,0.20825,0.35375,0.2615,0.1035,0.07350000000000001,
+Weather,8,available,5,0.9483282674772036,OK,0.1495030256672401,0.1675833333333333,0.304,0.224,0.06725,0.03900000000000001,
+Weather,16,available,5,0.9483282674772036,OK,0.1288279312286134,0.1405833333333333,0.26475,0.1985,0.04575,0.024,
+ETTh1,4,available,2,,NA,,,,,,,K<4 or unavailable
+ETTh1,4,common32,2,,NA,,,,,,,K<4 or unavailable
+ETTh1,8,available,2,,NA,,,,,,,K<4 or unavailable
+ETTh1,8,common32,2,,NA,,,,,,,K<4 or unavailable
+ETTh1,16,available,2,,NA,,,,,,,K<4 or unavailable
+ETTh1,16,common32,2,,NA,,,,,,,K<4 or unavailable
+ETTh1,32,available,2,,NA,,,,,,,K<4 or unavailable
+ETTh1,32,common32,2,,NA,,,,,,,K<4 or unavailable
+ETTh2,4,available,2,,NA,,,,,,,K<4 or unavailable
+ETTh2,4,common32,2,,NA,,,,,,,K<4 or unavailable
+ETTh2,8,available,2,,NA,,,,,,,K<4 or unavailable
+ETTh2,8,common32,2,,NA,,,,,,,K<4 or unavailable
+ETTh2,16,available,2,,NA,,,,,,,K<4 or unavailable
+ETTh2,16,common32,2,,NA,,,,,,,K<4 or unavailable
+ETTh2,32,available,2,,NA,,,,,,,K<4 or unavailable
+ETTh2,32,common32,2,,NA,,,,,,,K<4 or unavailable
+Traffic,4,available,2,,NA,,,,,,,K<4 or unavailable
+Traffic,4,common32,2,,NA,,,,,,,K<4 or unavailable
+Traffic,8,available,2,,NA,,,,,,,K<4 or unavailable
+Traffic,8,common32,2,,NA,,,,,,,K<4 or unavailable
+Traffic,16,available,2,,NA,,,,,,,K<4 or unavailable
+Traffic,16,common32,2,,NA,,,,,,,K<4 or unavailable
+Traffic,32,available,2,,NA,,,,,,,K<4 or unavailable
+Traffic,32,common32,2,,NA,,,,,,,K<4 or unavailable
